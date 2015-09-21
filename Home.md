@@ -12,8 +12,8 @@
 2. Who uses it
 3. What can i do with it
 
-###What can it do for me? (function list)
-Please see "[Function List](https://github.com/wesdegroot/_.js/wiki/Function List)"
+###What can it do for me?
+Please see "[Function List](https://github.com/wesdegroot/_.js/wiki/Function List)" and "[Install](https://github.com/wesdegroot/_.js/wiki/Install)"
 
 ###Developers:
 
