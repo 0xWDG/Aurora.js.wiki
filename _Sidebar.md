@@ -1,5 +1,5 @@
 Stable:
-- [x] v0.0.2
+- [x] v0.0.3
 
 Nightly (Beta)
-- [x] v0.0.3
+- [x] v0.0.4
