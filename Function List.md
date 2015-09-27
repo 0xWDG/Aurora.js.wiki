@@ -33,4 +33,6 @@
 * endsWith(str,pattern)
 * capitalize(str)
 * camelize(str)
+* scrollToBottom()
+* scrollToTop()
 * truncate(length,truncation)
