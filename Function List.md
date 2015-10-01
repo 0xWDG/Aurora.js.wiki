@@ -16,6 +16,7 @@
 * ajaxPOST(form,callback)
 * ajax(url,options)
 * noConflict()
+* isLocal()
 * requireSSL()
 * loadExtension(src,callback)
 * isUndefined(thing)
