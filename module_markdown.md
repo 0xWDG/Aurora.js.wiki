@@ -21,4 +21,7 @@ How to use:
 Pro tip:
 never make own modules starting with a `_`, those modules will **not** load
 
-[Function list](https://github.com/wesdegroot/_.js/issues/6)
+Pro tip #2:
+You don't need to use `.js` (for in/external modules)
+
+[Module list](https://github.com/wesdegroot/_.js/wiki/module list)
