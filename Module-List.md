@@ -28,7 +28,7 @@
    ? kb / ? kb
   </td>
   <td>
-   <a href='https://github.com/wesdegroot/_.js/wiki/module_php' target='_blank'>Wiki</a>
+   <a href='https://github.com/wesdegroot/_.js/wiki/module_php'>Wiki</a>
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/issues/7' target='_blank'>Discuss</a>
@@ -47,7 +47,7 @@
    ? kb / ? kb
   </td>
   <td>
-   <a href='https://github.com/wesdegroot/_.js/wiki/module_markdown' target='_blank'>Wiki</a>
+   <a href='https://github.com/wesdegroot/_.js/wiki/module_markdown'>Wiki</a>
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/issues/5' target='_blank'>Discuss</a>
