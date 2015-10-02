@@ -6,6 +6,11 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/ 
 # Install
+
+Ok, there is no such install needed, but install is the most helpful word for the wiki.
+
+Put the script on the BOTTOM of your body (to avoid load times, and to make `_.js` happy, that all elements are loaded.
+
 ### How to install _.js to your page
 
     <script type="text/javascript" src="https://raw.githubusercontent.com/wesdegroot/_.js/master/latest/_.js"></script>
