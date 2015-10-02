@@ -6,7 +6,7 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/ 
 
-# Plugin: Markdown
+# Module: Markdown
 
 How to use:
 
