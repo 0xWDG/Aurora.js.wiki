@@ -6,6 +6,8 @@
 
 [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
 
+[Module list](https://github.com/wesdegroot/_.js/wiki/Module%20List) 
+
 ------
 
 Stable:
