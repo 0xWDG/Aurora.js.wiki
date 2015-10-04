@@ -37,6 +37,7 @@
    0.0.4
   </td>
  </tr>
+ <tr>
   <td>
    markdown
   </td>
@@ -55,4 +56,25 @@
   <td>
    0.0.4
   </td>
+ </tr>
+ <tr>
+  <td>
+   multimedia
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_multimedia.js' target='_blank'>_multimedia</a>
+  </td>
+  <td>
+   ? kb / ? kb
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/wiki/module_multimedia'>Wiki</a>
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/issues/9' target='_blank'>Discuss</a>
+  </td>
+  <td>
+   N/A
+  </td>
+ </tr>
 </table>
