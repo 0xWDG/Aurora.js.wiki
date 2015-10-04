@@ -6,6 +6,6 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/ 
 
-# Module: Music
+# Module: Multimedia
 
 # DRAFT
