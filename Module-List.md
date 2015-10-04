@@ -74,7 +74,7 @@
    <a href='https://github.com/wesdegroot/_.js/issues/9' target='_blank'>Discuss</a>
   </td>
   <td>
-   Not Released
+   N/A
   </td>
  </tr>
 </table>
