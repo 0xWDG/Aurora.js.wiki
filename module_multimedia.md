@@ -81,3 +81,14 @@ Standard how to use (with before, and after ads)
         });
       });
     </script>
+
+#### Nerd Talk
+Default options:
+
+          options       = {
+                            autoplay: true,    // Automatic start playing?
+                            controls: false,   // Controls visible?
+                            visible:  false,   // Screen visible?
+                            default:  true,    // Is it the default config? (unsettable)
+                            type:     'ERROR', // Media-Type. (Default: ERROR)
+                          };
