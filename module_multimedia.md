@@ -74,8 +74,7 @@ Standard how to use (with before, and after ads)
         _('.myWrapper').multimedia({
           file:   'audio/main.mp3',
           options: {
-           width:   '50px',   // the player's width
-           height:  '20px',   // the player's height
+           autoplay: false,   // start manually.
           }
         });
       });
