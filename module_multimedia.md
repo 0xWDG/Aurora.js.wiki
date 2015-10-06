@@ -74,7 +74,6 @@ Standard how to use (with before, and after ads)
         _('.myWrapper').multimedia({
           file:   'audio/main.mp3',
           options: {
-           visible: true,     // the player's visibility (true=visible, false=hidden)
            width:   '50px',   // the player's width
            height:  '20px',   // the player's height
           }
@@ -88,7 +87,7 @@ Default options:
     options = {
                autoplay: true,    // Automatic start playing?
                controls: false,   // Controls visible?
-               visible:  false,   // Screen visible?
+               visible:  false,   // Screen visible? [DEPRECATED]
                default:  true,    // Is it the default config? (unsettable)
                type:     'ERROR', // Media-Type. (Default: ERROR)
               };
