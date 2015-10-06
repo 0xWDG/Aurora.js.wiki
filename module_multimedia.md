@@ -81,8 +81,9 @@ Standard how to use (with before, and after ads)
       });
     </script>
 
-** Not yet supported: **
-Ads random (for playlists)
+*Not yet supported:*
+Ads random (for playlists), sorry.
+
 
 #### Nerd Talk
 Default options:
