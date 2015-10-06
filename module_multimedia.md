@@ -74,7 +74,7 @@ Standard how to use (with before, and after ads)
         _('.myWrapper').multimedia({
           file:   'audio/main.mp3',
           options: {
-           autoplay: false,   // start manually.
+           autoplay: false // start manually.
           }
         });
       });
