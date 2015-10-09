@@ -13,22 +13,23 @@
 #### Supports:
 ##### Audio:
 * mp3 (audio/mpeg)
-* ogg (audio/ogg)
+* <s>ogg (audio/ogg)</s>
 * wav (audio/wav)
 
 *Best supported in browsers `mp3`*
 
 ##### Video
 * mp4 (video/mp4)
-* ogg (video/ogg)
+* <s>ogg (video/ogg)</s>
 * webm (video/webm)
 
 *Best supported in browsers `mp4`*
 
-#### Features
-* Auto file reorganization (NO .OGG)
 
-Standard how to use (with before, and after ads)
+#### Features
+* Auto file reorganization (NO .OGG) **removed ogg support, that is better for file reorganization**
+
+##### Standard how to use (with before, and after ads)
 
     <script type="text/javascript">
       _().require("_multimedia", function() { 
@@ -40,7 +41,19 @@ Standard how to use (with before, and after ads)
       });
     </script>
 
-**No** ads:
+##### multifiles (with before, and after ads)
+
+    <script type="text/javascript">
+      _().require("_multimedia", function() { 
+        _('.myWrapper').multimedia({
+          before: 'audio/before.mp3',
+          file:   ['audio/file1.mp3','audio/file2.mp3','audio/file3.mp3'],
+          after:  'audio/after.mp3'
+        });
+      });
+    </script>
+
+##### **No** ads:
 
     <script type="text/javascript">
       _().require("_multimedia", function() { 
@@ -50,7 +63,7 @@ Standard how to use (with before, and after ads)
       });
     </script>
 
-** Custom config (video) **
+##### ** Custom config (video) **
 
     <script type="text/javascript">
       _().require("_multimedia", function() { 
@@ -58,8 +71,6 @@ Standard how to use (with before, and after ads)
           file:   'audio/main.mp4',
           options: {
            controls: true,    // controls (true=player visible)
-           width:    '500px', // the player's width
-           height:   '500px', // the player's height
            type:     'video', // the player knows the rest (always use type if using .ogg file!)
                               // with video the player is always visible 
           }
@@ -67,7 +78,7 @@ Standard how to use (with before, and after ads)
       });
     </script>
 
-** custom config, player visible, audio **
+##### ** custom config, player visible, audio **
 
     <script type="text/javascript">
       _().require("_multimedia", function() { 
@@ -79,6 +90,22 @@ Standard how to use (with before, and after ads)
         });
       });
     </script>
+
+##### Start (if autostart = off)
+
+    _().multimedia_start();
+
+##### Pause
+
+    _().multimedia_pause();
+
+##### Stop
+
+    _().multimedia_stop();
+
+##### Skip
+
+    _().multimedia_skip();
 
 *Not yet supported:*
 Ads random (for playlists), sorry.
