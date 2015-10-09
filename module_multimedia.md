@@ -8,8 +8,6 @@
 
 # Module: Multimedia
 
-# ~~~ DRAFT ~~~
-
 #### Supports:
 ##### Audio:
 * mp3 (audio/mpeg)
