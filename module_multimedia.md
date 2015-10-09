@@ -22,10 +22,14 @@
 * webm (video/webm)
 
 *Best supported in browsers `mp4`*
-
+**removed ogg support, that is better for file reorganization**
 
 #### Features
-* Auto file reorganization (NO .OGG) **removed ogg support, that is better for file reorganization**
+* Auto file reorganization (NO .OGG)
+* Built in ad system
+* Easy configuration/running
+* Fast
+* Customizable (via wrapper)
 
 ##### Standard how to use (with before, and after ads)
 
