@@ -74,7 +74,7 @@
    <a href='https://github.com/wesdegroot/_.js/issues/9' target='_blank'>Discuss</a>
   </td>
   <td>
-   N/A
+   0.0.5
   </td>
  </tr>
 </table>
