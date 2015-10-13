@@ -17,7 +17,7 @@
  <tr>
   <td>Rory Kermack</td>
   <td><a target='_blank' href='https://twitter.com/rorykermack'>@rorykermack</a></td>
-  <td><a target='_blank' href='https://www.facebook.com/rorykermackt'>[F/rorykermackt]</a></td>
+  <td><a target='_blank' href='https://www.facebook.com/rorykermack'>[F/rorykermack]</a></td>
   <td><a target='_blank' href='http://kermack.com'>[WWW]</a></td>
  </tr>
 </table>
