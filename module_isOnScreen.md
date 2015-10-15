@@ -10,6 +10,8 @@
 
 Check if object is still on screen, we got 3 options!
 
+<br>
+
 ##### Call a function!
 
     <script type="text/javascript">
@@ -26,6 +28,8 @@ Check if object is still on screen, we got 3 options!
       });
     </script>
     
+<br>
+
 ##### Set Class
 *Please Don't forget the `.` on the beginning to say that you set a class*
 
@@ -40,6 +44,8 @@ Check if object is still on screen, we got 3 options!
       });
     </script>
     
+<br>
+
 ##### Set Style
 
     <script type="text/javascript">
