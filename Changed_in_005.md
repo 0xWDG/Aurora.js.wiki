@@ -9,14 +9,22 @@
 # Changed in v0.0.5
 
 ## Fixed
-- none
+- See `_().require(...)`@Changed
 
 ## Changed
-- [x] _().require does not load script 2 times anymore, it uses now straight away the callback, if loaded
+##### `_().require(...)`
+does not load script 2 times anymore, it uses now straight away the callback, if loaded before
 
 ## Deprecated
 - none
 
 ## New
-- [x] _().format basic sprintf (supports only %s, %d)
-- [x] _().merge(obj1, obj2);
+##### `_().format('hi %s', 'wesley');` 
+
+basic sprintf (supports only %s, %d)
+
+<br>
+
+##### `_().merge(obj1, obj2);`
+
+Merge 2 objects
