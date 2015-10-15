@@ -31,6 +31,7 @@
 * Fast
 * Customizable (via wrapper)
 
+<br>
 ##### Standard how to use (with before, and after ads)
 
     <script type="text/javascript">
@@ -43,6 +44,7 @@
       });
     </script>
 
+<br>
 ##### multifiles (with before, and after ads)
 
     <script type="text/javascript">
@@ -55,6 +57,7 @@
       });
     </script>
 
+<br>
 ##### **No** ads:
 
     <script type="text/javascript">
@@ -65,6 +68,7 @@
       });
     </script>
 
+<br>
 ##### ** Custom config (video) **
 
     <script type="text/javascript">
@@ -80,6 +84,7 @@
       });
     </script>
 
+<br>
 ##### ** custom config, player visible, audio **
 
     <script type="text/javascript">
@@ -93,25 +98,34 @@
       });
     </script>
 
+<br>
 ##### Start (if autostart = off)
 
     _().multimedia_start();
 
+<br>
 ##### Pause
 
     _().multimedia_pause();
 
+
+<br>
 ##### Stop
 
     _().multimedia_stop();
 
+<br>
 ##### Skip
 
     _().multimedia_skip();
 
+<br>
 *Not yet supported:*
 Ads random (for playlists), sorry.
 
+<br>
+<br>
+<br>
 
 #### Nerd Talk
 Default options:
