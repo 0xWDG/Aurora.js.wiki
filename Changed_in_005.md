@@ -28,3 +28,15 @@ basic sprintf (supports only %s, %d)
 ##### `_().merge(obj1, obj2);`
 
 Merge 2 objects
+
+<br >
+
+##### `Module: Multimedia`
+
+Please see the [wiki](https://github.com/wesdegroot/_.js/wiki/module_multimedia).
+
+<br >
+
+##### `Module: isOnScreen`
+
+Please see the [wiki](https://github.com/wesdegroot/_.js/wiki/module_isOnScreen).
