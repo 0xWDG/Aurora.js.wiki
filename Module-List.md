@@ -77,4 +77,24 @@
    0.0.5
   </td>
  </tr>
+ <tr>
+  <td>
+   isOnScreen
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_isonscreen.js' target='_blank'>_isOnScreen</a>
+  </td>
+  <td>
+   ? kb / ? kb
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/wiki/module_isOnScreen'>Wiki</a>
+  </td>
+  <td>
+   <a href='https://github.com/wesdegroot/_.js/issues/11' target='_blank'>Discuss</a>
+  </td>
+  <td>
+   0.0.5
+  </td>
+ </tr>
 </table>
