@@ -17,5 +17,6 @@
 ## Deprecated
 - none
 
-## Added
-- none
+## New
+- [x] _().format basic sprintf (supports only %s, %d)
+- [x] _().merge(obj1, obj2);
