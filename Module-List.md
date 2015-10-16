@@ -25,7 +25,7 @@
    <a href='https://github.com/wesdegroot/_.js/blob/master/latest/modules/_php.js' target='_blank'>_php</a>
   </td>
   <td>
-   ? kb / ? kb
+   14 kb / ? kb
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/wiki/module_php'>Wiki</a>
@@ -45,7 +45,7 @@
    <a href='https://github.com/wesdegroot/_.js/blob/master/latest/modules/_markdown.js' target='_blank'>_markdown</a>
   </td>
   <td>
-   ? kb / ? kb
+   14 kb / ? kb
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/wiki/module_markdown'>Wiki</a>
@@ -65,7 +65,7 @@
    <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_multimedia.js' target='_blank'>_multimedia</a>
   </td>
   <td>
-   ? kb / ? kb
+   19 kb / ? kb
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/wiki/module_multimedia'>Wiki</a>
@@ -85,7 +85,7 @@
    <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_isonscreen.js' target='_blank'>_isOnScreen</a>
   </td>
   <td>
-   ? kb / ? kb
+   3 kb / ? kb
   </td>
   <td>
    <a href='https://github.com/wesdegroot/_.js/wiki/module_isOnScreen'>Wiki</a>
