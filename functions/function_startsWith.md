@@ -13,3 +13,4 @@ startsWith does a string starts With the thing?<br>
 * @param string pattern the pattern
 * @return true/false
 * @example _().startsWith('hi, i am wesley', 'hi');
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

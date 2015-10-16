@@ -13,3 +13,4 @@ runTest Run a test [internal, external use.]<br>
 * @param object expectedResult expected Result
 * @return true/false
 * @example _().runTest(_().someFunction(), 'haha');
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

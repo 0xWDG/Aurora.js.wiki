@@ -10,3 +10,4 @@
 this make "SSL" / "HTTPS" required<br>
 * @param object object
 * @example _().requireSSL();
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

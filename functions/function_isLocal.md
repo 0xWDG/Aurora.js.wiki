@@ -11,3 +11,4 @@ Are we running local?<br>
 * @param object object
 * @return true/false
 * @example _().isLocal();
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

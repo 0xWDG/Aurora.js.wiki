@@ -10,3 +10,4 @@
 stripScripts strip Scripts from a object<br>
 * @param object object
 * @example _('.codeField').stripScripts();
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

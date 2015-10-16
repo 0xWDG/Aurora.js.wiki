@@ -12,3 +12,4 @@ isBlank is a object blank?<br>
 * @param object to test
 * @return true / false
 * @example _().isBlank(myObject);
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

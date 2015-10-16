@@ -12,3 +12,4 @@ Display/Set config<br>
 * @param configKey config parameter
 * @example _()._('version');
 * @deprecated set SET WILL BE REMOVED.
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

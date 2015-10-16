@@ -10,3 +10,4 @@
 show a object from the website<br>
 * @param object object
 * @example _('.wrapper').show();
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

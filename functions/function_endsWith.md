@@ -13,3 +13,4 @@ endsWith does a string ends With the thing?<br>
 * @param string pattern the pattern
 * @return true/false
 * @example _().endsWith('hi, i am wesley', 'wesley');
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

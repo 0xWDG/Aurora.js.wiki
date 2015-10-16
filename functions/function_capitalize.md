@@ -12,3 +12,4 @@ capitalize a string<br>
 * @param string str the string
 * @return string
 * @example _().capitalize('hi, i am wesley');
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

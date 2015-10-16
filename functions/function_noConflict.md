@@ -10,3 +10,4 @@
 Enables noConflict mode, so _() can also be W()<br>
 * @param object object
 * @example var W = _().noConflict();
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

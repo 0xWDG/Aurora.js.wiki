@@ -12,3 +12,4 @@ string to array<br>
 * @param string string to put in the array
 * @return array
 * @example _().toArray(str);
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
