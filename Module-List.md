@@ -13,7 +13,7 @@
   <td>Module name</td>
   <td>Filename</td>
   <td>Size</td>
-  <td>Documentation</td>
+  <td>Docs</td>
   <td>Discuss</td>
   <td>Since</td>
  </tr>
