@@ -8,7 +8,6 @@
 
 ##### `_('.wrapper').html(data)`
 place html in a object from the website<br>
-
-@param object object
+* @param object object
 * @example _('.wrapper').html('hi, i\'m new'); //Write
 * @example _('.wrapper').html(); //Read

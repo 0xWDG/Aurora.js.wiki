@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').requireSSL()`
 this make "SSL" / "HTTPS" required<br>
-
-@param object object
+* @param object object
 * @example _().requireSSL();

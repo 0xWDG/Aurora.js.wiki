@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').show()`
 show a object from the website<br>
-
-@param object object
+* @param object object
 * @example _('.wrapper').show();

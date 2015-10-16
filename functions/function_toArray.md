@@ -8,8 +8,7 @@
 
 ##### `_('.wrapper').toArray(str)`
 string to array<br>
-
-@param object object
+* @param object object
 * @param string string to put in the array
 * @return array
 * @example _().toArray(str);

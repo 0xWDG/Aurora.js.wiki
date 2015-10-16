@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').stripTags()`
 stripTags strip HTML tags of a object<br>
-
-@param object object
+* @param object object
 * @example _('.codeField').stripTags();

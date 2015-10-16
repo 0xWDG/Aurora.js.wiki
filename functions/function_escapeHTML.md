@@ -8,8 +8,7 @@
 
 ##### `_('.wrapper').escapeHTML(str)`
 escape the HTML<br>
-
-@param object object
+* @param object object
 * @param string string to escape
 * @return string
 * @example _().escapeHTML(str);

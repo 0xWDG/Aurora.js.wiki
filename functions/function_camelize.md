@@ -8,8 +8,7 @@
 
 ##### `_('.wrapper').camelize(str)`
 camelize a string<br>
-
-@param object object
+* @param object object
 * @param string str the string
 * @return string
 * @example _().camelize('hi, i am wesley');

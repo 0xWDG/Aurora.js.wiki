@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').framebreak()`
 If i'm in a frame, please break out of it<br>
-
-@param object object
+* @param object object
 * @example _().framebreak();

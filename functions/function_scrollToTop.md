@@ -8,7 +8,6 @@
 
 ##### `_('.wrapper').scrollToTop()`
 scroll To Bottom<br>
-
-@param object object
+* @param object object
 * @return true
 * @example _('.wrapper').scrollToTop();

@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').ajax(url,options)`
 Loads a page AJAX<br>
-
-@param object object
+* @param object object
 * @example _('.wrapper').ajax(url, options);

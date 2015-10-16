@@ -8,6 +8,5 @@
 
 ##### `_('.wrapper').stripScripts()`
 stripScripts strip Scripts from a object<br>
-
-@param object object
+* @param object object
 * @example _('.codeField').stripScripts();

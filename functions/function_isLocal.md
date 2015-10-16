@@ -8,7 +8,6 @@
 
 ##### `_('.wrapper').isLocal()`
 Are we running local?<br>
-
-@param object object
+* @param object object
 * @return true/false
 * @example _().isLocal();
