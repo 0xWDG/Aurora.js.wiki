@@ -37,6 +37,12 @@ Emulate jQuery's `$` object
 
 <br>
 
+##### `_().toArray();
+
+String/Object to array!
+
+<br>
+
 ##### `Module: Multimedia`
 
 Please see the [wiki](https://github.com/wesdegroot/_.js/wiki/module_multimedia).
