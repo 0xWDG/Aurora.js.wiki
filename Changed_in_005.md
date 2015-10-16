@@ -37,13 +37,13 @@ Emulate jQuery's `$` object
 
 <br>
 
-##### `_().toArray();
+##### `_().toArray({my:'object',to:'array');`
 
 String/Object to array!
 
 <br>
 
-##### `_().each();
+##### `_().each([a:'b',c:'d'], function(i,v){ alert('key:'+i+', value:'+v);});`
 
 Walk trough array, and perform callback
 
