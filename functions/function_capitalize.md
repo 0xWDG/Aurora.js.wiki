@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').capitalize(str)`
 capitalize a string<br>
+
 @param object object
 * @param string str the string
 * @return string

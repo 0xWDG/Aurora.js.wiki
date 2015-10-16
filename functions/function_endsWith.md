@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').endsWith(str,pattern)`
 endsWith does a string ends With the thing?<br>
+
 @param object object
 * @param string str the string
 * @param string pattern the pattern

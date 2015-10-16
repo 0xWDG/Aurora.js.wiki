@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').isEmpty(check)`
 isEmpty is a object empty?<br>
+
 @param object object
 * @param object to test
 * @return true / false

@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper')._(configKey,set)`
 Display/Set config<br>
+
 @param object object
 * @param configKey config parameter
 * @example _()._('version');

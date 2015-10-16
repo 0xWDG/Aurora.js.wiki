@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').startsWith(str,pattern)`
 startsWith does a string starts With the thing?<br>
+
 @param object object
 * @param string str the string
 * @param string pattern the pattern

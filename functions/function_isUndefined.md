@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').isUndefined(thing)`
 isUndefined is a object undefined?<br>
+
 @param object object
 * @param object to test
 * @return true / false

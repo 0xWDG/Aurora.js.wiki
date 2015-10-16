@@ -8,5 +8,6 @@
 
 ##### `_('.wrapper').$()`
 Easter egg ;)<br>
+
 @param object object
 * @example _().$();

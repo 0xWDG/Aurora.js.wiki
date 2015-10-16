@@ -8,6 +8,7 @@
 
 ##### `_('.wrapper').loadExtension(src,callback)`
 loadExtension Tries to load a extension (module)<br>
+
 @deprecated 0.0.4
 * @param object object
 * @example _().loadExtension(src, callback);
