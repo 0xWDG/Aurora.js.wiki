@@ -15,6 +15,13 @@
 ##### `_().require(...)`
 does not load script 2 times anymore, it uses now straight away the callback, if loaded before
 
+<br>
+
+##### `_().toArray(...);`
+Now supports `_().toArray({my:'object',to:'array');`
+
+<br>
+
 ## Deprecated
 - none
 
