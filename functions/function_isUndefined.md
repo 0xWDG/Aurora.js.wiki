@@ -7,4 +7,8 @@
 # Function isUndefined
 
 ##### `_('.wrapper').isUndefined(thing)`
-isUndefined is a object undefined?
+isUndefined is a object undefined?<br>
+@param object object
+* @param object to test
+* @return true / false
+* @example _().isUndefined(myObject);

@@ -7,4 +7,6 @@
 # Function requireSSL
 
 ##### `_('.wrapper').requireSSL()`
-this make "SSL" / "HTTPS" required
+this make "SSL" / "HTTPS" required<br>
+@param object object
+* @example _().requireSSL();

@@ -7,4 +7,8 @@
 # Function _
 
 ##### `_('.wrapper')._(configKey,set)`
-Display/Set config
+Display/Set config<br>
+@param object object
+* @param configKey config parameter
+* @example _()._('version');
+* @deprecated set SET WILL BE REMOVED.

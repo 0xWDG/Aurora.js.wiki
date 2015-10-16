@@ -7,4 +7,9 @@
 # Function includes
 
 ##### `_('.wrapper').includes(str,pattern)`
-includes does a string includes the thing?
+includes does a string includes the thing?<br>
+@param object object
+* @param string str the string
+* @param string pattern the pattern
+* @return true/false
+* @example _().includes('hi, i am wesley', 'hi');

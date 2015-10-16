@@ -7,4 +7,8 @@
 # Function capitalize
 
 ##### `_('.wrapper').capitalize(str)`
-capitalize a string
+capitalize a string<br>
+@param object object
+* @param string str the string
+* @return string
+* @example _().capitalize('hi, i am wesley');

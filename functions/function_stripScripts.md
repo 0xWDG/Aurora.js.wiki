@@ -7,4 +7,6 @@
 # Function stripScripts
 
 ##### `_('.wrapper').stripScripts()`
-stripScripts strip Scripts from a object
+stripScripts strip Scripts from a object<br>
+@param object object
+* @example _('.codeField').stripScripts();

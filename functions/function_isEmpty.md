@@ -7,4 +7,8 @@
 # Function isEmpty
 
 ##### `_('.wrapper').isEmpty(check)`
-isEmpty is a object empty?
+isEmpty is a object empty?<br>
+@param object object
+* @param object to test
+* @return true / false
+* @example _().isEmpty(myObject);

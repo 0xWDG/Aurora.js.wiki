@@ -7,4 +7,6 @@
 # Function show
 
 ##### `_('.wrapper').show()`
-show a object from the website
+show a object from the website<br>
+@param object object
+* @example _('.wrapper').show();

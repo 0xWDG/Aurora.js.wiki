@@ -7,4 +7,9 @@
 # Function runTest
 
 ##### `_('.wrapper').runTest(testCase,expectedResult)`
-runTest Run a test [internal, external use.]
+runTest Run a test [internal, external use.]<br>
+@param object object
+* @param object testCase test case
+* @param object expectedResult expected Result
+* @return true/false
+* @example _().runTest(_().someFunction(), 'haha');
