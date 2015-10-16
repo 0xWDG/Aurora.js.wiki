@@ -23,7 +23,8 @@ Now supports `_().toArray({my:'object',to:'array');`
 <br>
 
 ## Deprecated
-- none
+##### `_().multimedia Config parameter 'visible'`
+Not really needed anymore (now via auto-detecting multimedia type)
 
 ## New
 ##### `_().format('hi %s', 'wesley');` 
