@@ -7,3 +7,4 @@
 # Function escapeHTML
 
 ##### `escapeHTML(str)`
+escape the HTML

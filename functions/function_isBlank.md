@@ -7,3 +7,4 @@
 # Function isBlank
 
 ##### `isBlank(check)`
+isBlank is a object blank?

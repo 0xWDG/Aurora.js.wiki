@@ -7,3 +7,4 @@
 # Function ajax
 
 ##### `ajax(url,options)`
+Loads a page AJAX

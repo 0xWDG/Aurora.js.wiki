@@ -7,3 +7,4 @@
 # Function _
 
 ##### `_(configKey,set)`
+Display/Set config

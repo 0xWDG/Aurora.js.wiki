@@ -7,3 +7,4 @@
 # Function scrollToBottom
 
 ##### `scrollToBottom()`
+scroll To Bottom

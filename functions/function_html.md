@@ -7,3 +7,4 @@
 # Function html
 
 ##### `html(data)`
+place html in a object from the website

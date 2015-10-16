@@ -7,3 +7,4 @@
 # Function loadExtension
 
 ##### `loadExtension(src,callback)`
+loadExtension Tries to load a extension (module)

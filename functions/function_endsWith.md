@@ -7,3 +7,4 @@
 # Function endsWith
 
 ##### `endsWith(str,pattern)`
+endsWith does a string ends With the thing?

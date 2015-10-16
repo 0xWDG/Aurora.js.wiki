@@ -7,3 +7,4 @@
 # Function truncate
 
 ##### `truncate(length,truncation)`
+truncate is a object undefined?

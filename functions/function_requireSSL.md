@@ -7,3 +7,4 @@
 # Function requireSSL
 
 ##### `requireSSL()`
+this make "SSL" / "HTTPS" required

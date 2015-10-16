@@ -7,3 +7,4 @@
 # Function unescapeHTML
 
 ##### `unescapeHTML(str)`
+unescape the HTML

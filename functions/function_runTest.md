@@ -7,3 +7,4 @@
 # Function runTest
 
 ##### `runTest(testCase,expectedResult)`
+runTest Run a test [internal, external use.]

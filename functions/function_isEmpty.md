@@ -7,3 +7,4 @@
 # Function isEmpty
 
 ##### `isEmpty(check)`
+isEmpty is a object empty?

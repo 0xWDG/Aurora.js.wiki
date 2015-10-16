@@ -7,3 +7,4 @@
 # Function startsWith
 
 ##### `startsWith(str,pattern)`
+startsWith does a string starts With the thing?

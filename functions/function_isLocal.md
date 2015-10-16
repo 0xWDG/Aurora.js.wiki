@@ -7,3 +7,4 @@
 # Function isLocal
 
 ##### `isLocal()`
+Are we running local?

@@ -7,3 +7,4 @@
 # Function hide
 
 ##### `hide()`
+Hide a object from the website

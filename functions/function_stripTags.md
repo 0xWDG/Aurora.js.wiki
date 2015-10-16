@@ -7,3 +7,4 @@
 # Function stripTags
 
 ##### `stripTags()`
+stripTags strip HTML tags of a object

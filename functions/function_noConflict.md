@@ -7,3 +7,4 @@
 # Function noConflict
 
 ##### `noConflict()`
+Enables noConflict mode, so _() can also be W()

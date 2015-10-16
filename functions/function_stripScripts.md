@@ -7,3 +7,4 @@
 # Function stripScripts
 
 ##### `stripScripts()`
+stripScripts strip Scripts from a object

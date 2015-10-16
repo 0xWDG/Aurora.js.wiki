@@ -7,3 +7,4 @@
 # Function camelize
 
 ##### `camelize(str)`
+camelize a string

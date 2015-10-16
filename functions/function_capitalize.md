@@ -7,3 +7,4 @@
 # Function capitalize
 
 ##### `capitalize(str)`
+capitalize a string

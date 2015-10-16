@@ -7,3 +7,4 @@
 # Function toArray
 
 ##### `toArray(str)`
+string to array

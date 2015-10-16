@@ -7,3 +7,4 @@
 # Function $
 
 ##### `$()`
+Easter egg ;)

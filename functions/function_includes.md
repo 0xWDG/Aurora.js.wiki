@@ -7,3 +7,4 @@
 # Function includes
 
 ##### `includes(str,pattern)`
+includes does a string includes the thing?

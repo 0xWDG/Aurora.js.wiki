@@ -7,3 +7,4 @@
 # Function isUndefined
 
 ##### `isUndefined(thing)`
+isUndefined is a object undefined?
