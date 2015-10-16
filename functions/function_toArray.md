@@ -9,7 +9,8 @@
 ##### `_('.wrapper').toArray(str)`
 string to array<br>
 * @param object object
-* @param string string to put in the array
+* @param string string/object to put in the array
 * @return array
 * @example _().toArray(str);
+* @example _().toArray({my:'super',object:'rocks!'});
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
