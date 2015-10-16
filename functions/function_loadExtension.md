@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function loadExtension
 
-##### `loadExtension(src,callback)`
+##### `_('.wrapper').loadExtension(src,callback)`
 loadExtension Tries to load a extension (module)

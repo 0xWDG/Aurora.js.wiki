@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function toArray
 
-##### `toArray(str)`
+##### `_('.wrapper').toArray(str)`
 string to array

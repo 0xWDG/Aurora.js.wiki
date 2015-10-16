@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function includes
 
-##### `includes(str,pattern)`
+##### `_('.wrapper').includes(str,pattern)`
 includes does a string includes the thing?

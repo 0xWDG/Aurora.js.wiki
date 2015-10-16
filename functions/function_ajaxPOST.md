@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function ajaxPOST
 
-##### `ajaxPOST(form,callback)`
+##### `_('.wrapper').ajaxPOST(form,callback)`
 ajaxPost Posts a form, tru ajax.<br />Please not call this function yourself, unless you know what you are doing!

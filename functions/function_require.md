@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function require
 
-##### `require(jsArray,Callback)`
+##### `_('.wrapper').require(jsArray,Callback)`
 Load/Require a javascript file<br />if a file is starting with _ then it is a _.js module<br />DO not use _ as first character on own modules! (unless you do a pull request.)

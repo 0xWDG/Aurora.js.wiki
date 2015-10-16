@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function stripScripts
 
-##### `stripScripts()`
+##### `_('.wrapper').stripScripts()`
 stripScripts strip Scripts from a object

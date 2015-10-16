@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function isLocal
 
-##### `isLocal()`
+##### `_('.wrapper').isLocal()`
 Are we running local?

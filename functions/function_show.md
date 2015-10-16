@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function show
 
-##### `show()`
+##### `_('.wrapper').show()`
 show a object from the website

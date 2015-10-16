@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function html
 
-##### `html(data)`
+##### `_('.wrapper').html(data)`
 place html in a object from the website

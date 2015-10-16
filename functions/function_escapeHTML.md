@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function escapeHTML
 
-##### `escapeHTML(str)`
+##### `_('.wrapper').escapeHTML(str)`
 escape the HTML

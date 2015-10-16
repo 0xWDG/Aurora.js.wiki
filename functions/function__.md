@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function _
 
-##### `_(configKey,set)`
+##### `_('.wrapper')._(configKey,set)`
 Display/Set config

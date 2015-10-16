@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function endsWith
 
-##### `endsWith(str,pattern)`
+##### `_('.wrapper').endsWith(str,pattern)`
 endsWith does a string ends With the thing?

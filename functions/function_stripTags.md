@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function stripTags
 
-##### `stripTags()`
+##### `_('.wrapper').stripTags()`
 stripTags strip HTML tags of a object

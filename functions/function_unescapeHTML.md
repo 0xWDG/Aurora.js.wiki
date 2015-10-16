@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function unescapeHTML
 
-##### `unescapeHTML(str)`
+##### `_('.wrapper').unescapeHTML(str)`
 unescape the HTML

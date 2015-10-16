@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function css
 
-##### `css(read,write)`
+##### `_('.wrapper').css(read,write)`
 css read, or write css

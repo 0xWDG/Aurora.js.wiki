@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function startsWith
 
-##### `startsWith(str,pattern)`
+##### `_('.wrapper').startsWith(str,pattern)`
 startsWith does a string starts With the thing?

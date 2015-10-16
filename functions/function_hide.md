@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function hide
 
-##### `hide()`
+##### `_('.wrapper').hide()`
 Hide a object from the website

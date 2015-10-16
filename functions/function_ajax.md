@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function ajax
 
-##### `ajax(url,options)`
+##### `_('.wrapper').ajax(url,options)`
 Loads a page AJAX

@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function truncate
 
-##### `truncate(length,truncation)`
+##### `_('.wrapper').truncate(length,truncation)`
 truncate is a object undefined?

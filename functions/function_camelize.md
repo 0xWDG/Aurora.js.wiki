@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function camelize
 
-##### `camelize(str)`
+##### `_('.wrapper').camelize(str)`
 camelize a string

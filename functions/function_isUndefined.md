@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function isUndefined
 
-##### `isUndefined(thing)`
+##### `_('.wrapper').isUndefined(thing)`
 isUndefined is a object undefined?

@@ -6,5 +6,5 @@
  	|______|  (_)   \____/  |______/
 # Function scrollToTop
 
-##### `scrollToTop()`
+##### `_('.wrapper').scrollToTop()`
 scroll To Bottom
