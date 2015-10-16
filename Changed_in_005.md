@@ -29,7 +29,13 @@ basic sprintf (supports only %s, %d)
 
 Merge 2 objects
 
-<br >
+<br>
+
+##### `_().emulatejQuery();`
+
+Emulate jQuery's `$` object
+
+<br>
 
 ##### `Module: Multimedia`
 
