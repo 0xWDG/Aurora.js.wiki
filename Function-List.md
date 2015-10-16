@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function List (v0.0.4)
 
-<table><tr><td>_(configKey,set)</td><td><a target='_blank' href='https://wesdegroot.github.io/_.js/004/index.html#func__'>Documentation</td><td><a href='https://github.com/wesdegroot/_.js/wiki/function__'>Wiki</a></td></tr>
+<table style="width:100%"><tr><td>_(configKey,set)</td><td><a target='_blank' href='https://wesdegroot.github.io/_.js/004/index.html#func__'>Documentation</td><td><a href='https://github.com/wesdegroot/_.js/wiki/function__'>Wiki</a></td></tr>
 <tr><td>$()</td><td><a target='_blank' href='https://wesdegroot.github.io/_.js/004/index.html#func_$'>Documentation</td><td><a href='https://github.com/wesdegroot/_.js/wiki/function_$'>Wiki</a></td></tr>
 <tr><td>require(jsArray,Callback)</td><td><a target='_blank' href='https://wesdegroot.github.io/_.js/004/index.html#func_require'>Documentation</td><td><a href='https://github.com/wesdegroot/_.js/wiki/function_require'>Wiki</a></td></tr>
 <tr><td>hide()</td><td><a target='_blank' href='https://wesdegroot.github.io/_.js/004/index.html#func_hide'>Documentation</td><td><a href='https://github.com/wesdegroot/_.js/wiki/function_hide'>Wiki</a></td></tr>
