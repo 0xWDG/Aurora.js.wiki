@@ -9,12 +9,6 @@
 # Changed in v0.0.6
 
 ## Fixed
-##### `_().require(...)`
-
-Tries now to catch up module if running local, and a local copy does not exists.
-
-<br>
-
 ##### `_().(...)`
 ....
 
@@ -23,7 +17,8 @@ Tries now to catch up module if running local, and a local copy does not exists.
 ## Changed
 ##### `_().require(...)`
 
-Tries now to catch up module if running local, and a local copy does not exists.
+* Tries now to catch up module if running local, and a local copy does not exists.
+* `_().require('_myLocalCopy', function(){...}, true);` to load a local copy of a module.
 
 <br>
 
