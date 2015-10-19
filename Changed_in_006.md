@@ -34,6 +34,12 @@
 <br>
 
 ## New
+##### `_().isArray(...)`
+
+Is it a array? `_().isArray(['my', 'array']);`
+
+<br>
+
 ##### `_().(...)`
 ....
 
