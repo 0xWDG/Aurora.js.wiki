@@ -9,8 +9,8 @@
 # Changed in v0.0.6
 
 ## Fixed
-##### `_().(...)`
-....
+##### `_.(...)`
+Yes we're global since v0.0.6! [Issue #12](https://github.com/wesdegroot/_.js/issues/12)
 
 <br>
 
