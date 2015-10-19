@@ -34,13 +34,28 @@
 <br>
 
 ## New
+##### `_().type(...)`
+Get type of object
+
+<br>
+
+##### `_().isFunction(...)`
+is it a function
+
+<br>
+
+##### `_().error(...)`
+Trow a error
+
+<br>
+
 ##### `_().isArray(...)`
 
 Is it a array? `_().isArray(['my', 'array']);`
 
 <br>
 
-##### `_().(...)`
-....
+##### `_().extend(...)`
+DOES NOT WORK....
 
 <br>
