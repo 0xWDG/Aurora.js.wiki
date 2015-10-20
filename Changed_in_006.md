@@ -59,3 +59,15 @@ Is it a array? `_().isArray(['my', 'array']);`
 DOES NOT WORK....
 
 <br>
+
+##### `_.on(...)`
+
+On Event (example `html`).
+
+    _('.wrapper').html('x').on('click', function(){alert('clicked');});
+
+    _('.wrapper').html('x').on('mousemove', function(){console.log('moved');});
+
+    _('.wrapper').html('x').on('mousemove', true); // Remove.
+
+    // but the onClick is still useable!
