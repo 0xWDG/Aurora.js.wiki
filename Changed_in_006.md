@@ -71,3 +71,13 @@ On Event (example `html`).
     _('.wrapper').html('x').on('mousemove', true); // Remove.
 
     // but the onClick is still useable!
+
+OR
+
+    _('.wrapper').on('click', function(){alert('clicked');});
+
+    _('.wrapper').on('mousemove', function(){console.log('moved');});
+
+    _('.wrapper').on('mousemove', true); // Remove.
+
+    // but the onClick is still useable!
