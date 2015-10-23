@@ -27,6 +27,11 @@
 <br>
 
 ## New
+##### `_.noop()`
+Non-returning function, does nothing.
+
+<br>
+
 ##### `_().(...)`
 ....
 
