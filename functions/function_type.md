@@ -12,4 +12,7 @@
 * @param object obj Object to test
 * @return string
 * @example _.type(function(){});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.type(function(){});`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

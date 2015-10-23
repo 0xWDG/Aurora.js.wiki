@@ -11,4 +11,7 @@
 * @param object object Wrapper
 * @return null
 * @example _('.codeField').stripTags();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_('.codeField').stripTags();`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

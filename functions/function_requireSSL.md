@@ -11,4 +11,7 @@
 * @param object [object] Wrapper
 * @return this
 * @example _.requireSSL();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.requireSSL();`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

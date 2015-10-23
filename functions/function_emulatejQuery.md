@@ -11,4 +11,7 @@
 * @param object [object] Wrapper
 * @return this
 * @example _.emulatejQuery();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.emulatejQuery();`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

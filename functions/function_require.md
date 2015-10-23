@@ -14,4 +14,7 @@
 * @param [bool] [local] if set to true then load the local copy.
 * @return null
 * @example _.require(['a','r','ra','y'], function(){doSomeThing();});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.require(['a','r','ra','y'], function(){doSomeThing();});`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

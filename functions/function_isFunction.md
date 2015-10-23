@@ -12,4 +12,7 @@
 * @param object obj object to test
 * @return bool
 * @example _.isFunction(function(){});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.isFunction(function(){});`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -13,4 +13,7 @@
 * @return array
 * @example _.toArray(str);
 * @example _.toArray({my:'super',object:'rocks!'});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.toArray(str);`<br><br>`_.toArray({my:'super',object:'rocks!'});`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -13,4 +13,7 @@
 * @param function callback callback to
 * @return bool
 * @example _('.wrapper').ajaxPost(form);
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_('.wrapper').ajaxPost(form);`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

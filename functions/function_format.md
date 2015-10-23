@@ -13,4 +13,7 @@
 * @param string ... Options
 * @return string
 * @example _.format('my %s', 'wesley');
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.format('my %s', 'wesley');`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -12,4 +12,7 @@
 * @param object thing object to test
 * @return bool
 * @example _.isUndefined(myObject);
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_.isUndefined(myObject);`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -13,4 +13,7 @@
 * @param string truncation truncation after the truncate (default: ...)
 * @return bool
 * @example _('.wrapper').truncate(length[, truncation]);
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table>##### Example:
+`_('.wrapper').truncate(length[, truncation]);`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
