@@ -7,7 +7,7 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.7 Beta
-# Function appendTo
+# 📝 Function appendTo
 
 #### 📝 `_.appendTo()`
 <br />append element to...<br>
