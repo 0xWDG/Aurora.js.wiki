@@ -31,3 +31,7 @@
 ....
 
 <br>
+
+## Removed
+##### `_.loadExtension(src,callback)`
+Deprecated since v0.0.4 (6 versions ago)
