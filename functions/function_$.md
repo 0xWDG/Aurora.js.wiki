@@ -11,7 +11,7 @@ Easter egg ;)<br>
 * @param object [object] Wrapper
 * @return this
 * @example _.$();
-##### Example:
+</table>##### Example:
 `_.$();`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

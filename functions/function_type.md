@@ -12,7 +12,7 @@ What kind of object is parsed?<br>
 * @param object obj Object to test
 * @return string
 * @example _.type(function(){});
-##### Example:
+</table>##### Example:
 `_.type(function(){});`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

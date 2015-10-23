@@ -13,7 +13,7 @@ endsWith does a string ends With the thing?<br>
 * @param string pattern the pattern
 * @return bool
 * @example _.endsWith('hi, i am wesley', 'wesley');
-##### Example:
+</table>##### Example:
 `_.endsWith('hi, i am wesley', 'wesley');`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

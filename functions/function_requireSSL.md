@@ -11,7 +11,7 @@ this make "SSL" / "HTTPS" required<br>
 * @param object [object] Wrapper
 * @return this
 * @example _.requireSSL();
-##### Example:
+</table>##### Example:
 `_.requireSSL();`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

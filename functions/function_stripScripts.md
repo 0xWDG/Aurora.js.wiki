@@ -11,7 +11,7 @@ stripScripts strip Scripts from a object<br>
 * @param object object Wrapper
 * @return null
 * @example _('.codeField').stripScripts();
-##### Example:
+</table>##### Example:
 `_('.codeField').stripScripts();`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

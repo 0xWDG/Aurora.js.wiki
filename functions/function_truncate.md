@@ -13,7 +13,7 @@ truncate is a object undefined?<br>
 * @param string truncation truncation after the truncate (default: ...)
 * @return bool
 * @example _('.wrapper').truncate(length[, truncation]);
-##### Example:
+</table>##### Example:
 `_('.wrapper').truncate(length[, truncation]);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

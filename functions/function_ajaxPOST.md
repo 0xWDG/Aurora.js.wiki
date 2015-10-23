@@ -13,7 +13,7 @@ ajaxPost Posts a form, tru ajax.<br />Please not call this function yourself, un
 * @param function callback callback to
 * @return bool
 * @example _('.wrapper').ajaxPost(form);
-##### Example:
+</table>##### Example:
 `_('.wrapper').ajaxPost(form);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

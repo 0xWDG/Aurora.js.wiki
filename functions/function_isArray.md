@@ -12,7 +12,7 @@ Must be important enough that everyone need this!<br>
 * @param object obj object to test
 * @return bool
 * @example _.isArray(['my', 'array']);
-##### Example:
+</table>##### Example:
 `_.isArray(['my', 'array']);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

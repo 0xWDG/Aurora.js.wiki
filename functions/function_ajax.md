@@ -13,7 +13,7 @@ Loads a page AJAX<br>
 * @param object options extra options
 * @return bool
 * @example _('.wrapper').ajax(url, options);
-##### Example:
+</table>##### Example:
 `_('.wrapper').ajax(url, options);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

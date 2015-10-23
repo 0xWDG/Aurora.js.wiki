@@ -13,7 +13,7 @@ runTest Run a test [internal, external use.]<br>
 * @param object expectedResult expected Result
 * @return bool
 * @example _.runTest(_().someFunction(), 'haha');
-##### Example:
+</table>##### Example:
 `_.runTest(_().someFunction(), 'haha');`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

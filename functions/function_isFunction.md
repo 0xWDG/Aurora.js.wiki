@@ -12,7 +12,7 @@ Is it a fly? or a function?<br>
 * @param object obj object to test
 * @return bool
 * @example _.isFunction(function(){});
-##### Example:
+</table>##### Example:
 `_.isFunction(function(){});`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

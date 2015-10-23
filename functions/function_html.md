@@ -13,7 +13,7 @@ place html in a object from the website<br>
 * @return this
 * @example _('.wrapper').html('hi, i\'m new'); //Write
 * @example _('.wrapper').html(); //Read
-##### Example:
+</table>##### Example:
 `_('.wrapper').html('hi, i\'m new'); //Write`<br><br>`_('.wrapper').html(); //Read`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

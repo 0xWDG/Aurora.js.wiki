@@ -12,7 +12,7 @@ escape the HTML<br>
 * @param string str string to escape
 * @return string
 * @example _.escapeHTML(str);
-##### Example:
+</table>##### Example:
 `_.escapeHTML(str);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

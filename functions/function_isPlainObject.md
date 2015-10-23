@@ -12,7 +12,7 @@ Check to see if an object is a plain object (created using "{}" or "new Object")
 * @param object obj Object to test
 * @return bool
 * @example _.isPlainObject(function(){});
-##### Example:
+</table>##### Example:
 `_.isPlainObject(function(){});`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

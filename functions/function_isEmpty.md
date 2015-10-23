@@ -12,7 +12,7 @@ isEmpty is a object empty?<br>
 * @param object check object to test
 * @return bool
 * @example _.isEmpty(myObject);
-##### Example:
+</table>##### Example:
 `_.isEmpty(myObject);`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

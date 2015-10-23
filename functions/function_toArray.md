@@ -13,7 +13,7 @@ string to array<br>
 * @return array
 * @example _.toArray(str);
 * @example _.toArray({my:'super',object:'rocks!'});
-##### Example:
+</table>##### Example:
 `_.toArray(str);`<br><br>`_.toArray({my:'super',object:'rocks!'});`<br><br>
 
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
