@@ -24,6 +24,6 @@ Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Chan
 
 
 #### Returns:
-Array
+bool
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

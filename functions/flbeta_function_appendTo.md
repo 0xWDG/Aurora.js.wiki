@@ -23,6 +23,6 @@ MAKE
 
 
 #### Returns:
-Array
+null
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
