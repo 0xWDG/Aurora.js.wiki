@@ -12,7 +12,4 @@
 * @param string str the string
 * @return string
 * @example _.capitalize('hi, i am wesley');
-</table>##### Example:
-`_.capitalize('hi, i am wesley');`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

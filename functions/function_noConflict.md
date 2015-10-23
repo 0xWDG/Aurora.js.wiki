@@ -11,7 +11,4 @@
 * @param object [object] Wrapper
 * @return this
 * @example var W = _.noConflict();
-</table>##### Example:
-`var W = _.noConflict();`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

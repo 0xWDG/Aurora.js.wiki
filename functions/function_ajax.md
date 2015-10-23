@@ -13,7 +13,4 @@
 * @param object options extra options
 * @return bool
 * @example _('.wrapper').ajax(url, options);
-</table>##### Example:
-`_('.wrapper').ajax(url, options);`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

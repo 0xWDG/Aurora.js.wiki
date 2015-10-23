@@ -12,7 +12,4 @@
 * @param object obj Object to test
 * @return bool
 * @example _.isPlainObject(function(){});
-</table>##### Example:
-`_.isPlainObject(function(){});`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
