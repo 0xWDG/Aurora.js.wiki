@@ -13,4 +13,11 @@
 * @param object [object] Wrapper
 * @return bool
 * @example _.loadExtension(src, callback);
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+# Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table>##### Deprecated!
+Warning will be removed in [0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)
+
+##### Example:
+`_.loadExtension(src, callback);`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

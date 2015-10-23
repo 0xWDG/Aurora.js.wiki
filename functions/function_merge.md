@@ -13,4 +13,8 @@
 * @param object obj2 Object to merge
 * @return object
 * @example _.merge(obj1, obj2);
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+# Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj1</td><td>Object</td><td>Required</td></tr><tr><td>object</td><td>obj2</td><td>Object</td><td>Required</td></tr></table>##### Example:
+`_.merge(obj1, obj2);`<br><br>
+
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
