@@ -32,6 +32,11 @@ Non-returning function, does nothing.
 
 <br>
 
+##### `_().appendTo()`
+Append a element to...
+
+<br>
+
 ##### `_().(...)`
 ....
 
