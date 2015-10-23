@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function show
 
-##### `_('.wrapper').show()`
+#### `_('.wrapper').show()`
 show a object from the website<br>
-* @param object object
+* @param object object Wrapper
+* @return this
 * @example _('.wrapper').show();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -6,9 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function isLocal
 
-##### `_('.wrapper').isLocal()`
+#### `_('.wrapper').isLocal()`
 Are we running local?<br>
-* @param object object
-* @return true/false
-* @example _().isLocal();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @return bool
+* @example _.isLocal();
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -6,10 +6,10 @@
  	|______|  (_)   \____/  |______/
 # Function escapeHTML
 
-##### `_('.wrapper').escapeHTML(str)`
+#### `_('.wrapper').escapeHTML(str)`
 escape the HTML<br>
-* @param object object
-* @param string string to escape
+* @param object [object] Wrapper
+* @param string str string to escape
 * @return string
-* @example _().escapeHTML(str);
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @example _.escapeHTML(str);
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

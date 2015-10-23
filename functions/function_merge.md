@@ -6,11 +6,11 @@
  	|______|  (_)   \____/  |______/
 # Function merge
 
-##### `_('.wrapper').merge()`
+#### `_('.wrapper').merge()`
 merge objects to one<br>
-* @param object object
-* @param object obj1
-* @param object obj2
+* @param object [object] Wrapper
+* @param object obj1 Object to merge
+* @param object obj2 Object to merge
 * @return object
-* @example _().merge(obj1, obj2);
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @example _.merge(obj1, obj2);
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

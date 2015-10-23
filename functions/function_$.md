@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function $
 
-##### `_('.wrapper').$()`
+#### `_('.wrapper').$()`
 Easter egg ;)<br>
-* @param object object
-* @example _().$();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @return this
+* @example _.$();
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

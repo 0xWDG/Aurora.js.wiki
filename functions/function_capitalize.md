@@ -6,10 +6,10 @@
  	|______|  (_)   \____/  |______/
 # Function capitalize
 
-##### `_('.wrapper').capitalize(str)`
+#### `_('.wrapper').capitalize(str)`
 capitalize a string<br>
-* @param object object
+* @param object [object] Wrapper
 * @param string str the string
 * @return string
-* @example _().capitalize('hi, i am wesley');
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @example _.capitalize('hi, i am wesley');
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -6,10 +6,10 @@
  	|______|  (_)   \____/  |______/
 # Function isUndefined
 
-##### `_('.wrapper').isUndefined(thing)`
+#### `_('.wrapper').isUndefined(thing)`
 isUndefined is a object undefined?<br>
-* @param object object
-* @param object to test
-* @return true / false
-* @example _().isUndefined(myObject);
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @param object thing object to test
+* @return bool
+* @example _.isUndefined(myObject);
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

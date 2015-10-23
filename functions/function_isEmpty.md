@@ -6,10 +6,10 @@
  	|______|  (_)   \____/  |______/
 # Function isEmpty
 
-##### `_('.wrapper').isEmpty(check)`
+#### `_('.wrapper').isEmpty(check)`
 isEmpty is a object empty?<br>
-* @param object object
-* @param object to test
-* @return true / false
-* @example _().isEmpty(myObject);
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @param object check object to test
+* @return bool
+* @example _.isEmpty(myObject);
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

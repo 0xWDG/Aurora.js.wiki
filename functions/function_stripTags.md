@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function stripTags
 
-##### `_('.wrapper').stripTags()`
+#### `_('.wrapper').stripTags()`
 stripTags strip HTML tags of a object<br>
-* @param object object
+* @param object object Wrapper
+* @return null
 * @example _('.codeField').stripTags();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -6,10 +6,13 @@
  	|______|  (_)   \____/  |______/
 # Function _
 
-##### `_('.wrapper')._(configKey,set)`
+#### <s>`_('.wrapper')._(configKey,set)`</s>
 Display/Set config<br>
-* @param object object
-* @param configKey config parameter
-* @example _()._('version');
+* @param object [object] Wrapper
+* @param string configKey config parameter
+* @example _._('version');
 * @deprecated set SET WILL BE REMOVED.
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Deprecated
+Warning will be removed in [0](https://github.com/wesdegroot/_.js/wiki/Changed_in_0)
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

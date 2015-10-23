@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function emulatejQuery
 
-##### `_('.wrapper').emulatejQuery()`
+#### `_('.wrapper').emulatejQuery()`
 emulate jQuery's $ script :D<br>
-* @param object object
-* @example _().emulatejQuery();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @return this
+* @example _.emulatejQuery();
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

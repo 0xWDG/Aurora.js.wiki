@@ -6,10 +6,10 @@
  	|______|  (_)   \____/  |______/
 # Function camelize
 
-##### `_('.wrapper').camelize(str)`
+#### `_('.wrapper').camelize(str)`
 camelize a string<br>
-* @param object object
+* @param object [object] Wrapper
 * @param string str the string
 * @return string
-* @example _().camelize('hi, i am wesley');
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @example _.camelize('hi, i am wesley');
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

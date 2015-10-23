@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function requireSSL
 
-##### `_('.wrapper').requireSSL()`
+#### `_('.wrapper').requireSSL()`
 this make "SSL" / "HTTPS" required<br>
-* @param object object
-* @example _().requireSSL();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @return this
+* @example _.requireSSL();
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

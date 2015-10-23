@@ -6,8 +6,9 @@
  	|______|  (_)   \____/  |______/
 # Function noConflict
 
-##### `_('.wrapper').noConflict()`
-Enables noConflict mode, so _() can also be W()<br>
-* @param object object
-* @example var W = _().noConflict();
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+#### `_('.wrapper').noConflict()`
+Enables noConflict mode, so _()/_ can also be W()<br>
+* @param object [object] Wrapper
+* @return this
+* @example var W = _.noConflict();
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

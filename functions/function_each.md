@@ -6,10 +6,12 @@
  	|______|  (_)   \____/  |______/
 # Function each
 
-##### `_('.wrapper').each(myArr,callback_int)`
+#### `_('.wrapper').each(myArr,callback_int)`
 Walk trough array and peform callback<br>
-* @param object object
-* @return true
-* @example _().each(['a','b','c'], function(i,v){alert('count '+i+', value: '+v);});
-* @example _().each({a:'b',c:'d'}, function(i,v){alert('key '+i+', value: '+v);});
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+* @param object [object] Wrapper
+* @param array myArr Array to walk trough
+* @param function callback_int Callback function to call
+* @return array
+* @example _.each(['a','b','c'], function(i,v){alert('count '+i+', value: '+v);});
+* @example _.each({a:'b',c:'d'}, function(i,v){alert('key '+i+', value: '+v);});
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
