@@ -12,7 +12,4 @@
 * @param object myObject object to test
 * @return bool
 * @example _.isBlank(myObject);
-</table>##### Example:
-`_.isBlank(myObject);`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

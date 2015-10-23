@@ -13,7 +13,4 @@
 * @param string pattern the pattern
 * @return bool
 * @example _.startsWith('hi, i am wesley', 'hi');
-</table>##### Example:
-`_.startsWith('hi, i am wesley', 'hi');`<br><br>
-
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
