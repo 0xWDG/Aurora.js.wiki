@@ -4,7 +4,8 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     Pre-Release
+ 	                     Pre Release
+ 	                          v0.0.7
 # Function capitalize
 
 #### `_.capitalize(str)`
