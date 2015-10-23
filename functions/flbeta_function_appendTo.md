@@ -13,13 +13,13 @@
 <br />append element to...<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>?</td><td>?</td><td>TODO</td><td>Required</td></tr></table>
 #### Todo:
 MAKE
 
 
 #### Example:
-`_.appendTo('Message');`<br><br>
+`_.appendTo(...);`<br><br>
 
 
 #### Returns:
