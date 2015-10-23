@@ -133,5 +133,7 @@ And if we're manipulating HTML then we'll do this
             while (len--)
             {
                 this[len].innerHTML = 'MyModuleCode is running smoothly!';
-            };
+            }
+        };
     }
+
