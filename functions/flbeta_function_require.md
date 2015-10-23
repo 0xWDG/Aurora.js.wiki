@@ -6,8 +6,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     Pre Release
- 	                          v0.0.7
+ 	                     v0.0.7 Beta
 # Function require
 
 #### `_.require(jsArray,Callback,local)`
