@@ -10,7 +10,7 @@
 <br />loadExtension Tries to load a extension (module)<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td></td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table>
 #### Deprecated!
 Warning will be removed in [0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)
 

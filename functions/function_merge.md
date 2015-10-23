@@ -10,7 +10,7 @@
 <br />merge objects to one<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td></td><td>Optional</td></tr><tr><td>object</td><td>obj1</td><td></td><td>Required</td></tr><tr><td>object</td><td>obj2</td><td></td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj1</td><td>Object to merge</td><td>Required</td></tr><tr><td>object</td><td>obj2</td><td>Object to merge</td><td>Required</td></tr></table>
 #### Example:
 `_.merge(obj1, obj2);`<br><br>
 

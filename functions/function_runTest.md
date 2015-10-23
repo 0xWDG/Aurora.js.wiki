@@ -10,7 +10,7 @@
 <br />runTest Run a test [internal, external use.]<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td></td><td>Optional</td></tr><tr><td>object</td><td>testCase</td><td></td><td>Required</td></tr><tr><td>object</td><td>expectedResult</td><td></td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>testCase</td><td>test case</td><td>Required</td></tr><tr><td>object</td><td>expectedResult</td><td>expected Result</td><td>Required</td></tr></table>
 #### Example:
 `_.runTest(_().someFunction(), 'haha');`<br><br>
 
