@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').css(read,write)`
 <br />css read, or write css<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what</td><td>Optional</td></tr></table>
 #### Example:

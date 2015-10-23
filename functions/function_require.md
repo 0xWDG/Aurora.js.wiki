@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').require(jsArray,Callback,local)`
 <br />Load/Require a javascript file<br />if a file is starting with _ then it is a _.js module<br />DO not use _ as first character on own modules! (unless you do a pull request.)<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string|array</td><td>jsArray</td><td>the</td><td>Required</td></tr><tr><td>function</td><td>Callback</td><td>the</td><td>Required</td></tr><tr><td>[bool]</td><td>[local]</td><td>if</td><td>Optional</td></tr></table>
 #### Example:

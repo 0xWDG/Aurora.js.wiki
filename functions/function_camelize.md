@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').camelize(str)`
 <br />camelize a string<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the</td><td>Required</td></tr></table>
 #### Example:

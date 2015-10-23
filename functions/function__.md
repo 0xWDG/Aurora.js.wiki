@@ -8,7 +8,7 @@
 
 #### <s>`_('.wrapper')._(configKey,set)`</s>
 <br />Display/Set config<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>configKey</td><td>config</td><td>Required</td></tr></table>
 #### Deprecated!

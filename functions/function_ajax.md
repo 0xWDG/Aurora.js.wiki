@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').ajax(url,options)`
 <br />Loads a page AJAX<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>Url</td><td>Required</td></tr><tr><td>object</td><td>options</td><td>extra</td><td>Required</td></tr></table>
 #### Example:

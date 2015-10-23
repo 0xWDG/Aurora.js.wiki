@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').ajaxPOST(form,callback)`
 <br />ajaxPost Posts a form, tru ajax.<br />Please not call this function yourself, unless you know what you are doing!<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>form</td><td>Form</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>callback</td><td>Required</td></tr></table>
 #### Example:

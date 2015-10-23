@@ -8,7 +8,7 @@
 
 #### `_('.wrapper').truncate(length,truncation)`
 <br />truncate is a object undefined?<br>
-* 
+
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>length</td><td>length</td><td>Required</td></tr><tr><td>string</td><td>truncation</td><td>truncation</td><td>Required</td></tr></table>
 #### Example:
