@@ -37,6 +37,11 @@ Append a element to...
 
 <br>
 
+##### `_.supportTouch()`
+Does the client support touch (events)?
+
+<br>
+
 ##### `_().(...)`
 ....
 
