@@ -22,17 +22,6 @@ Yes we're global since v0.0.6! [Issue #12](https://github.com/wesdegroot/_.js/is
 
 <br>
 
-##### `_().(...)`
-....
-
-<br>
-
-## Deprecated
-##### `_().(...)`
-....
-
-<br>
-
 ## New
 ##### `_().type(...)`
 Get type of object
