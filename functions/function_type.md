@@ -13,4 +13,6 @@ What kind of object is parsed?<br>
 * @return string
 * @example _.type(function(){});
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.type(function(){});`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -12,4 +12,6 @@ stripTags strip HTML tags of a object<br>
 * @return null
 * @example _('.codeField').stripTags();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_('.codeField').stripTags();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

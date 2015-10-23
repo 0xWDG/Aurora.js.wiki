@@ -13,4 +13,6 @@ isEmpty is a object empty?<br>
 * @return bool
 * @example _.isEmpty(myObject);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isEmpty(myObject);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

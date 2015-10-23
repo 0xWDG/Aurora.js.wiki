@@ -12,4 +12,6 @@ stripScripts strip Scripts from a object<br>
 * @return null
 * @example _('.codeField').stripScripts();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_('.codeField').stripScripts();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

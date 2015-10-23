@@ -14,4 +14,6 @@ Loads a page AJAX<br>
 * @return bool
 * @example _('.wrapper').ajax(url, options);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_('.wrapper').ajax(url, options);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

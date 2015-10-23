@@ -15,4 +15,6 @@ Walk trough array and peform callback<br>
 * @example _.each(['a','b','c'], function(i,v){alert('count '+i+', value: '+v);});
 * @example _.each({a:'b',c:'d'}, function(i,v){alert('key '+i+', value: '+v);});
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.each(['a','b','c'], function(i,v){alert('count '+i+', value: '+v);});`<br><br>`_.each({a:'b',c:'d'}, function(i,v){alert('key '+i+', value: '+v);});`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

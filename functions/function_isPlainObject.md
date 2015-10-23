@@ -13,4 +13,6 @@ Check to see if an object is a plain object (created using "{}" or "new Object")
 * @return bool
 * @example _.isPlainObject(function(){});
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isPlainObject(function(){});`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

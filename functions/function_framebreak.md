@@ -12,4 +12,6 @@ If i'm in a frame, please break out of it<br>
 * @return false
 * @example _.framebreak();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.framebreak();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -14,4 +14,6 @@ truncate is a object undefined?<br>
 * @return bool
 * @example _('.wrapper').truncate(length[, truncation]);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_('.wrapper').truncate(length[, truncation]);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

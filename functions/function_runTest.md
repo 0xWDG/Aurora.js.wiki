@@ -14,4 +14,6 @@ runTest Run a test [internal, external use.]<br>
 * @return bool
 * @example _.runTest(_().someFunction(), 'haha');
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.runTest(_().someFunction(), 'haha');`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

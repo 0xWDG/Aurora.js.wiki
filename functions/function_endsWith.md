@@ -14,4 +14,6 @@ endsWith does a string ends With the thing?<br>
 * @return bool
 * @example _.endsWith('hi, i am wesley', 'wesley');
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.endsWith('hi, i am wesley', 'wesley');`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

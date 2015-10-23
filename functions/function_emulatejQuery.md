@@ -12,4 +12,6 @@ emulate jQuery's $ script :D<br>
 * @return this
 * @example _.emulatejQuery();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.emulatejQuery();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

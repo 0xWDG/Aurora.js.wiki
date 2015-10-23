@@ -14,4 +14,6 @@ merge objects to one<br>
 * @return object
 * @example _.merge(obj1, obj2);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.merge(obj1, obj2);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

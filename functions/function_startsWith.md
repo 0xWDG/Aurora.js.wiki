@@ -14,4 +14,6 @@ startsWith does a string starts With the thing?<br>
 * @return bool
 * @example _.startsWith('hi, i am wesley', 'hi');
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.startsWith('hi, i am wesley', 'hi');`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

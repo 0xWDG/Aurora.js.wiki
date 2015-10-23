@@ -13,4 +13,6 @@ unescape the HTML<br>
 * @return string
 * @example _.unescapeHTML(str);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.unescapeHTML(str);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -14,4 +14,6 @@ Format sort of sprintf<br>
 * @return string
 * @example _.format('my %s', 'wesley');
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.format('my %s', 'wesley');`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

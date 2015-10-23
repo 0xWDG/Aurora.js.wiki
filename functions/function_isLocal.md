@@ -12,4 +12,6 @@ Are we running local?<br>
 * @return bool
 * @example _.isLocal();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isLocal();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

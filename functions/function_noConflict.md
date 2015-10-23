@@ -12,4 +12,6 @@ Enables noConflict mode, so _()/_ can also be W()<br>
 * @return this
 * @example var W = _.noConflict();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`var W = _.noConflict();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

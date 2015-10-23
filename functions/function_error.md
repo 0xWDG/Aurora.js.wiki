@@ -13,4 +13,6 @@ Throw a error (why would you ever do that?)<br>
 * @return null
 * @example _.error('Message');
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.error('Message');`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

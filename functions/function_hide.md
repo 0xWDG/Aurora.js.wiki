@@ -12,4 +12,6 @@ Hide a object from the website<br>
 * @return this
 * @example _('.wrapper').hide();
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_('.wrapper').hide();`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

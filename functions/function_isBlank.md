@@ -13,4 +13,6 @@ isBlank is a object blank?<br>
 * @return bool
 * @example _.isBlank(myObject);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isBlank(myObject);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -13,4 +13,6 @@ Is it a fly? or a function?<br>
 * @return bool
 * @example _.isFunction(function(){});
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isFunction(function(){});`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

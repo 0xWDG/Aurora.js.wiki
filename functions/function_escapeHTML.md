@@ -13,4 +13,6 @@ escape the HTML<br>
 * @return string
 * @example _.escapeHTML(str);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.escapeHTML(str);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

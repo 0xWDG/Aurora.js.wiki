@@ -13,4 +13,6 @@ isUndefined is a object undefined?<br>
 * @return bool
 * @example _.isUndefined(myObject);
 ##### Example:
-{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+`_.isUndefined(myObject);`<br><br>
+
+</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
