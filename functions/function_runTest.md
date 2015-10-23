@@ -4,8 +4,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                   Final Release
- 	                          v0.0.6
+ 	                   v0.0.6 Final
 # Function runTest
 
 #### `_.runTest(testCase,expectedResult)`
