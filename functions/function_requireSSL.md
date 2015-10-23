@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function requireSSL
 
-#### `_('.wrapper').requireSSL()`
+#### `_.requireSSL()`
 <br />this make "SSL" / "HTTPS" required<br>
 
 #### Parameter list

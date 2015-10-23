@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function runTest
 
-#### `_('.wrapper').runTest(testCase,expectedResult)`
+#### `_.runTest(testCase,expectedResult)`
 <br />runTest Run a test [internal, external use.]<br>
 
 #### Parameter list

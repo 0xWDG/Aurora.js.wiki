@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function noConflict
 
-#### `_('.wrapper').noConflict()`
+#### `_.noConflict()`
 <br />Enables noConflict mode, so _()/_ can also be W()<br>
 
 #### Parameter list

@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function on
 
-#### `_('.wrapper').on(myEvent,callback)`
+#### `_.on(myEvent,callback)`
 <br />On ... event<br>
 
 #### Parameter list

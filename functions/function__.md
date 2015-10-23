@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function _
 
-#### <s>`_('.wrapper')._(configKey,set)`</s>
+#### <s>`_._(configKey,set)`</s>
 <br />Display/Set config<br>
 
 #### Parameter list

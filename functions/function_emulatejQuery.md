@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function emulatejQuery
 
-#### `_('.wrapper').emulatejQuery()`
+#### `_.emulatejQuery()`
 <br />emulate jQuery's $ script :D<br>
 
 #### Parameter list

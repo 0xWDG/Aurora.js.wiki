@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function toArray
 
-#### `_('.wrapper').toArray(str)`
+#### `_.toArray(str)`
 <br />string to array<br>
 
 #### Parameter list

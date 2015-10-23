@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isUndefined
 
-#### `_('.wrapper').isUndefined(thing)`
+#### `_.isUndefined(thing)`
 <br />isUndefined is a object undefined?<br>
 
 #### Parameter list

@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function framebreak
 
-#### `_('.wrapper').framebreak()`
+#### `_.framebreak()`
 <br />If i'm in a frame, please break out of it<br>
 
 #### Parameter list

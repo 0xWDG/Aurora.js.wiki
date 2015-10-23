@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function includes
 
-#### `_('.wrapper').includes(str,pattern)`
+#### `_.includes(str,pattern)`
 <br />includes does a string includes the thing?<br>
 
 #### Parameter list

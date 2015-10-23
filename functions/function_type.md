@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function type
 
-#### `_('.wrapper').type(obj)`
+#### `_.type(obj)`
 <br />What kind of object is parsed?<br>
 
 #### Parameter list

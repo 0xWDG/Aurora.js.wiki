@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function capitalize
 
-#### `_('.wrapper').capitalize(str)`
+#### `_.capitalize(str)`
 <br />capitalize a string<br>
 
 #### Parameter list

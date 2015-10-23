@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isFunction
 
-#### `_('.wrapper').isFunction(obj)`
+#### `_.isFunction(obj)`
 <br />Is it a fly? or a function?<br>
 
 #### Parameter list

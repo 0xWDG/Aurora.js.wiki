@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function map
 
-#### `_('.wrapper').map(arr,callback_int)`
+#### `_.map(arr,callback_int)`
 <br />Walk trough the array, and perform a function<br>
 
 #### Parameter list

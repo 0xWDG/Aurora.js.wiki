@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isArray
 
-#### `_('.wrapper').isArray(obj)`
+#### `_.isArray(obj)`
 <br />Must be important enough that everyone need this!<br>
 
 #### Parameter list

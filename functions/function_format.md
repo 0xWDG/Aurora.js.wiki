@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function format
 
-#### `_('.wrapper').format()`
+#### `_.format()`
 <br />Format sort of sprintf<br>
 
 #### Parameter list

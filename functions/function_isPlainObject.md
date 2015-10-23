@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isPlainObject
 
-#### `_('.wrapper').isPlainObject(obj)`
+#### `_.isPlainObject(obj)`
 <br />Check to see if an object is a plain object (created using "{}" or "new Object").<br>
 
 #### Parameter list

@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function $
 
-#### `_('.wrapper').$()`
+#### `_.$()`
 <br />Easter egg ;)<br>
 
 #### Parameter list

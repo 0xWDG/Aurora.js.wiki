@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isLocal
 
-#### `_('.wrapper').isLocal()`
+#### `_.isLocal()`
 <br />Are we running local?<br>
 
 #### Parameter list

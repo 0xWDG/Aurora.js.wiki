@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function isEmpty
 
-#### `_('.wrapper').isEmpty(check)`
+#### `_.isEmpty(check)`
 <br />isEmpty is a object empty?<br>
 
 #### Parameter list

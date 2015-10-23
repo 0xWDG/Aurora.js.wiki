@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function endsWith
 
-#### `_('.wrapper').endsWith(str,pattern)`
+#### `_.endsWith(str,pattern)`
 <br />endsWith does a string ends With the thing?<br>
 
 #### Parameter list

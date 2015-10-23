@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function error
 
-#### `_('.wrapper').error(msg)`
+#### `_.error(msg)`
 <br />Throw a error (why would you ever do that?)<br>
 
 #### Parameter list

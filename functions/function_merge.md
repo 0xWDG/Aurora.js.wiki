@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function merge
 
-#### `_('.wrapper').merge()`
+#### `_.merge()`
 <br />merge objects to one<br>
 
 #### Parameter list

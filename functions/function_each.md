@@ -6,7 +6,7 @@
  	|______|  (_)   \____/  |______/
 # Function each
 
-#### `_('.wrapper').each(myArr,callback_int)`
+#### `_.each(myArr,callback_int)`
 <br />Walk trough array and peform callback<br>
 
 #### Parameter list
