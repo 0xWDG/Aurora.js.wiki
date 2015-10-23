@@ -17,6 +17,6 @@
 
 
 #### Returns:
-Array
+false
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
