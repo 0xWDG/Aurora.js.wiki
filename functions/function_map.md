@@ -4,7 +4,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                   v0.0.6 Final
+ 	                    v0.0.6 Final
 # Function map
 
 #### `_.map(arr,callback_int)`
