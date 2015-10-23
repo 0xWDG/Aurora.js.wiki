@@ -10,7 +10,7 @@
 <br />scroll To Bottom<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr></table>
 #### Example:
 `_('.wrapper').scrollToBottom();`<br><br>
 

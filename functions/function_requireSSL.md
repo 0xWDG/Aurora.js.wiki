@@ -10,7 +10,7 @@
 <br />this make "SSL" / "HTTPS" required<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td></td><td>Optional</td></tr></table>
 #### Example:
 `_.requireSSL();`<br><br>
 

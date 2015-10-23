@@ -10,7 +10,7 @@
 <br />Merge the contents of two or more objects together into the first object.<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>bool</td><td>[deep]</td><td>Deep?</td><td>Optional</td></tr><tr><td>object</td><td>object</td><td>Object1</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Object2</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr><tr><td>bool</td><td>[deep]</td><td></td><td>Optional</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr></table>
 #### Example:
 `_.extend(true,{apple:0,chicken:{weight:52,price:100},cherry:97},{chicken:{price:200},durian:100});`<br><br>
 
