@@ -13,4 +13,5 @@ includes does a string includes the thing?<br>
 * @param string pattern the pattern
 * @return bool
 * @example _.includes('hi, i am wesley', 'hi');
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

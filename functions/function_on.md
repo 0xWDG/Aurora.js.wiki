@@ -16,4 +16,5 @@ On ... event<br>
 * @example _('.wrapper').html('x').on('mousemove', true); // Remove.
 * @example _('.wrapper').on('mousemove', function(){console.log('moved');});
 * @example _('.wrapper').on('mousemove', true); // Remove.
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

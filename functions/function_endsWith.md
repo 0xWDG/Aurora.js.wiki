@@ -13,4 +13,5 @@ endsWith does a string ends With the thing?<br>
 * @param string pattern the pattern
 * @return bool
 * @example _.endsWith('hi, i am wesley', 'wesley');
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

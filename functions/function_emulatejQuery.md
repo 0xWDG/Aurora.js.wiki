@@ -11,4 +11,5 @@ emulate jQuery's $ script :D<br>
 * @param object [object] Wrapper
 * @return this
 * @example _.emulatejQuery();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

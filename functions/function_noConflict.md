@@ -11,4 +11,5 @@ Enables noConflict mode, so _()/_ can also be W()<br>
 * @param object [object] Wrapper
 * @return this
 * @example var W = _.noConflict();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

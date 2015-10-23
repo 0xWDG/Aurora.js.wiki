@@ -11,4 +11,5 @@ show a object from the website<br>
 * @param object object Wrapper
 * @return this
 * @example _('.wrapper').show();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

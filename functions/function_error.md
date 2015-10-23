@@ -12,4 +12,5 @@ Throw a error (why would you ever do that?)<br>
 * @param string message
 * @return null
 * @example _.error('Message');
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

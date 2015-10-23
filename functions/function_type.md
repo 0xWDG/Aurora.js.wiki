@@ -12,4 +12,5 @@ What kind of object is parsed?<br>
 * @param object obj Object to test
 * @return string
 * @example _.type(function(){});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

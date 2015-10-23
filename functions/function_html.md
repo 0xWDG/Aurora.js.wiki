@@ -13,4 +13,5 @@ place html in a object from the website<br>
 * @return this
 * @example _('.wrapper').html('hi, i\'m new'); //Write
 * @example _('.wrapper').html(); //Read
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

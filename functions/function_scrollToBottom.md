@@ -11,4 +11,5 @@ scroll To Bottom<br>
 * @param object object Wrapper
 * @return bool
 * @example _('.wrapper').scrollToBottom();
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

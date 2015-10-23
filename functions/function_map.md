@@ -13,4 +13,5 @@ Walk trough the array, and perform a function<br>
 * @param function callback_int Callback function to call
 * @return array
 * @example _.map(['a','b','c'], function(i,v){alert('item '+i+', value: '+v);});
-</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+##### Example:
+{}</table><br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
