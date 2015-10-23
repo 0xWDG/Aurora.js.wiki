@@ -4,6 +4,8 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
+ 	                   Final Release
+ 	                          v0.0.6
 # Function html
 
 #### `_('.wrapper').html(data)`

@@ -4,6 +4,8 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
+ 	                   Final Release
+ 	                          v0.0.6
 # Function require
 
 #### `_.require(jsArray,Callback,local)`
