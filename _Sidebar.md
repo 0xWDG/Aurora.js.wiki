@@ -11,7 +11,7 @@
 ------
 
 Stable:
-- [x] [v0.0.5](https://github.com/wesdegroot/_.js/wiki/Changed_in_005)
+- [x] [v0.0.6](https://github.com/wesdegroot/_.js/wiki/Changed_in_006)
 
 Beta:
-- [x] [v0.0.6](https://github.com/wesdegroot/_.js/wiki/Changed_in_006)
+- [x] [v0.0.7](https://github.com/wesdegroot/_.js/wiki/Changed_in_007)
