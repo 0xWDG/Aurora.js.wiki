@@ -8,7 +8,8 @@
 # ⚠️ Function _
 
 #### ⚠️ <s>`_._(configKey,set)`</s>
-<br />##### 🚧 DO NOT USE ANYMORE!!!<br>
+<br />
+##### 🚧 DO NOT USE ANYMORE!!!<br>
 Display/Set config<br>
 
 #### Parameter list

@@ -8,7 +8,8 @@
 # ⚠️ Function loadExtension
 
 #### ⚠️ <s>`_.loadExtension(src,callback)`</s>
-<br />##### 🚧 DO NOT USE ANYMORE!!!<br>
+<br />
+##### 🚧 DO NOT USE ANYMORE!!!<br>
 loadExtension Tries to load a extension (module)<br>
 
 #### Parameter list
