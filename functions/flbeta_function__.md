@@ -4,6 +4,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
+ 	                     Pre-Release
 # Function _
 
 #### <s>`_._(configKey,set)`</s>
@@ -22,4 +23,4 @@ Warning will be removed in [v0](https://github.com/wesdegroot/_.js/wiki/Changed_
 #### Returns:
 
 
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

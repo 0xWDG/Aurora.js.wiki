@@ -4,6 +4,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
+ 	                     Pre-Release
 # Function loadExtension
 
 #### <s>`_.loadExtension(src,callback)`</s>
@@ -22,4 +23,4 @@ Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Chan
 #### Returns:
 Array
 
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
