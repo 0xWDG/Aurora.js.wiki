@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function appendTo
 
-#### ⚠️ `_.appendTo()`
+#### 📝 `_.appendTo()`
 <br />append element to...<br>
 
 #### Parameter list

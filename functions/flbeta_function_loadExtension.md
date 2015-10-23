@@ -7,10 +7,11 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.7 Beta
-# Function loadExtension
+# ⚠️ Function loadExtension
 
 #### ⚠️ <s>`_.loadExtension(src,callback)`</s>
-<br />loadExtension Tries to load a extension (module)<br>
+<br />##### 🚧 DO NOT USE ANYMORE!!!<br>
+loadExtension Tries to load a extension (module)<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table>
