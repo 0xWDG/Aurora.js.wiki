@@ -7,7 +7,7 @@
 # Function error
 
 #### `_('.wrapper').error(msg)`
-Throw a error (why would you ever do that?)<br>
+<br />Throw a error (why would you ever do that?)<br>
 * @param object [object] Wrapper
 * @param string message
 * @return null

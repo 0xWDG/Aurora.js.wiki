@@ -7,7 +7,7 @@
 # Function extend
 
 #### `_('.wrapper').extend()`
-Merge the contents of two or more objects together into the first object.<br>
+<br />Merge the contents of two or more objects together into the first object.<br>
 * @param object object Wrapper
 * @param bool [deep] Deep?
 * @param object object Object1

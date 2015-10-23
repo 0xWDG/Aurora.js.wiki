@@ -7,7 +7,7 @@
 # Function hide
 
 #### `_('.wrapper').hide()`
-Hide a object from the website<br>
+<br />Hide a object from the website<br>
 * @param object object Wrapper
 * @return this
 * @example _('.wrapper').hide();

@@ -7,7 +7,7 @@
 # Function emulatejQuery
 
 #### `_('.wrapper').emulatejQuery()`
-emulate jQuery's $ script :D<br>
+<br />emulate jQuery's $ script :D<br>
 * @param object [object] Wrapper
 * @return this
 * @example _.emulatejQuery();

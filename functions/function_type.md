@@ -7,7 +7,7 @@
 # Function type
 
 #### `_('.wrapper').type(obj)`
-What kind of object is parsed?<br>
+<br />What kind of object is parsed?<br>
 * @param object [object] Wrapper
 * @param object obj Object to test
 * @return string

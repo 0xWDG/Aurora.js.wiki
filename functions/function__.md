@@ -7,7 +7,7 @@
 # Function _
 
 #### <s>`_('.wrapper')._(configKey,set)`</s>
-Display/Set config<br>
+<br />Display/Set config<br>
 * @param object [object] Wrapper
 * @param string configKey config parameter
 * @example _._('version');

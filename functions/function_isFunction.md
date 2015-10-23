@@ -7,7 +7,7 @@
 # Function isFunction
 
 #### `_('.wrapper').isFunction(obj)`
-Is it a fly? or a function?<br>
+<br />Is it a fly? or a function?<br>
 * @param object [object] Wrapper
 * @param object obj object to test
 * @return bool

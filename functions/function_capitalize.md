@@ -7,7 +7,7 @@
 # Function capitalize
 
 #### `_('.wrapper').capitalize(str)`
-capitalize a string<br>
+<br />capitalize a string<br>
 * @param object [object] Wrapper
 * @param string str the string
 * @return string

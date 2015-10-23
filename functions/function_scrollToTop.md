@@ -7,7 +7,7 @@
 # Function scrollToTop
 
 #### `_('.wrapper').scrollToTop()`
-scroll To Bottom<br>
+<br />scroll To Bottom<br>
 * @param object object Wrapper
 * @return bool
 * @example _('.wrapper').scrollToTop();

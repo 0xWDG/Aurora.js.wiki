@@ -7,7 +7,7 @@
 # Function noConflict
 
 #### `_('.wrapper').noConflict()`
-Enables noConflict mode, so _()/_ can also be W()<br>
+<br />Enables noConflict mode, so _()/_ can also be W()<br>
 * @param object [object] Wrapper
 * @return this
 * @example var W = _.noConflict();

@@ -7,7 +7,7 @@
 # Function isPlainObject
 
 #### `_('.wrapper').isPlainObject(obj)`
-Check to see if an object is a plain object (created using "{}" or "new Object").<br>
+<br />Check to see if an object is a plain object (created using "{}" or "new Object").<br>
 * @param object [object] Wrapper
 * @param object obj Object to test
 * @return bool

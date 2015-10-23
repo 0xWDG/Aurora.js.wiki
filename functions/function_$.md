@@ -7,7 +7,7 @@
 # Function $
 
 #### `_('.wrapper').$()`
-Easter egg ;)<br>
+<br />Easter egg ;)<br>
 * @param object [object] Wrapper
 * @return this
 * @example _.$();

@@ -7,7 +7,7 @@
 # Function framebreak
 
 #### `_('.wrapper').framebreak()`
-If i'm in a frame, please break out of it<br>
+<br />If i'm in a frame, please break out of it<br>
 * @param object [object] Wrapper
 * @return false
 * @example _.framebreak();

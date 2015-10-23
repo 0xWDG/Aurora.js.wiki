@@ -7,7 +7,7 @@
 # Function map
 
 #### `_('.wrapper').map(arr,callback_int)`
-Walk trough the array, and perform a function<br>
+<br />Walk trough the array, and perform a function<br>
 * @param object [object] Wrapper
 * @param array arr Array to parse
 * @param function callback_int Callback function to call

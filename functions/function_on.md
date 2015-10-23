@@ -7,7 +7,7 @@
 # Function on
 
 #### `_('.wrapper').on(myEvent,callback)`
-On ... event<br>
+<br />On ... event<br>
 * @param object [object] Wrapper
 * @param string myEvent event
 * @param function|bool callback Function to use|remove

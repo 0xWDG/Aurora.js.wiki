@@ -7,7 +7,7 @@
 # Function isArray
 
 #### `_('.wrapper').isArray(obj)`
-Must be important enough that everyone need this!<br>
+<br />Must be important enough that everyone need this!<br>
 * @param object [object] Wrapper
 * @param object obj object to test
 * @return bool

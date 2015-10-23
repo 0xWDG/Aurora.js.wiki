@@ -7,7 +7,7 @@
 # Function startsWith
 
 #### `_('.wrapper').startsWith(str,pattern)`
-startsWith does a string starts With the thing?<br>
+<br />startsWith does a string starts With the thing?<br>
 * @param object [object] Wrapper
 * @param string str the string
 * @param string pattern the pattern

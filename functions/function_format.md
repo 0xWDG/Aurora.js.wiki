@@ -7,7 +7,7 @@
 # Function format
 
 #### `_('.wrapper').format()`
-Format sort of sprintf<br>
+<br />Format sort of sprintf<br>
 * @param object [object] Wrapper
 * @param string str String
 * @param string ... Options

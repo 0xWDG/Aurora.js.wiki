@@ -7,7 +7,7 @@
 # Function isLocal
 
 #### `_('.wrapper').isLocal()`
-Are we running local?<br>
+<br />Are we running local?<br>
 * @param object [object] Wrapper
 * @return bool
 * @example _.isLocal();

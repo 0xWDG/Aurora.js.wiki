@@ -7,7 +7,7 @@
 # Function escapeHTML
 
 #### `_('.wrapper').escapeHTML(str)`
-escape the HTML<br>
+<br />escape the HTML<br>
 * @param object [object] Wrapper
 * @param string str string to escape
 * @return string

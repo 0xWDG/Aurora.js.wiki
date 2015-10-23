@@ -7,7 +7,7 @@
 # Function ajax
 
 #### `_('.wrapper').ajax(url,options)`
-Loads a page AJAX<br>
+<br />Loads a page AJAX<br>
 * @param object object Wrapper
 * @param string url Url to get
 * @param object options extra options

@@ -7,7 +7,7 @@
 # Function each
 
 #### `_('.wrapper').each(myArr,callback_int)`
-Walk trough array and peform callback<br>
+<br />Walk trough array and peform callback<br>
 * @param object [object] Wrapper
 * @param array myArr Array to walk trough
 * @param function callback_int Callback function to call

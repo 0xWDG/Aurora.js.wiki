@@ -7,7 +7,7 @@
 # Function truncate
 
 #### `_('.wrapper').truncate(length,truncation)`
-truncate is a object undefined?<br>
+<br />truncate is a object undefined?<br>
 * @param object object Wrapper
 * @param string length length (default: 30)
 * @param string truncation truncation after the truncate (default: ...)

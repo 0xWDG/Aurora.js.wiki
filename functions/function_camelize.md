@@ -7,7 +7,7 @@
 # Function camelize
 
 #### `_('.wrapper').camelize(str)`
-camelize a string<br>
+<br />camelize a string<br>
 * @param object [object] Wrapper
 * @param string str the string
 * @return string

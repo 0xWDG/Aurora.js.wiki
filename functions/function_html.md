@@ -7,7 +7,7 @@
 # Function html
 
 #### `_('.wrapper').html(data)`
-place html in a object from the website<br>
+<br />place html in a object from the website<br>
 * @param object object Wrapper
 * @param string [data] HTML to write
 * @return this

@@ -7,7 +7,7 @@
 # Function require
 
 #### `_('.wrapper').require(jsArray,Callback,local)`
-Load/Require a javascript file<br />if a file is starting with _ then it is a _.js module<br />DO not use _ as first character on own modules! (unless you do a pull request.)<br>
+<br />Load/Require a javascript file<br />if a file is starting with _ then it is a _.js module<br />DO not use _ as first character on own modules! (unless you do a pull request.)<br>
 * @param object [object] Wrapper
 * @param string|array jsArray the array of files to load (or string)
 * @param function Callback the Callback function

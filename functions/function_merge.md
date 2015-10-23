@@ -7,7 +7,7 @@
 # Function merge
 
 #### `_('.wrapper').merge()`
-merge objects to one<br>
+<br />merge objects to one<br>
 * @param object [object] Wrapper
 * @param object obj1 Object to merge
 * @param object obj2 Object to merge

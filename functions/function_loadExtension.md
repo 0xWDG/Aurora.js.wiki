@@ -7,7 +7,7 @@
 # Function loadExtension
 
 #### <s>`_('.wrapper').loadExtension(src,callback)`</s>
-loadExtension Tries to load a extension (module)<br>
+<br />loadExtension Tries to load a extension (module)<br>
 * @deprecated 0.0.4
 * @removed 0.1.0
 * @param object [object] Wrapper

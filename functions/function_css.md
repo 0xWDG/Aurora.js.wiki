@@ -7,7 +7,7 @@
 # Function css
 
 #### `_('.wrapper').css(read,write)`
-css read, or write css<br>
+<br />css read, or write css<br>
 * @param object object Wrapper
 * @param string read what to read
 * @param string [write] what to write

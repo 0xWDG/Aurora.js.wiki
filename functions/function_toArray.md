@@ -7,7 +7,7 @@
 # Function toArray
 
 #### `_('.wrapper').toArray(str)`
-string to array<br>
+<br />string to array<br>
 * @param object [object] Wrapper
 * @param string|object str string/object to put in the array
 * @return array
