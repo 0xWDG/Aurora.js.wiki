@@ -12,8 +12,14 @@
 * @param string str the string
 * @return string
 * @example _.camelize('hi, i am wesley');
+
 # Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the</td><td>Required</td></tr></table>##### Example:
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the</td><td>Required</td></tr></table>
+##### Example:
 `_.camelize('hi, i am wesley');`<br><br>
+
+
+##### Returns:
+Array
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

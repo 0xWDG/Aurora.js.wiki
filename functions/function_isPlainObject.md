@@ -12,8 +12,14 @@
 * @param object obj Object to test
 * @return bool
 * @example _.isPlainObject(function(){});
+
 # Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object</td><td>Required</td></tr></table>##### Example:
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object</td><td>Required</td></tr></table>
+##### Example:
 `_.isPlainObject(function(){});`<br><br>
+
+
+##### Returns:
+Array
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

@@ -14,8 +14,14 @@
 * @param [bool] [local] if set to true then load the local copy.
 * @return null
 * @example _.require(['a','r','ra','y'], function(){doSomeThing();});
+
 # Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string|array</td><td>jsArray</td><td>the</td><td>Required</td></tr><tr><td>function</td><td>Callback</td><td>the</td><td>Required</td></tr><tr><td>[bool]</td><td>[local]</td><td>if</td><td>Optional</td></tr></table>##### Example:
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string|array</td><td>jsArray</td><td>the</td><td>Required</td></tr><tr><td>function</td><td>Callback</td><td>the</td><td>Required</td></tr><tr><td>[bool]</td><td>[local]</td><td>if</td><td>Optional</td></tr></table>
+##### Example:
 `_.require(['a','r','ra','y'], function(){doSomeThing();});`<br><br>
+
+
+##### Returns:
+Array
 
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
