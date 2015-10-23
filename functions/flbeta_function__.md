@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function _
 
-#### <s>`_._(configKey,set)`</s>
+#### ⚠️ <s>`_._(configKey,set)`</s>
 <br />Display/Set config<br>
 
 #### Parameter list
