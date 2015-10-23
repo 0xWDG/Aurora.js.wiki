@@ -9,11 +9,11 @@
  	                     v0.0.7 Beta
 # Function appendTo
 
-#### `_('.wrapper').appendTo()`
+#### `_.appendTo()`
 <br />append element to...<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>?</td><td>?</td><td>TODO</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>?</td><td>?</td><td>TODO</td><td>Required</td></tr></table>
 #### Todo:
 MAKE
 
