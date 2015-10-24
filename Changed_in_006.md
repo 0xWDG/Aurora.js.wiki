@@ -73,7 +73,7 @@ OR
 
 
 # Removed
-##### `_._(value, setValue)`;
+##### `_._(value, setValue);`
 
 setValue is removed.
 
