@@ -9,8 +9,12 @@
  	                     v0.0.7 Beta
 # 💡 Function _error
 
-#### 💡 `_._error(functionname,message)`
+#### ⛔️ 💡 `_._error(functionname,message)`
 <br />Internal use for error.<br>
+
+## Internal Function!
+⛔️ Please do **not** use for plugins!
+
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table>
