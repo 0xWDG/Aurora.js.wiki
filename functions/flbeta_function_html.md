@@ -9,13 +9,13 @@
  	                     v0.0.7 Beta
 # Function html
 
-#### `_('.wrapper').html(data)`
+#### `_('.wrapper').html(data,append)`
 <br />place html in a object from the website<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>[data]</td><td>HTML to write</td><td>Optional</td></tr></table>
 #### Example:
-`_('.wrapper').html('hi, i\'m new'); //Write`<br><br>`_('.wrapper').html(); //Read`<br><br>
+`_('.wrapper').html('hi, i\'m new'); //Write`<br><br>`_('.wrapper').html('hi, i\'m new', true); //Append`<br><br>`_('.wrapper').html(); //Read`<br><br>
 
 
 #### Returns:

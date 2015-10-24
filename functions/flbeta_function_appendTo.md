@@ -7,19 +7,15 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.7 Beta
-# 📝 Function appendTo
+# 💡 Function appendTo
 
-#### 📝 `_.appendTo()`
+#### 💡 `_.appendTo(to)`
 <br />append element to...<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>?</td><td>?</td><td>TODO</td><td>Required</td></tr></table>
-#### Todo:
-MAKE
-
-
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>to</td><td>Append to</td><td>Required</td></tr></table>
 #### Example:
-`_.appendTo(...);`<br><br>
+`_("<b>Hi!</b>").appendTo(".inner");`<br><br>
 
 
 #### Returns:
