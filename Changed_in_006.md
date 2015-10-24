@@ -70,3 +70,11 @@ OR
     _('.wrapper').on('mousemove', true); // Remove.
 
     // but the onClick is still useable!
+
+
+# Removed
+##### _._(value, setValue);
+
+setValue is removed.
+
+New usage: `_._('value');`
