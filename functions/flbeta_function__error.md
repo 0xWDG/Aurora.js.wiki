@@ -7,22 +7,26 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.7 Beta
-# 💡 Function _error
+# Function _error
 
-#### ⛔️ 💡 `_._error(functionname,message)`
+#### ⛔️ `_._error(functionname,message)`
 <br />Internal use for error.<br>
 
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table><br>
+
 #### Example:
 `_.error('Functionname', 'Message');`<br><br>
 
+<br>
 
 #### Returns:
 null
 
+<br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

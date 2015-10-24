@@ -13,12 +13,15 @@
 <br />Display/Set config<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>configKey</td><td>config parameter</td><td>Required</td></tr></table>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>configKey</td><td>config parameter</td><td>Required</td></tr></table><br>
+
 #### Example:
 `_._('version');`<br><br>
 
+<br>
 
 #### Returns:
 
 
+<br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
