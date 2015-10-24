@@ -46,3 +46,25 @@ Does the client support touch (events)?
 ....
 
 <br>
+
+# New Pre Defined Variables
+##### `_.browser`
+
+Browser info<br>
+
+* (bool) `_.browser.ie`
+* (bool) `_.browser.firefox` 
+* (bool) `_.browser.safari` 
+* (bool) `_.browser.opera` 
+* (bool) `_.browser.edge`
+* (bool) `_.browser.chrome`
+* (string) `_.browser.userAgent`
+* (bool) `_.browser.supportTouch`
+
+<br>
+
+##### `_.getBrowser`
+
+Browser name
+
+<br>
