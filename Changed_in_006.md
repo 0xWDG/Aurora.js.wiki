@@ -73,8 +73,8 @@ OR
 
 
 # Removed
-##### `_._(value, setValue);`
+##### `_._(configKey, set);`
 
-setValue is removed.
+set is removed.
 
 New usage: `_._('value');`
