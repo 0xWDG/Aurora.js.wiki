@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function runTest
 
-#### `_('.wrapper').runTest(testCase,expectedResult)`
-<br /><br /> css read, or write css<br /><br>
+#### `_.runTest(testCase,expectedResult)`
+<br /><br /> runTest Run a test [internal, external use.]<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what to read</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what to write</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>testCase</td><td>test case</td><td>Required</td></tr><tr><td>object</td><td>expectedResult</td><td>expected Result</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').css('width', '10px')`<br><br>
+`     _.runTest(_().someFunction(), 'haha')`<br><br>
 
 <br>
 
 #### Returns:
-null
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

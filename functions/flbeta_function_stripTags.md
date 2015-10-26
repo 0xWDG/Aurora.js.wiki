@@ -7,28 +7,21 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.7 Beta
-# ⚠️ Function stripTags
+# Function stripTags
 
-#### ⚠️ <s>`_.stripTags()`</s>
-<br />
-##### 🚧 DO NOT USE ANYMORE!!!<br>
-<br /> loadExtension Tries to load a extension (module)<br /><br>
-
-## Deprecated!
-Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)
-
-<br>
+#### `_('.wrapper').stripTags()`
+<br /><br /> stripTags strip HTML tags of a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.loadExtension(src, callback)`<br><br>
+`     _('.codeField').stripTags()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

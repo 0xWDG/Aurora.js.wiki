@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function stripScripts
 
-#### `_.stripScripts()`
-<br /><br /> isUndefined is a object undefined?<br /><br>
+#### `_('.wrapper').stripScripts()`
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isUndefined(myObject)`<br><br>
+`     _('.codeField').stripScripts()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

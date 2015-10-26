@@ -10,18 +10,18 @@
 # Function isUndefined
 
 #### `_.isUndefined(thing)`
-<br /><br /> Enables noConflict mode, so _()/_ can also be W()<br /><br>
+<br /><br /> isUndefined is a object undefined?<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     var W = _.noConflict()`<br><br>
+`     _.isUndefined(myObject)`<br><br>
 
 <br>
 
 #### Returns:
-this
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
