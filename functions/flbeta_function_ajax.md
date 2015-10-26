@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function ajax
 
-#### `_('.wrapper').ajax(url,options)`
+#### `_('.wrapper').ajax(url, options)`
 <br /><br /> Loads a page AJAX<br /><br>
 
 #### Parameter list

@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function css
 
-#### `_('.wrapper').css(read,write)`
+#### `_('.wrapper').css(read, write)`
 <br /><br /> css read, or write css<br /><br>
 
 #### Parameter list

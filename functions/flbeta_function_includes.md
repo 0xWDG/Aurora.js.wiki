@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function includes
 
-#### `_.includes(str,pattern)`
+#### `_.includes(str, pattern)`
 <br /><br /> includes does a string includes the thing?<br /><br>
 
 #### Parameter list

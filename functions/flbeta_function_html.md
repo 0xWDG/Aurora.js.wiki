@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function html
 
-#### `_('.wrapper').html(data,append)`
+#### `_('.wrapper').html(data, append)`
 <br /><br /> place html in a object from the website<br /><br>
 
 #### Parameter list

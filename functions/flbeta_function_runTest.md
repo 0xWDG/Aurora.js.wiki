@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function runTest
 
-#### `_.runTest(testCase,expectedResult)`
+#### `_.runTest(testCase, expectedResult)`
 <br /><br /> runTest Run a test [internal, external use.]<br /><br>
 
 #### Parameter list

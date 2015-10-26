@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function _error
 
-#### ⛔️ `_._error(functionname,message)`
+#### ⛔️ `_._error(functionname, message)`
 <br /><br /> Internal use for error.<br /><br>
 
 ## Internal Function!

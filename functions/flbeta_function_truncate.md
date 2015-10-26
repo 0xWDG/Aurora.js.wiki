@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function truncate
 
-#### `_('.wrapper').truncate(length,truncation)`
+#### `_('.wrapper').truncate(length, truncation)`
 <br /><br /> truncate is a object undefined?<br /><br>
 
 #### Parameter list

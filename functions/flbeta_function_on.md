@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function on
 
-#### `_('.wrapper').on(myEvent,callback)`
+#### `_('.wrapper').on(myEvent, callback)`
 <br /><br /> On ... event<br /><br>
 
 #### Parameter list

@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function endsWith
 
-#### `_.endsWith(str,pattern)`
+#### `_.endsWith(str, pattern)`
 <br /><br /> endsWith does a string ends With the thing?<br /><br>
 
 #### Parameter list

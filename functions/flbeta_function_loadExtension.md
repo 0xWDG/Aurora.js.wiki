@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # ⚠️ Function loadExtension
 
-#### ⚠️ <s>`_.loadExtension(src,callback)`</s>
+#### ⚠️ <s>`_.loadExtension(src, callback)`</s>
 <br />
 ##### 🚧 DO NOT USE ANYMORE!!!<br>
 <br /> loadExtension Tries to load a extension (module)<br /><br>

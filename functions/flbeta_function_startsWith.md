@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function startsWith
 
-#### `_.startsWith(str,pattern)`
+#### `_.startsWith(str, pattern)`
 <br /><br /> startsWith does a string starts With the thing?<br /><br>
 
 #### Parameter list

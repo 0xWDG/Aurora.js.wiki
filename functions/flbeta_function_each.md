@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function each
 
-#### `_.each(myArr,callback_int)`
+#### `_.each(myArr, callback_int)`
 <br /><br /> Walk trough array and peform callback<br /><br>
 
 #### Parameter list

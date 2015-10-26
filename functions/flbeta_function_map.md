@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function map
 
-#### `_.map(arr,callback_int)`
+#### `_.map(arr, callback_int)`
 <br /><br /> Walk trough the array, and perform a function<br /><br>
 
 #### Parameter list

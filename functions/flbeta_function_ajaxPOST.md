@@ -9,7 +9,7 @@
  	                     v0.0.7 Beta
 # Function ajaxPOST
 
-#### `_('.wrapper').ajaxPOST(form,callback)`
+#### `_('.wrapper').ajaxPOST(form, callback)`
 <br /><br /> ajaxPost Posts a form, tru ajax.<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
 
 #### Parameter list
