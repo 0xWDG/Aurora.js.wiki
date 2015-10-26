@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function toArray
 
-#### `_.toArray(str)`
-<br /><br /> string to array<br /><br>
+#### `_('.wrapper').toArray(str)`
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string|object</td><td>str</td><td>string/object to put in the array</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.toArray(str)`<br><br>`     _.toArray({my:'super',object:'rocks!'})`<br><br>
+`     _('.codeField').stripScripts()`<br><br>
 
 <br>
 
 #### Returns:
-array
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

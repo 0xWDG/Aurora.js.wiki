@@ -10,18 +10,18 @@
 # Function capitalize
 
 #### `_.capitalize(str)`
-<br /><br /> capitalize a string<br /><br>
+<br /><br /> runTest Run a test [internal, external use.]<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>testCase</td><td>test case</td><td>Required</td></tr><tr><td>object</td><td>expectedResult</td><td>expected Result</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.capitalize('hi, i am wesley')`<br><br>
+`     _.runTest(_().someFunction(), 'haha')`<br><br>
 
 <br>
 
 #### Returns:
-string
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

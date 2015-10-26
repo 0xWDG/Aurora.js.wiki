@@ -9,14 +9,14 @@
  	                     v0.0.7 Beta
 # Function isLocal
 
-#### `_.isLocal()`
-<br /><br /> Are we running local?<br /><br>
+#### `_('.wrapper').isLocal()`
+<br /><br /> Loads a page AJAX<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>Url to get</td><td>Required</td></tr><tr><td>object</td><td>options</td><td>extra options</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isLocal()`<br><br>
+`     _('.wrapper').ajax(url, options)`<br><br>
 
 <br>
 
