@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function type
 
-#### `_('.wrapper').type(obj)`
+#### `_.type(obj)`
 <br />     What kind of object is parsed?<br />     *<br />     */<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-
+`     _.type(function(){})`<br><br>
 
 <br>
 
 #### Returns:
-
+string
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
