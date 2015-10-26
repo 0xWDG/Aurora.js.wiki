@@ -10,18 +10,18 @@
 # Function css
 
 #### `_('.wrapper').css(read,write)`
-<br />css read, or write css<br>
+<br />     css read, or write css<br />     *<br />     @param object object Wrapper<br />     @param string read what to read<br />     @param string [write] what to write<br />     @example _('.wrapper').css('width', '10px')<br />     */<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what to read</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what to write</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`_('.wrapper').css('width', '10px');`<br><br>
+
 
 <br>
 
 #### Returns:
-null
+
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

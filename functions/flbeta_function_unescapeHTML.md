@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function unescapeHTML
 
-#### `_.unescapeHTML(str)`
-<br />unescape the HTML<br>
+#### `_('.wrapper').unescapeHTML(str)`
+<br />     unescape the HTML<br />     *<br />     @param object [object] Wrapper<br />     @param string str string to escape<br />     @return string<br />     @example _.unescapeHTML(str)<br />     */<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>string to escape</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`_.unescapeHTML(str);`<br><br>
+
 
 <br>
 
 #### Returns:
-string
+
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

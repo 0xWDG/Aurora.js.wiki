@@ -9,19 +9,19 @@
  	                     v0.0.7 Beta
 # Function noConflict
 
-#### `_.noConflict()`
-<br />Enables noConflict mode, so _()/_ can also be W()<br>
+#### `_('.wrapper').noConflict()`
+<br />     Enables noConflict mode, so _()/_ can also be W()<br />     *<br />     @param object [object] Wrapper<br />     @return this<br />     @example var W = _.noConflict()<br />     */<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`var W = _.noConflict();`<br><br>
+
 
 <br>
 
 #### Returns:
-this
+
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
