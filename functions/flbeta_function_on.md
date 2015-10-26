@@ -10,7 +10,7 @@
 # Function on
 
 #### `_('.wrapper').on(myEvent,callback)`
-<br /><br /> On ... event<br /><br />/<br>
+<br /><br /> On ... event<br /><br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>myEvent</td><td>event</td><td>Required</td></tr><tr><td>function|bool</td><td>callback</td><td>Function to use|remove</td><td>Required</td></tr></table><br>

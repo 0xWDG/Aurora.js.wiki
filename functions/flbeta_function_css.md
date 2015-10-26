@@ -10,7 +10,7 @@
 # Function css
 
 #### `_('.wrapper').css(read,write)`
-<br /><br /> css read, or write css<br /><br />/<br>
+<br /><br /> css read, or write css<br /><br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what to read</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what to write</td><td>Optional</td></tr></table><br>
