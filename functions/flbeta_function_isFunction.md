@@ -10,7 +10,7 @@
 # Function isFunction
 
 #### `_('.wrapper').isFunction(obj)`
-<br />     Is it a fly? or a function?<br />     *<br />     @param object [object] Wrapper<br />     @param object obj object to test<br />     @return bool<br />     @example _.isFunction(function(){})<br />     */<br>
+<br />     Is it a fly? or a function?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

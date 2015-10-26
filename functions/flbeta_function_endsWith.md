@@ -10,7 +10,7 @@
 # Function endsWith
 
 #### `_('.wrapper').endsWith(str,pattern)`
-<br />     endsWith does a string ends With the thing?<br />     *<br />     @param object [object] Wrapper<br />     @param string str the string<br />     @param string pattern the pattern<br />     @return bool<br />     @example _.endsWith('hi, i am wesley', 'wesley')<br />     */<br>
+<br />     endsWith does a string ends With the thing?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

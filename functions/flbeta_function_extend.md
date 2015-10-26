@@ -10,7 +10,7 @@
 # Function extend
 
 #### `_('.wrapper').extend()`
-<br />     Merge the contents of two or more objects together into the first object.<br />     *<br />     @param object object Wrapper<br />     @param bool [deep] Deep?<br />     @param object object Object1<br />     @param object object Object2<br />     @return object<br />     @example _.extend(true,{apple:0,chicken:{weight:52,price:100},cherry:97},{chicken:{price:200},durian:100})<br />     */<br>
+<br />     Merge the contents of two or more objects together into the first object.<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

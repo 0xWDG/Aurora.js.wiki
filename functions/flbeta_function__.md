@@ -10,7 +10,7 @@
 # Function _
 
 #### `_('.wrapper')._(configKey)`
-<br />     Display/Set config<br />     *<br />     @param object [object] Wrapper<br />     @param string configKey config parameter<br />     @example _._('version')<br />     */<br>
+<br />     Display/Set config<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

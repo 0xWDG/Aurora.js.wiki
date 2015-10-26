@@ -10,7 +10,7 @@
 # Function isUndefined
 
 #### `_('.wrapper').isUndefined(thing)`
-<br />     isUndefined is a object undefined?<br />     *<br />     @param object [object] Wrapper<br />     @param object thing object to test<br />     @return bool<br />     @example _.isUndefined(myObject)<br />     */<br>
+<br />     isUndefined is a object undefined?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

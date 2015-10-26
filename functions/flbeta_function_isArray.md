@@ -10,7 +10,7 @@
 # Function isArray
 
 #### `_('.wrapper').isArray(obj)`
-<br />     Must be important enough that everyone need this!<br />     *<br />     @param object [object] Wrapper<br />     @param object obj object to test<br />     @return bool<br />     @example _.isArray(['my', 'array'])<br />     */<br>
+<br />     Must be important enough that everyone need this!<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

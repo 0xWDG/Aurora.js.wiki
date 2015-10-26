@@ -10,7 +10,7 @@
 # Function scrollToTop
 
 #### `_('.wrapper').scrollToTop()`
-<br />     scroll To Bottom<br />     *<br />     @param object object Wrapper<br />     @return bool<br />     @example _('.wrapper').scrollToTop()<br />     */<br>
+<br />     scroll To Bottom<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

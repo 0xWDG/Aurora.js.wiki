@@ -10,7 +10,7 @@
 # Function appendTo
 
 #### `_('.wrapper').appendTo(to)`
-<br />     append element to...<br />     *<br />     @new v0.0.7<br />     @param object [object] Wrapper<br />     @param string to Append to<br />     @return null<br />     @example _("<b>Hi!</b>").appendTo(".inner")<br />     */<br>
+<br />     append element to...<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

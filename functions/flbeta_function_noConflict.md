@@ -10,7 +10,7 @@
 # Function noConflict
 
 #### `_('.wrapper').noConflict()`
-<br />     Enables noConflict mode, so _()/_ can also be W()<br />     *<br />     @param object [object] Wrapper<br />     @return this<br />     @example var W = _.noConflict()<br />     */<br>
+<br />     Enables noConflict mode, so _()/_ can also be W()<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

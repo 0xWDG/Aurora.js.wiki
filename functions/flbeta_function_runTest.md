@@ -10,7 +10,7 @@
 # Function runTest
 
 #### `_('.wrapper').runTest(testCase,expectedResult)`
-<br />     runTest Run a test [internal, external use.]<br />     *<br />     @param object [object] Wrapper<br />     @param object testCase test case<br />     @param object expectedResult expected Result<br />     @return bool<br />     @example _.runTest(_().someFunction(), 'haha')<br />     */<br>
+<br />     runTest Run a test [internal, external use.]<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

@@ -10,7 +10,7 @@
 # Function escapeHTML
 
 #### `_('.wrapper').escapeHTML(str)`
-<br />     escape the HTML<br />     *<br />     @param object [object] Wrapper<br />     @param string str string to escape<br />     @return string<br />     @example _.escapeHTML(str)<br />     */<br>
+<br />     escape the HTML<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

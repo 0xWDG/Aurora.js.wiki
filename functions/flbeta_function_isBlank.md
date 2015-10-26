@@ -10,7 +10,7 @@
 # Function isBlank
 
 #### `_('.wrapper').isBlank(check)`
-<br />     isBlank is a object blank?<br />     *<br />     @param object [object] Wrapper<br />     @param object myObject object to test<br />     @return bool<br />     @example _.isBlank(myObject)<br />     */<br>
+<br />     isBlank is a object blank?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

@@ -10,7 +10,7 @@
 # Function isPlainObject
 
 #### `_('.wrapper').isPlainObject(obj)`
-<br />     Check to see if an object is a plain object (created using "{}" or "new Object").<br />     *<br />     @param object [object] Wrapper<br />     @param object obj Object to test<br />     @return bool<br />     @example _.isPlainObject(function(){})<br />     */<br>
+<br />     Check to see if an object is a plain object (created using "{}" or "new Object").<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

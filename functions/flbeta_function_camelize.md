@@ -10,7 +10,7 @@
 # Function camelize
 
 #### `_('.wrapper').camelize(str)`
-<br />     camelize a string<br />     *<br />     @param object [object] Wrapper<br />     @param string str the string<br />     @return string<br />     @example _.camelize('hi, i am wesley')<br />     */<br>
+<br />     camelize a string<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

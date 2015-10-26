@@ -10,7 +10,7 @@
 # Function stripScripts
 
 #### `_('.wrapper').stripScripts()`
-<br />     stripScripts strip Scripts from a object<br />     *<br />     @param object object Wrapper<br />     @return null<br />     @example _('.codeField').stripScripts()<br />     */<br>
+<br />     stripScripts strip Scripts from a object<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

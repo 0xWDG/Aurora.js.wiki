@@ -10,7 +10,7 @@
 # Function loadExtension
 
 #### `_('.wrapper').loadExtension(src,callback)`
-<br />     loadExtension Tries to load a extension (module)<br />     *<br />     @deprecated 0.0.4<br />     @removed 0.1.0<br />     @param object [object] Wrapper<br />     @return bool<br />     @example _.loadExtension(src, callback)<br />     */<br>
+<br />     loadExtension Tries to load a extension (module)<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

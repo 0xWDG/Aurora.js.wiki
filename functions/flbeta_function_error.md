@@ -10,7 +10,7 @@
 # Function error
 
 #### `_('.wrapper').error(msg)`
-<br />     Throw a error (why would you ever do that?)<br />     *<br />     @param object [object] Wrapper<br />     @param string message<br />     @return null<br />     @example _.error('Message')<br />     */<br>
+<br />     Throw a error (why would you ever do that?)<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

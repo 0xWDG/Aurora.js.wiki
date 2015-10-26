@@ -10,7 +10,7 @@
 # Function show
 
 #### `_('.wrapper').show()`
-<br />     show a object from the website<br />     *<br />     @param object object Wrapper<br />     @return this<br />     @example _('.wrapper').show()<br />     */<br>
+<br />     show a object from the website<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

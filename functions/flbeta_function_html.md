@@ -10,7 +10,7 @@
 # Function html
 
 #### `_('.wrapper').html(data,append)`
-<br />     place html in a object from the website<br />     *<br />     @param object object Wrapper<br />     @param string [data] HTML to write<br />     @return this<br />     @example _('.wrapper').html('hi, i\'m new') //Write<br />     @example _('.wrapper').html('hi, i\'m new', true) //Append<br />     @example _('.wrapper').html() //Read<br />     */<br>
+<br />     place html in a object from the website<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

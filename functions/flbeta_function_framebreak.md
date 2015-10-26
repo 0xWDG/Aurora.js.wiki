@@ -10,7 +10,7 @@
 # Function framebreak
 
 #### `_('.wrapper').framebreak()`
-<br />     If i'm in a frame, please break out of it<br />     *<br />     @param object [object] Wrapper<br />     @return false<br />     @example _.framebreak()<br />     */<br>
+<br />     If i'm in a frame, please break out of it<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

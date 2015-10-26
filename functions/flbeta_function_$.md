@@ -10,7 +10,7 @@
 # Function $
 
 #### `_('.wrapper').$()`
-<br />     Easter egg ;)<br />     *<br />     @param object [object] Wrapper<br />     @return this<br />     @example _.$()<br />     */<br>
+<br />     Easter egg ;)<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

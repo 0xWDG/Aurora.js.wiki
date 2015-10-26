@@ -10,7 +10,7 @@
 # Function type
 
 #### `_('.wrapper').type(obj)`
-<br />     What kind of object is parsed?<br />     *<br />     @param object [object] Wrapper<br />     @param object obj Object to test<br />     @return string<br />     @example _.type(function(){})<br />     */<br>
+<br />     What kind of object is parsed?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

@@ -10,7 +10,7 @@
 # Function isEmpty
 
 #### `_('.wrapper').isEmpty(check)`
-<br />     isEmpty is a object empty?<br />     *<br />     @param object [object] Wrapper<br />     @param object check object to test<br />     @return bool<br />     @example _.isEmpty(myObject)<br />     */<br>
+<br />     isEmpty is a object empty?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

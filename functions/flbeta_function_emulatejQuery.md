@@ -10,7 +10,7 @@
 # Function emulatejQuery
 
 #### `_('.wrapper').emulatejQuery()`
-<br />     emulate jQuery's $ script :D<br />     *<br />     @param object [object] Wrapper<br />     @return this<br />     @example _.emulatejQuery()<br />     */<br>
+<br />     emulate jQuery's $ script :D<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

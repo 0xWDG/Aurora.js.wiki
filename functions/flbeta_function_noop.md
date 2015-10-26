@@ -10,7 +10,7 @@
 # Function noop
 
 #### `_('.wrapper').noop()`
-<br />     Function what don't do a thing...<br />     *<br />     @new v0.0.7<br />     @param object [object] Wrapper<br />     @return nothing<br />     @example _.noop()<br />     */<br>
+<br />     Function what don't do a thing...<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

@@ -10,7 +10,7 @@
 # Function isLocal
 
 #### `_('.wrapper').isLocal()`
-<br />     Are we running local?<br />     *<br />     @param object [object] Wrapper<br />     @return bool<br />     @example _.isLocal()<br />     */<br>
+<br />     Are we running local?<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

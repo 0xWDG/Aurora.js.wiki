@@ -10,7 +10,7 @@
 # Function toArray
 
 #### `_('.wrapper').toArray(str)`
-<br />     string to array<br />     *<br />     @param object [object] Wrapper<br />     @param string|object str string/object to put in the array<br />     @return array<br />     @example _.toArray(str)<br />     @example _.toArray({my:'super',object:'rocks!'})<br />     */<br>
+<br />     string to array<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>

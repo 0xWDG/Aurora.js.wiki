@@ -10,7 +10,7 @@
 # Function capitalize
 
 #### `_('.wrapper').capitalize(str)`
-<br />     capitalize a string<br />     *<br />     @param object [object] Wrapper<br />     @param string str the string<br />     @return string<br />     @example _.capitalize('hi, i am wesley')<br />     */<br>
+<br />     capitalize a string<br />     *<br />     */<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
