@@ -10,7 +10,7 @@
 # Function isEmpty
 
 #### `_.isEmpty(check)`
-<br />     isEmpty is a object empty?<br />     *<br />     */<br>
+<br /> isEmpty is a object empty?<br /><br />/<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>check</td><td>object to test</td><td>Required</td></tr></table><br>

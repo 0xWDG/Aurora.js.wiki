@@ -10,7 +10,7 @@
 # Function isLocal
 
 #### `_.isLocal()`
-<br />     Are we running local?<br />     *<br />     */<br>
+<br /> Are we running local?<br /><br />/<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>

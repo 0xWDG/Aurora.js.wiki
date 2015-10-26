@@ -10,7 +10,7 @@
 # Function _error
 
 #### ⛔️ `_._error(functionname,message)`
-<br />     Internal use for error.<br />     *<br />     */<br>
+<br /> Internal use for error.<br /><br />/<br>
 
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!

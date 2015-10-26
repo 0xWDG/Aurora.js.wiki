@@ -10,7 +10,7 @@
 # Function stripTags
 
 #### `_('.wrapper').stripTags()`
-<br />     stripTags strip HTML tags of a object<br />     *<br />     */<br>
+<br /> stripTags strip HTML tags of a object<br /><br />/<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
