@@ -10,7 +10,7 @@
 # Function truncate
 
 #### `_('.wrapper').truncate(length,truncation)`
-<br /> truncate is a object undefined?<br /><br />/<br>
+<br /><br /> truncate is a object undefined?<br /><br />/<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>length</td><td>length (default: 30)</td><td>Required</td></tr><tr><td>string</td><td>[truncation]</td><td>truncation after the truncate (default: ...)</td><td>Optional</td></tr></table><br>
