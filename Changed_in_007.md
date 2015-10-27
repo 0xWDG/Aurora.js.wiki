@@ -7,9 +7,9 @@
  	|______|  (_)   \____/  |______/ 
 
 # Changed in v0.0.7
-[![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)
+![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)
 
-Yes, indeed, were using the 'unofficial' JS Standard Code Style (JSSCS)
+Yes, indeed, were using the 'unofficial' JS Standard Code Style (<a href='https://github.com/feross/standard' target='_blank'>JSSCS</a>)
 
 ## Fixed
 ##### `_().(...)`
