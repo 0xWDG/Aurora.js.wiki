@@ -7,6 +7,9 @@
  	|______|  (_)   \____/  |______/ 
 
 # Changed in v0.0.7
+[![js-standard-style](https://cdn.rawgit.com/feross/standard/master/badge.svg)](https://github.com/feross/standard)
+
+Yes, indeed, were using the 'unofficial' JS Standard Code Style (JSSCS)
 
 ## Fixed
 ##### `_().(...)`
@@ -68,3 +71,30 @@ Browser info<br>
 Browser name
 
 <br>
+
+# Other cool new things!
+Supported now!
+
+    window.addEventListener("_.jsLoaded", function() {
+      window.alert("_.js Loaded! (received)")
+    });
+
+`-` Please note that this will only work if you'll use:
+
+`<script type="text/javascript" src="https://raw.githubusercontent.com/wesdegroot/_.js/master/latest/_.js" async></script>`
+
+**async** makes the script (*non-blocking*) and this will give `_.js` the opportunity to fire a event.
+*Please note:* If you make it (*non-blocking*) you'll need to check if `_.js` is loaded!
+This means that for example this will **not** work if the script is *async (non-blocking)*
+
+    <script type='text/javascript' src='........._.js' async></script>
+
+    <div class='inner'>Testing</div>
+
+    <script type='text/javascript'>
+    window.addEventListener("_.jsLoaded", function() {
+      window.alert("_.js Loaded! (received)")
+    });
+
+    _('.inner').html('Hi!'); // Error, _ Undefined!!!
+    </script>
