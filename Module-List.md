@@ -98,3 +98,7 @@
   </td>
  </tr>
 </table>
+
+<br>
+
+Want to make your own module? see [Make own module](https://github.com/wesdegroot/_.js/wiki/Developers_Module)
