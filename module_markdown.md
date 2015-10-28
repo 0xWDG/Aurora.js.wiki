@@ -10,8 +10,8 @@
 
 How to use:
 
-    <script type="text/javascript">
-      _().require("_markdown", function(){ 
+    <script type='text/javascript'>
+      _().require('_markdown', function(){ 
         _('.myMarkDown').markdown(); 
       });
     </script>

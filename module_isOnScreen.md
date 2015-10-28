@@ -14,18 +14,18 @@ Check if object is still on screen, we got 3 options!
 
 ##### Call a function!
 
-    <script type="text/javascript">
-      _().require("_isonscreen", function(){ 
+    <script type='text/javascript'>
+      _().require('_isonscreen', function () {
       
         // Call function when changed
         _('.wrapper').isOnScreen(
-        	function(){
+        	function () {
         		console.log('on Screen');
         	},
-        	function(){
+        	function () {
         		console.log('Terrible, i\'m Lost!')
-        	}); 
-      });
+        	})
+      })
     </script>
     
 <br>
@@ -33,28 +33,28 @@ Check if object is still on screen, we got 3 options!
 ##### Set Class
 *Please Don't forget the `.` on the beginning to say that you set a class*
 
-    <script type="text/javascript">
-      _().require("_isonscreen", function(){ 
+    <script type='text/javascript'>
+      _().require('_isonscreen', function () {
       
         // Change class when changed
         _('.wrapper').isOnScreen(
         	'.classOnScreen', 
         	'.classOffScreen'
-        ); 
-      });
+        );
+      })
     </script>
     
 <br>
 
 ##### Set Style
 
-    <script type="text/javascript">
-      _().require("_isonscreen", function(){ 
+    <script type='text/javascript'>
+      _().require('_isonscreen', function () {
       
         // Change style when changed
         _('.wrapper').isOnScreen(
         	'background: red;', 
         	'background: green;'
-        ); 
-      });
+        )
+      })
     </script>

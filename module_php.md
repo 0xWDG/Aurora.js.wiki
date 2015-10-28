@@ -88,7 +88,7 @@
 Example
 
     <script type="text/javascript">
-      _().require("_php", function(){ 
+      _().require('_php', function(){ 
         _().myPHPFunctionHere();
       });
     </script>

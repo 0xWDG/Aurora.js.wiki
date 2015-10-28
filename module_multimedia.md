@@ -34,8 +34,8 @@
 <br>
 ##### Standard how to use (with before, and after ads)
 
-    <script type="text/javascript">
-      _().require("_multimedia", function() { 
+    <script type='text/javascript'>
+      _().require('_multimedia', function() { 
         _('.myWrapper').multimedia({
           before: 'audio/before.mp3',
           file:   'audio/main.mp3',
@@ -47,8 +47,8 @@
 <br>
 ##### multifiles (with before, and after ads)
 
-    <script type="text/javascript">
-      _().require("_multimedia", function() { 
+    <script type='text/javascript'>
+      _().require('_multimedia', function() { 
         _('.myWrapper').multimedia({
           before: 'audio/before.mp3',
           file:   ['audio/file1.mp3','audio/file2.mp3','audio/file3.mp3'],
@@ -60,8 +60,8 @@
 <br>
 ##### **No** ads:
 
-    <script type="text/javascript">
-      _().require("_multimedia", function() { 
+    <script type='text/javascript'>
+      _().require('_multimedia', function() { 
         _('.myWrapper').multimedia({
           file:   'audio/main.mp3',
         });
@@ -71,8 +71,8 @@
 <br>
 ##### ** Custom config (video) **
 
-    <script type="text/javascript">
-      _().require("_multimedia", function() { 
+    <script type='text/javascript'>
+      _().require('_multimedia', function() { 
         _('.myWrapper').multimedia({
           file:   'audio/main.mp4',
           options: {
@@ -87,8 +87,8 @@
 <br>
 ##### ** custom config, player visible, audio **
 
-    <script type="text/javascript">
-      _().require("_multimedia", function() { 
+    <script type='text/javascript'>
+      _().require('_multimedia', function() { 
         _('.myWrapper').multimedia({
           file:   'audio/main.mp3',
           options: {
