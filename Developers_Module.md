@@ -57,9 +57,14 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
        */
       window._.fn.MYFUNCTIONNAME = function () {
         var len = this.length
+        var fail = false // Example var for "Errors"
     
         while (len--) {
           console.log('Text to console: ' + this[len].innerHTML) // EXAMPLE
+        }
+        
+        if (fail === true) { // Terrible a error happened?!
+          window._._error('#MYMODULENAME#MYFUNCTION', 'Need at least one wrapper') // ONLY IF IT IS A STANDARD MODULE
         }
       }
     }
@@ -68,7 +73,15 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
     if (!window._) {
       window.alert('Please make sure _.js is loaded!')
     } else {
+      // * MYMODULENAMELib
+      // *
+      // * Library for MYMODULENAME
+      // *
+      // * @new v0.0.7
+      // * @see https://github.com/wesdegroot/_.js/wiki/module_MYMODULENAME
+      // * @var function MYMODULENAMELib
       var MYMODULENAMELib = function (params) { }
+
       /**
        * MYMODULENAME
        *
@@ -79,6 +92,16 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
        * @since _.JSVERSION
        */
       window._.fn.MYMODULENAME = MYMODULENAMELib.prototype = {
+        /**
+         * MYFUNCTIONNAME
+         *
+         * MYFUNCTIONNAME Description
+         *
+         * @param object object Wrapper
+         * @param object data MYDATA PARSER
+         * @see https://github.com/wesdegroot/_.js/wiki/module_MYMODULENAME#MYFUNCTIONNAME
+         * @example _().MYFUNCTIONNAME()
+         */
         init: function (data) {
           if (typeof data === 'object') { // EXAMPLE IF NEEDED A OBJECT!
             var len = this.length
