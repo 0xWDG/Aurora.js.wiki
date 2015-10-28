@@ -87,7 +87,7 @@ Supported now!
 *Please note:* If you make it (*non-blocking*) you'll need to check if `_.js` is loaded!
 This means that for example this will **not** work if the script is *async (non-blocking)*
 
-    <script type='text/javascript' src='........._.js' async></script>
+    <script type="text/javascript" src="https://raw.githubusercontent.com/wesdegroot/_.js/master/latest/_.js" async></script>
 
     <div class='inner'>Testing</div>
 
