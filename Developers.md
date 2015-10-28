@@ -22,10 +22,26 @@
  </tr>
 </table>
 
-*Please see the [Coding Guidelines](https://github.com/wesdegroot/_.js/wiki/Coding-Guidelines).*
+<br>
 
-## How to help...
+# Module Developers
+
+Want to make your own module? see [Make own module](https://github.com/wesdegroot/_.js/wiki/Developers_Module)
+
+<br>
+
+# Coding style.
+
+<a href='https://github.com/feross/standard' target='_blank'><img src='https://cdn.rawgit.com/feross/standard/master/badge.svg'></a>
+<br>
+
+## How to help... (Thanks!)
+
 1. Fork this repo (main branch)
 2. Make updates/modules/fixes/enhancements
 3. Make a pull request (don't forget to also make a request pull for this page)
 4. The world thanks you.
+
+<br>
+
+Thanks!
