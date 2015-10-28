@@ -92,9 +92,22 @@ This means that for example this will **not** work if the script is *async (non-
     <div class='inner'>Testing</div>
 
     <script type='text/javascript'>
-    window.addEventListener("_.jsLoaded", function() {
+    window.addEventListener("_.jsLoaded", function () {
       window.alert("_.js Loaded! (received)")
-    });
+    })
 
-    _('.inner').html('Hi!'); // Error, _ Undefined!!!
+    _('.inner').html('Hi!') // Error, _ Undefined!!!
+    </script>
+
+How it works with Async is:
+
+    <script type="text/javascript" src="https://raw.githubusercontent.com/wesdegroot/_.js/master/latest/_.js" async></script>
+
+    <div class='inner'>Testing</div>
+
+    <script type='text/javascript'>
+    window.addEventListener("_.jsLoaded", function () {
+      window.alert("_.js Loaded! (received)")
+      _('.inner').html('Hi!') // Error, _ Undefined!!!
+    })
     </script>
