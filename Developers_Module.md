@@ -8,8 +8,94 @@
 
 # Make your own module!
 
+Hi, Welcome,
+Thanks for visiting this page, and project i hope you'll enjoy.
 
+# How we start
+Create a module *if you want to make it a standard module please use `_` in the beginning!*
 
+Module dir is `Modules/` (Since [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)).
+
+# Coding
+## First lines of code.
+    /*
+                             _
+                            (_)
+                             _    _____
+                            | |  / ____|
+                            | |  | (___
+                        _   | |  \___  \
+         ______    _   | |__| |  ____) |
+        |______|  (_)   \____/  |______/
+                                  v0.0.7 <-- CHANGE THIS
+    
+        https://www.github.com/wesdegroot/_.js/
+        or https://www.wdgwv.com
+
+        Git:     https://github.com/wesdegroot/_.js
+        Todo:    https://github.com/wesdegroot/_.js/issues
+        Licence: https://github.com/wesdegroot/_.js/blob/master/LICENCE.md (CC BY 4.0)
+        Latest:  https://raw.githubusercontent.com/wesdegroot/_.js/master/latest/_.js
+    */
+
+Please note the **CHANGE THIS**, Change it to the version you have used to create this module.
+
+Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Deprecated) do not use those functions.
+
+## Next code!
+### For module with functions
+    if (!window._) {
+      window.alert('Please make sure _.js is loaded!')
+    } else {
+      /**
+       * MYFUNCTIONNAME
+       *
+       * MYFUNCTIONNAME Description
+       *
+       * @param object object Wrapper
+       * @example _().MYFUNCTIONNAME()
+       */
+      window._.fn.MYFUNCTIONNAME = function () {
+        var len = this.length
+    
+        while (len--) {
+          console.log('Text to console: ' + this[len].innerHTML) // EXAMPLE
+        }
+      }
+    }
+
+### For module with library
+    if (!window._) {
+      window.alert('Please make sure _.js is loaded!')
+    } else {
+      var MYMODULENAMELib = function (params) { }
+      /**
+       * MYMODULENAME
+       *
+       * MYMODULENAME Description
+       *
+       * @param object [object] Wrapper (If it needs the wrapper)
+       * @see https://github.com/wesdegroot/_.js/wiki/module_MYMODULENAME
+       * @since _.JSVERSION
+       */
+      window._.fn.MYMODULENAME = MYMODULENAMELib.prototype = {
+        init: function (data) {
+          if (typeof data === 'object') { // EXAMPLE IF NEEDED A OBJECT!
+            var len = this.length
+            while (len--) {
+              console.log('Text to console: ' + this[len].innerHTML) // EXAMPLE
+            }
+          } else {
+            window._._error('#MYMODULENAME#MYFUNCTION') // ONLY IF IT IS A STANDARD MODULE
+          }
+        }
+      }
+    }
+
+# Coding style.
+
+<a href='https://github.com/feross/standard' target='_blank'><img src='https://cdn.rawgit.com/feross/standard/master/badge.svg'></a>
+<br>
 
 
 #### i'd like if my module is in the standard _.js module list!
