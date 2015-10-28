@@ -1,6 +1,6 @@
 [Home](https://github.com/wesdegroot/_.js/wiki)
 
-[Developers](https://github.com/wesdegroot/_.js/wiki/Developers)
+[Developers](https://github.com/wesdegroot/_.js/wiki/Developers) | [Module Developers](https://github.com/wesdegroot/_.js/wiki/Developers_Module)
 
 [Install](https://github.com/wesdegroot/_.js/wiki/Install)
 
