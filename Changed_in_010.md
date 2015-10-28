@@ -15,8 +15,8 @@
 <br>
 
 ## Changed
-##### `_().(...)`
-....
+##### `_().require(...)`
+Module dir is now `Modules/` instead of `latest/modules`
 
 <br>
 
