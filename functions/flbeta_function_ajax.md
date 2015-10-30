@@ -6,7 +6,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     v0.0.7 Beta
+ 	                     v0.0.8 Beta
 # Function ajax
 
 #### `_('.wrapper').ajax(url, options)`

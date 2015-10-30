@@ -6,7 +6,7 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     v0.0.7 Beta
+ 	                     v0.0.8 Beta
 # Function each
 
 #### `_.each(myArr, callback_int)`

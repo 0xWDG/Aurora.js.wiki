@@ -6,10 +6,10 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     v0.0.7 Beta
-# 💡 Function appendTo
+ 	                     v0.0.8 Beta
+# Function appendTo
 
-#### 💡 `_.appendTo(to)`
+#### `_.appendTo(to)`
 <br /><br /> append element to...<br /><br>
 
 #### Parameter list

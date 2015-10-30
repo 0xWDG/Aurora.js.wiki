@@ -6,10 +6,10 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     v0.0.7 Beta
-# 💡 Function noop
+ 	                     v0.0.8 Beta
+# Function noop
 
-#### 💡 `_.noop()`
+#### `_.noop()`
 <br /><br /> Function what don't do a thing...<br /><br>
 
 #### Parameter list

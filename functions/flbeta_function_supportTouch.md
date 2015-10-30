@@ -6,10 +6,10 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                     v0.0.7 Beta
-# 💡 Function supportTouch
+ 	                     v0.0.8 Beta
+# Function supportTouch
 
-#### 💡 `_.supportTouch()`
+#### `_.supportTouch()`
 <br /><br /> Does the client support touch (events)?<br /><br>
 
 #### Parameter list
