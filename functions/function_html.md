@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function html
 
-#### `_('.wrapper').html(data, append)`
-<br /><br /> place html in a object from the website<br /><br>
+#### `_('.wrapper').html(data)`
+<br /> place html in a object from the website<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>[data]</td><td>HTML to write</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').html('hi, i\'m new') //Write`<br><br>`     _('.wrapper').html('hi, i\'m new', true) //Append`<br><br>`     _('.wrapper').html() //Read`<br><br>
+`_('.wrapper').html('hi, i\'m new'); //Write`<br><br>`_('.wrapper').html(); //Read`<br><br>
 
 <br>
 

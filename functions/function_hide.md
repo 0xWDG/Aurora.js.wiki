@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function hide
 
 #### `_('.wrapper').hide()`
-<br /><br /> Hide a object from the website<br /><br>
+<br /> Hide a object from the website<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').hide()`<br><br>
+`_('.wrapper').hide();`<br><br>
 
 <br>
 
