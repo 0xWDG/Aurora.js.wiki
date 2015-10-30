@@ -100,7 +100,7 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
          * @param object object Wrapper
          * @param object data MYDATA PARSER
          * @see https://github.com/wesdegroot/_.js/wiki/module_MYMODULENAME#MYFUNCTIONNAME
-         * @example _().MYFUNCTIONNAME()
+         * @example _. MYFUNCTIONNAME.MYFUNCTIONNAME()
          */
         init: function (data) {
           if (typeof data === 'object') { // EXAMPLE IF NEEDED A OBJECT!
