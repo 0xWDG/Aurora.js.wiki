@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function isLocal
 
 #### `_.isLocal()`
-<br /><br /> Are we running local?<br /><br>
+<br /> Are we running local?<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.isLocal()`<br><br>
+`_.isLocal();`<br><br>
 
 <br>
 

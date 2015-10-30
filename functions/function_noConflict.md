@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function noConflict
 
 #### `_.noConflict()`
-<br /><br /> Enables noConflict mode, so _()/_ can also be W()<br /><br>
+<br /> Enables noConflict mode, so _()/_ can also be W()<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     var W = _.noConflict()`<br><br>
+`var W = _.noConflict();`<br><br>
 
 <br>
 

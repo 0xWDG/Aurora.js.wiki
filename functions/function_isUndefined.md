@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function isUndefined
 
 #### `_.isUndefined(thing)`
-<br /><br /> isUndefined is a object undefined?<br /><br>
+<br /> isUndefined is a object undefined?<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isUndefined(myObject)`<br><br>
+`_.isUndefined(myObject);`<br><br>
 
 <br>
 

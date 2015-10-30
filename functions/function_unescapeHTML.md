@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function unescapeHTML
 
 #### `_.unescapeHTML(str)`
-<br /><br /> unescape the HTML<br /><br>
+<br /> unescape the HTML<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>string to escape</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.unescapeHTML(str)`<br><br>
+`_.unescapeHTML(str);`<br><br>
 
 <br>
 

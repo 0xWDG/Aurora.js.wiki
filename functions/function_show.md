@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function show
 
 #### `_('.wrapper').show()`
-<br /><br /> show a object from the website<br /><br>
+<br /> show a object from the website<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').show()`<br><br>
+`_('.wrapper').show();`<br><br>
 
 <br>
 

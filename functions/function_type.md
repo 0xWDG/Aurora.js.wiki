@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function type
 
 #### `_.type(obj)`
-<br /><br /> What kind of object is parsed?<br /><br>
+<br /> What kind of object is parsed?<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.type(function () { })`<br><br>
+`_.type(function(){});`<br><br>
 
 <br>
 

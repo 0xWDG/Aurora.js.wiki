@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function emulatejQuery
 
 #### `_.emulatejQuery()`
-<br /><br /> emulate jQuery's $ script :D<br /><br>
+<br /> emulate jQuery's $ script :D<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.emulatejQuery()`<br><br>
+`_.emulatejQuery();`<br><br>
 
 <br>
 

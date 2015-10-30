@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+ 	                    v0.0.6 Final
 # Function stripTags
 
 #### `_('.wrapper').stripTags()`
-<br /><br /> stripTags strip HTML tags of a object<br /><br>
+<br /> stripTags strip HTML tags of a object<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.codeField').stripTags()`<br><br>
+`_('.codeField').stripTags();`<br><br>
 
 <br>
 
