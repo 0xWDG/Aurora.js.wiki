@@ -25,7 +25,7 @@ When is it Released...
  </tr>
 ";
 
-for ($i=0; $i < 101; $i++) 
+for ($i=1; $i < 101; $i++) 
 { 
 	if($i<10)      $makeVersion = "00" . $i;
 	elseif($i<100) $makeVersion = "0"  . $i;
@@ -33,7 +33,10 @@ for ($i=0; $i < 101; $i++)
 	$otherVersion = $makeVersion;
     $makeVersion  = substr($makeVersion, 0, 1) . "." . substr($makeVersion, 1, 1) . "." . substr($makeVersion, 2, 1);
 
-    $released = (file_exists("../" . $makeVersion) ? '☑️' : '❌')
+    if (file_exists("../" . $otherVersion) Or file_exists("../_.js.archive/" . $otherVersion))
+    {
+    $released = (file_exists("../" . $otherVersion) ? '☑️' : '❌');
+    // echo "Released {$makeVersion} = {$released}" . PHP_EOL;
 
     $toMD .= "<tr>
     <td>{$makeVersion}</td>
@@ -42,8 +45,9 @@ for ($i=0; $i < 101; $i++)
     <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_{$otherVersion}' target='_blank'>Function list</a></td>
     <td>{$released}</td>
     </tr>";
+	}
 }
 
-$toMD = PHP_EOL."</table>".PHP_EOL;
+$toMD .= PHP_EOL."</table>".PHP_EOL;
 
 file_put_contents("History.md", $toMD);
