@@ -11,24 +11,6 @@
 
 Yes, indeed, were using the 'unofficial' JS Standard Code Style (<a href='https://github.com/feross/standard' target='_blank'>JSSCS</a>)
 
-## Fixed
-##### `_().(...)`
-....
-
-<br>
-
-## Changed
-##### `_().(...)`
-....
-
-<br>
-
-## Deprecated
-##### `_().(...)`
-....
-
-<br>
-
 ## New
 ##### `_.noop()`
 Non-returning function, does nothing.
