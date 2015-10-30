@@ -1,4 +1,4 @@
-_.js<sup>'s</sup> **S**imple **J**ava**S**cript **Parser**<sup><sup>Beta</sup></sup>
+# _.js<sup>'s</sup> <b>S</b>imple <b>J</b>ava<b>S</b>cript <b>Parser</b><sup><sup>Beta</sup></sup>
 
 ---
 
@@ -17,3 +17,11 @@ Commands:
   <td>(window.)console.error</td>
  </tr>
 </table>
+
+---
+
+### Add Custom command (Plugin makers)<sup>Beta</sup> (Not done)
+
+    if (typeof window._.SJSParser !== 'undefined') {
+      window._.JSJParser.extend({command: 'myCmd', exec: 'mySuperCommand'});
+    }
