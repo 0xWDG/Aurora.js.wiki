@@ -4,19 +4,22 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.6 Final
+ 	                    v0.0.7 Final
 # Function $
 
 #### `_.$()`
-<br />Easter egg ;)<br>
+<br /><br /> Easter egg ;)<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table>
-#### Example:
-`_.$();`<br><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
+#### Example:
+`     _.$()`<br><br>
+
+<br>
 
 #### Returns:
 this
 
+<br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

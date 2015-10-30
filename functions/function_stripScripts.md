@@ -4,19 +4,22 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.6 Final
+ 	                    v0.0.7 Final
 # Function stripScripts
 
 #### `_('.wrapper').stripScripts()`
-<br />stripScripts strip Scripts from a object<br>
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table>
-#### Example:
-`_('.codeField').stripScripts();`<br><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
+#### Example:
+`     _('.codeField').stripScripts()`<br><br>
+
+<br>
 
 #### Returns:
 null
 
+<br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)

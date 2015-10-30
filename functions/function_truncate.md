@@ -4,19 +4,22 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.6 Final
+ 	                    v0.0.7 Final
 # Function truncate
 
-#### `_('.wrapper').truncate(length,truncation)`
-<br />truncate is a object undefined?<br>
+#### `_('.wrapper').truncate(length, truncation)`
+<br /><br /> truncate is a object undefined?<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>length</td><td>length (default: 30)</td><td>Required</td></tr><tr><td>string</td><td>truncation</td><td>truncation after the truncate (default: ...)</td><td>Required</td></tr></table>
-#### Example:
-`_('.wrapper').truncate(length[, truncation]);`<br><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>length</td><td>length (default: 30)</td><td>Required</td></tr><tr><td>string</td><td>[truncation]</td><td>truncation after the truncate (default: ...)</td><td>Optional</td></tr></table><br>
 
+#### Example:
+`     _('.wrapper').truncate(length[, truncation])`<br><br>
+
+<br>
 
 #### Returns:
 bool
 
+<br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
