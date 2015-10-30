@@ -4,17 +4,17 @@
     	            _   | |  \___  \
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
- 	                    v0.0.6 Final
+ 	                    v0.0.7 Final
 # Function framebreak
 
 #### `_.framebreak()`
-<br /> If i'm in a frame, please break out of it<br>
+<br /><br /> If i'm in a frame, please break out of it<br /><br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`_.framebreak();`<br><br>
+`     _.framebreak()`<br><br>
 
 <br>
 
