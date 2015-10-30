@@ -23,5 +23,5 @@ Commands:
 ### Add Custom command (Plugin makers)<sup>Beta</sup> (Not done)
 
     if (typeof window._.SJSParser !== 'undefined') {
-      window._.JSJParser.extend({command: 'myCmd', exec: 'mySuperCommand'});
+      window._.SJSParser.extend({command: 'myCmd', exec: 'mySuperCommand'});
     }
