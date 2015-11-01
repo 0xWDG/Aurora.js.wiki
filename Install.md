@@ -21,7 +21,7 @@ if you put the above script in the header of your page, your _.js is always up t
 
 ##### The need to use a specific version? (example v0.0.3)
 
-    <script type="text/javascript" src="https://raw.githubusercontent.com/wesdegroot/_.js/master/003/_.js"></script>
+    <script type="text/javascript" src="https://rawgit.com/wesdegroot/_.js/master/003/_.js"></script>
 
 
 Why to i use github.com as hosting for this project?
