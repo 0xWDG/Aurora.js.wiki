@@ -13,7 +13,7 @@ Put the script on the BOTTOM of your body (to avoid load times, and to make `_.j
 
 ### How to install _.js to your page
 
-    <script type="text/javascript" src="https://goo.gl/VNoXpp"></script>
+    <script type="text/javascript" src="https://goo.gl/qBVbP4"></script>
 
 if you put the above script in the header of your page, your _.js is always up to date!
 
