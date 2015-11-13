@@ -40,9 +40,9 @@ for ($i=1; $i < 101; $i++)
 
     $toMD .= "<tr>
     <td>{$makeVersion}</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v{$makeVersion}' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_{$otherVersion}' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_{$otherVersion}' target='_blank'>Function list</a></td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v{$makeVersion}' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_{$otherVersion}' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_{$otherVersion}' target='_blank'>Function list</a></td>
     <td>{$released}</td>
     </tr>";
 	}

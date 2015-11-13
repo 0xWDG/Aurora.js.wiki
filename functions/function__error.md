@@ -8,7 +8,7 @@
 # Function _error
 
 #### ⛔️ `_._error(functionname, message)`
-<br /><br /> Internal use for error.<br /> Please do use if your plugin is for public domain and a pull request is done<br /> See [wiki/Module Developers](https://github.com/wesdegroot/_.js/wiki/Developers_Module) for more information.<br /><br>
+<br /><br /> Internal use for error.<br /> Please do use if your plugin is for public domain and a pull request is done<br /> See [wiki/Module Developers](https://github.com/wdg/_.js/wiki/Developers_Module) for more information.<br /><br>
 
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
