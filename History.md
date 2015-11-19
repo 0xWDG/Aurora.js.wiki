@@ -24,51 +24,51 @@ When is it Released...
  </tr>
 <tr>
     <td>0.0.1</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.1' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_001' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_001' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.1' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_001' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_001' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.2</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.2' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_002' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_002' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.2' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_002' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_002' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.3</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.3' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_003' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_003' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.3' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_003' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_003' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.4</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.4' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_004' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_004' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.4' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_004' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_004' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.5</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.5' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_005' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_005' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.5' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_005' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_005' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.6</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.6' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_006' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_006' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.6' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_006' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_006' target='_blank'>Function list</a></td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.7</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.7' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_007' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_007' target='_blank'>Function list</a></td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.7' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_007' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_007' target='_blank'>Function list</a></td>
     <td>☑️</td>
     </tr><tr>
     <td>0.0.8</td>
-    <td><a href='https://github.com/wesdegroot/_.js/issues?q=Discuss+v0.0.8' target='_blank'>Discussion</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Changed_in_008' target='_blank'>Wiki</a></td>
-    <td><a href='https://github.com/wesdegroot/_.js/wiki/Function_List_008' target='_blank'>Function list</a></td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.8' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_008' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_008' target='_blank'>Function list</a></td>
     <td>☑️</td>
     </tr>
 </table>
