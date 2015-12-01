@@ -27,6 +27,16 @@
 <br>
 
 ## New
+##### `_.emoij`
+Example _.emoij.nerd gives 🤓
+
+<br>
+
+##### `_.escapeForRegex(...)`
+Make a string regex safe
+
+<br>
+
 ##### `_().(...)`
 ....
 
