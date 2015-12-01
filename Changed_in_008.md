@@ -9,10 +9,10 @@
 # Changed in v0.0.8
 
 ## Fixed
-##### `_().(...)`
-....
-
-<br>
+- New Commits will now include commit message
+- New Commits will now include version
+- New Commits will now include revision
+- New Commits will now include username (ex: @wdg)
 
 ## Changed
 ##### `_().(...)`
@@ -21,8 +21,7 @@
 <br>
 
 ## Deprecated
-##### `_().(...)`
-....
+None
 
 <br>
 
