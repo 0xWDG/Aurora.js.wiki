@@ -28,7 +28,7 @@
 
 ## New
 ##### `_.emoij`
-Example _.emoij.nerd gives 🤓
+Example `_.emoij.nerd` gives `🤓`
 
 <br>
 
