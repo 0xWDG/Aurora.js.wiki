@@ -14,6 +14,14 @@
 - New Commits will now include revision
 - New Commits will now include username (ex: @wdg)
 
+No specific message will be:
+
+ `_.js Auto Commit [v0.0.8 r151201-1] @wdg #16 (Discuss v0.0.8)`
+
+With message will be:
+
+ `MESSAGE [v0.0.8 r151201-1] @wdg #16 (Discuss v0.0.8)`
+
 ## Changed
 ##### `_().(...)`
 ....
