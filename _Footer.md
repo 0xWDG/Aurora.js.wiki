@@ -1,1 +1,1 @@
-© Wesley de Groot • <a href='https://creativecommons.org/licenses/by/4.0/' target='_blank'>CC-BY 4.0</a> • <a href='http://www.wdgwv.com' target='_blank'>WDGWV</a>
+© <a href='http://www.wesleydegroot.nl' target='_blank'>Wesley de Groot</a> • <a href='https://creativecommons.org/licenses/by/4.0/' target='_blank'>CC-BY 4.0</a> • <a href='http://www.wdgwv.com' target='_blank'>WDGWV</a>
