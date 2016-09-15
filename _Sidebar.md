@@ -11,7 +11,7 @@
 ------
 
 Stable:
-- [x] [v0.0.8](https://github.com/wesdegroot/_.js/wiki/Changed_in_007) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
+- [x] [v0.0.7](https://github.com/wesdegroot/_.js/wiki/Changed_in_007) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
 
 Beta:
 - [x] [v0.0.8](https://github.com/wesdegroot/_.js/wiki/Changed_in_008) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta)) 
