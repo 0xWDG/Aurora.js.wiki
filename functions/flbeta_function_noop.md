@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# Function noop
+# 💡 Function noop
 
-#### `_('.wrapper').noop()`
+#### 💡 `_('.wrapper').noop()`
 <br /><br /> Toggle between hidden, and opaque<br /><br>
 
 #### Parameter list

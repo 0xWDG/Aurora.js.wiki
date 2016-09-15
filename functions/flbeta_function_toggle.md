@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# Function toggle
+# 💡 Function toggle
 
-#### `_('.wrapper').toggle()`
+#### 💡 `_('.wrapper').toggle()`
 <br /><br /> Delete cookie data<br /><br>
 
 #### Parameter list

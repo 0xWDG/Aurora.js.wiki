@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# Function stripScripts
+# 💡 Function stripScripts
 
-#### `_('.wrapper').stripScripts()`
+#### 💡 `_('.wrapper').stripScripts()`
 <br /><br /> Get the filesize of a file<br /><br>
 
 #### Parameter list

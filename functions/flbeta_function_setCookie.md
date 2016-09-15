@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# Function setCookie
+# 💡 Function setCookie
 
-#### `_('.wrapper').setCookie(name, value/*, expires, path, domain, secure*/)`
+#### 💡 `_('.wrapper').setCookie(name, value/*, expires, path, domain, secure*/)`
 <br /><br /> Set cookie data<br /><br>
 
 #### Parameter list

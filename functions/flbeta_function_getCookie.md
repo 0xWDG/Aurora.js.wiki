@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# Function getCookie
+# 💡 Function getCookie
 
-#### `_('.wrapper').getCookie(name)`
+#### 💡 `_('.wrapper').getCookie(name)`
 <br /><br /> Get cookie data<br /><br>
 
 #### Parameter list
