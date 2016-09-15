@@ -7,21 +7,21 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function noop
+# Function noop
 
-#### 💡 `_.noop()`
-<br /><br /> Toggle between hidden, and opaque<br /><br>
+#### `_.noop()`
+<br /><br /> Function what don't do a thing...<br /><br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _('.hideOrShowMe').toggle()`<br><br>
+`     _.noop()`<br><br>
 
 <br>
 
 #### Returns:
-null
+nothing
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

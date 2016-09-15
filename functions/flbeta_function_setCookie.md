@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # 💡 Function setCookie
 
-#### 💡 `_('.wrapper').setCookie(name, value/*, expires, path, domain, secure*/)`
+#### 💡 `_('.wrapper').setCookie(name, value)`
 <br /><br /> Set cookie data<br /><br>
 
 #### Parameter list

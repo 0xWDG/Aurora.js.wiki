@@ -9,19 +9,24 @@
  	                     v0.0.8 Beta
 # Function _copy_js
 
-#### `_._copy_js()`
-<br /><br /> merge objects to one<br /><br>
+#### ⛔️ `_._copy_js()`
+<br /><br /> Internal use for loading plugin.<br /> Do not use, if know why this function exists.<br /><br>
+
+## Internal Function!
+⛔️ Please do **not** use for plugins!
+
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj1</td><td>Object to merge</td><td>Required</td></tr><tr><td>object</td><td>obj2</td><td>Object to merge</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.merge(obj1, obj2)`<br><br>
+`     _._copy_js()`<br><br>
 
 <br>
 
 #### Returns:
-object
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

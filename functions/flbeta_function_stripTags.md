@@ -9,19 +9,19 @@
  	                     v0.0.8 Beta
 # Function stripTags
 
-#### `_.stripTags()`
-<br /><br /> isBlank is a object blank?<br /><br>
+#### `_('.wrapper').stripTags()`
+<br /><br /> stripTags strip HTML tags of a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>myObject</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isBlank(myObject)`<br><br>
+`     _('.codeField').stripTags()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

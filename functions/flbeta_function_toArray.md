@@ -10,18 +10,18 @@
 # Function toArray
 
 #### `_.toArray(str)`
-<br /><br /> escape the HTML<br /><br>
+<br /><br /> string to array<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>string to escape</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string|object</td><td>str</td><td>string/object to put in the array</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.escapeHTML(str)`<br><br>
+`     _.toArray(str)`<br><br>`     _.toArray({my:'super', object:'rocks!'})`<br><br>
 
 <br>
 
 #### Returns:
-string
+array
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

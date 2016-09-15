@@ -7,23 +7,16 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# ⚠️ Function isEmpty
+# Function isEmpty
 
-#### ⚠️ <s>`_.isEmpty(check)`</s>
-<br />
-##### 🚧 DO NOT USE ANYMORE!!!<br>
-<br /> loadExtension Tries to load a extension (module)<br /><br>
-
-## Deprecated!
-Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)
-
-<br>
+#### `_.isEmpty(check)`
+<br /><br /> isEmpty is a object empty?<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>check</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.loadExtension(src, callback)`<br><br>
+`     _.isEmpty(myObject)`<br><br>
 
 <br>
 

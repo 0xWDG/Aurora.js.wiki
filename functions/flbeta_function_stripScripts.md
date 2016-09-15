@@ -7,16 +7,16 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function stripScripts
+# Function stripScripts
 
-#### 💡 `_('.wrapper').stripScripts()`
-<br /><br /> Get the filesize of a file<br /><br>
+#### `_('.wrapper').stripScripts()`
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>fileURL</td><td>file url</td><td>Required</td></tr><tr><td>object</td><td>onSize</td><td>return to function</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.getFileSize('https://www.wdgwv.com/logo.png', function (size) {window.alert(size)})`<br><br>
+`     _('.codeField').stripScripts()`<br><br>
 
 <br>
 

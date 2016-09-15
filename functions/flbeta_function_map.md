@@ -9,19 +9,19 @@
  	                     v0.0.8 Beta
 # Function map
 
-#### `_('.wrapper').map(arr, callbackInt)`
-<br /><br /> scroll To Bottom<br /><br>
+#### `_.map(arr, callbackInt)`
+<br /><br /> Walk trough the array, and perform a function<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>array</td><td>arr</td><td>Array to parse</td><td>Required</td></tr><tr><td>function</td><td>callbackInt</td><td>Callback function to call</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').scrollToBottom()`<br><br>
+`     _.map(['a', 'b', 'c'], function (i, v) { window.alert('item ' + i + ', value: ' + v);})`<br><br>
 
 <br>
 
 #### Returns:
-bool
+array
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

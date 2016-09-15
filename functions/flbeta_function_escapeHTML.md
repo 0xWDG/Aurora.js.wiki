@@ -9,19 +9,19 @@
  	                     v0.0.8 Beta
 # Function escapeHTML
 
-#### `_('.wrapper').escapeHTML(str)`
-<br /><br /> stripScripts strip Scripts from a object<br /><br>
+#### `_.escapeHTML(str)`
+<br /><br /> escape the HTML<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>string to escape</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.codeField').stripScripts()`<br><br>
+`     _.escapeHTML(str)`<br><br>
 
 <br>
 
 #### Returns:
-null
+string
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
