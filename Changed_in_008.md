@@ -33,6 +33,26 @@ None
 <br>
 
 ## New
+##### `_.setCookie(...)`
+Create a cookie
+
+<br>
+
+##### `_.getCookie(...)`
+Read a cookie
+
+<br>
+
+##### `_.deleteCookie(...)`
+Delete a cookie
+
+<br>
+
+##### `_.getFileSize(...)`
+Get the filesize
+
+<br>
+
 ##### `_.emoij`
 Example `_.emoij.nerd` gives `🤓`
 
