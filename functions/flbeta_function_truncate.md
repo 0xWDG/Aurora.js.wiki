@@ -9,19 +9,19 @@
  	                     v0.0.8 Beta
 # Function truncate
 
-#### `_('.wrapper').truncate(length, truncation)`
-<br /><br /> truncate is a object undefined?<br /><br>
+#### `_.truncate(length, truncation)`
+<br /><br /> Walk trough array and peform callback<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>length</td><td>length (default: 30)</td><td>Required</td></tr><tr><td>string</td><td>[truncation]</td><td>truncation after the truncate (default: ...)</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>array</td><td>myArr</td><td>Array to walk trough</td><td>Required</td></tr><tr><td>function</td><td>callbackInt</td><td>Callback function to call</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').truncate(length[, truncation])`<br><br>
+`     _.each(['a', 'b', 'c'], function (i, v) { window.alert('count ' + i + ', value: ' + v); })`<br><br>`     _.each({a:'b', c:'d'}, function (i, v) { window.alert('key ' + i + ', value: ' + v); })`<br><br>
 
 <br>
 
 #### Returns:
-bool
+array
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))

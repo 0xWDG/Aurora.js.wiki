@@ -10,18 +10,18 @@
 # Function format
 
 #### `_.format()`
-<br /><br /> Format sort of sprintf<br /><br>
+<br /><br /> Check to see if an object is a plain object (created using "{}" or "new Object").<br /><br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>String</td><td>Required</td></tr><tr><td>string</td><td>...</td><td>Options</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.format('my %s', 'wesley')`<br><br>
+`     _.isPlainObject(function () {})`<br><br>
 
 <br>
 
 #### Returns:
-string
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
