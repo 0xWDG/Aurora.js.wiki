@@ -33,6 +33,8 @@ None
 <br>
 
 ## New
+### Node.js Support.
+
 ##### `_.setCookie(...)`
 Create a cookie
 
