@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # Function $
 
-#### `_.$()`
+#### `_.$(x)`
 <br /><br /> Easter egg ;)<br /><br>
 
 #### Parameter list
@@ -24,4 +24,4 @@
 this
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

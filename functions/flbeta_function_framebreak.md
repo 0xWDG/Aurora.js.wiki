@@ -24,4 +24,4 @@
 false
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function getFileSize
+# Function getFileSize
 
-#### 💡 `_('.wrapper').getFileSize(fileURL, onSize)`
+#### `_('.wrapper').getFileSize(fileURL, onSize)`
 <br /><br /> Get the filesize of a file<br /><br>
 
 #### Parameter list
@@ -24,4 +24,4 @@
 null
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

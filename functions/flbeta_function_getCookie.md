@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function getCookie
+# Function getCookie
 
-#### 💡 `_('.wrapper').getCookie(name)`
+#### `_('.wrapper').getCookie(name)`
 <br /><br /> Get cookie data<br /><br>
 
 #### Parameter list
@@ -24,4 +24,4 @@
 string/bool
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

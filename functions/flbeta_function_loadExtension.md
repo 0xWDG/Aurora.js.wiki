@@ -15,7 +15,7 @@
 <br /> loadExtension Tries to load a extension (module)<br /><br>
 
 ## Deprecated!
-Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010)
+Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_010)
 
 <br>
 
@@ -31,4 +31,4 @@ Warning will be removed in [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Chan
 bool
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

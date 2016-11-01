@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function escapeForRegex
+# Function escapeForRegex
 
-#### 💡 `_.escapeForRegex(str)`
+#### `_.escapeForRegex(str)`
 <br /><br /> Escape a string for safe regex use!<br /><br>
 
 #### Parameter list
@@ -24,4 +24,4 @@
 string
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))

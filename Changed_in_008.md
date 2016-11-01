@@ -22,8 +22,7 @@ With message will be:
  `MESSAGE [v0.0.8 r151201-1] #16 (Discuss v0.0.8)`
 
 ## Changed
-##### `_().(...)`
-....
+None
 
 <br>
 
@@ -33,7 +32,7 @@ None
 <br>
 
 ## New
-### Node.js Support.
+### Node.js Support see [#21 Node.js Support](https://github.com/wdg/_.js/issues/21).
 
 ##### `_.setCookie(...)`
 Create a cookie
@@ -62,10 +61,5 @@ Example `_.emoij.nerd` gives `🤓`
 
 ##### `_.escapeForRegex(...)`
 Make a string regex safe
-
-<br>
-
-##### `_().(...)`
-....
 
 <br>

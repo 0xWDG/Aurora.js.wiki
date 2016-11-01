@@ -7,9 +7,9 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# 💡 Function toggle
+# Function toggle
 
-#### 💡 `_('.wrapper').toggle()`
+#### `_('.wrapper').toggle()`
 <br /><br /> Toggle between hidden, and opaque<br /><br>
 
 #### Parameter list
@@ -24,4 +24,4 @@
 null
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta))
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))
