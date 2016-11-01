@@ -19,9 +19,4 @@
 `     _._('version')`<br><br>
 
 <br>
-
-#### Returns:
-
-
-<br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))
