@@ -14,8 +14,8 @@
 
 <br>
 
-### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
+### 🕸 Web Only
+This function is only for websites
 
 <br>
 
