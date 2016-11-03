@@ -12,6 +12,8 @@
 #### `_.noConflict()`
 <br /><br /> Enables noConflict mode, so _()/_ can also be W()<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

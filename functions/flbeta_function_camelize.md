@@ -12,6 +12,8 @@
 #### `_.camelize(str)`
 <br /><br /> camelize a string<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

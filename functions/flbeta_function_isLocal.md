@@ -12,6 +12,8 @@
 #### `_.isLocal()`
 <br /><br /> Are we running local?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

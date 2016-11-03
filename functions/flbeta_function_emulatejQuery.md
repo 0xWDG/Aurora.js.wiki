@@ -12,6 +12,8 @@
 #### `_.emulatejQuery()`
 <br /><br /> emulate jQuery's $ script :D<br /><br>
 
+<br>
+
 ### 🕸 Web Only
 This function is only for websites
 

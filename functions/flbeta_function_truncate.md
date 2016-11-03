@@ -12,6 +12,8 @@
 #### `_('.wrapper').truncate(length, truncation)`
 <br /><br /> truncate is a object undefined?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

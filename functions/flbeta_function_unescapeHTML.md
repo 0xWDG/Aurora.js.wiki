@@ -12,6 +12,8 @@
 #### `_.unescapeHTML(str)`
 <br /><br /> unescape the HTML<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

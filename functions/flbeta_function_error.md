@@ -12,6 +12,8 @@
 #### `_.error(msg)`
 <br /><br /> Throw a error (why would you ever do that?)<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

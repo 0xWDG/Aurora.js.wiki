@@ -12,6 +12,8 @@
 #### `_('.wrapper').stripTags()`
 <br /><br /> stripTags strip HTML tags of a object<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

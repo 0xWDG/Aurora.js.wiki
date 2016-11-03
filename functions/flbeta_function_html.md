@@ -12,6 +12,8 @@
 #### `_('.wrapper').html(data, append)`
 <br /><br /> place html in a object from the website<br /><br>
 
+<br>
+
 ### 🕸 Web Only
 This function is only for websites
 

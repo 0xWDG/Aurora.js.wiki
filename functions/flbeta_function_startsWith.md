@@ -12,6 +12,8 @@
 #### `_.startsWith(str, pattern)`
 <br /><br /> startsWith does a string starts With the thing?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

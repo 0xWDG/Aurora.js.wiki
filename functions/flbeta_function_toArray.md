@@ -12,6 +12,8 @@
 #### `_.toArray(str)`
 <br /><br /> string to array<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_.map(arr, callbackInt)`
 <br /><br /> Walk trough the array, and perform a function<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

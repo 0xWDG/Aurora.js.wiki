@@ -12,6 +12,8 @@
 #### `_.format()`
 <br /><br /> Format sort of sprintf<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

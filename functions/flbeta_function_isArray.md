@@ -12,6 +12,8 @@
 #### `_.isArray(obj)`
 <br /><br /> Must be important enough that everyone need this!<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

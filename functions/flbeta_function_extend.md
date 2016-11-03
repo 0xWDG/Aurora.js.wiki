@@ -12,6 +12,8 @@
 #### `_('.wrapper').extend()`
 <br /><br /> Merge the contents of two or more objects together into the first object.<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_.$(x)`
 <br /><br /> Easter egg ;)<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_('.wrapper').getFileSize(fileURL, onSize)`
 <br /><br /> Get the filesize of a file<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

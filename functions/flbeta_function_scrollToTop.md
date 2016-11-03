@@ -12,6 +12,8 @@
 #### `_('.wrapper').scrollToTop()`
 <br /><br /> scroll To Bottom<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

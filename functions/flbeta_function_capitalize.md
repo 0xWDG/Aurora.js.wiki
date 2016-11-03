@@ -12,6 +12,8 @@
 #### `_.capitalize(str)`
 <br /><br /> capitalize a string<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

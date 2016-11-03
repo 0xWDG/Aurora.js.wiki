@@ -12,6 +12,8 @@
 #### `_.isFunction(obj)`
 <br /><br /> Is it a fly? or a function?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

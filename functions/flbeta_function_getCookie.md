@@ -12,6 +12,8 @@
 #### `_('.wrapper').getCookie(name)`
 <br /><br /> Get cookie data<br /><br>
 
+<br>
+
 ### 🕸 Web Only
 This function is only for websites
 

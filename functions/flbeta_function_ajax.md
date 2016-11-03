@@ -12,6 +12,8 @@
 #### `_('.wrapper').ajax(url, options)`
 <br /><br /> Loads a page AJAX<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_('.wrapper').deleteCookie(name)`
 <br /><br /> Delete cookie data<br /><br>
 
+<br>
+
 ### 🕸 Web Only
 This function is only for websites
 

@@ -12,6 +12,8 @@
 #### `_.each(myArr, callbackInt)`
 <br /><br /> Walk trough array and peform callback<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_.escapeForRegex(str)`
 <br /><br /> Escape a string for safe regex use!<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

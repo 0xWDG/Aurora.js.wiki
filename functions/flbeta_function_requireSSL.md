@@ -12,6 +12,8 @@
 #### `_.requireSSL()`
 <br /><br /> this make "SSL" / "HTTPS" required<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### `_.isEmpty(check)`
 <br /><br /> isEmpty is a object empty?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

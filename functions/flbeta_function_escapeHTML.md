@@ -12,6 +12,8 @@
 #### `_.escapeHTML(str)`
 <br /><br /> escape the HTML<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

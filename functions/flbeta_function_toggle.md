@@ -12,6 +12,8 @@
 #### `_('.wrapper').toggle()`
 <br /><br /> Toggle between hidden, and opaque<br /><br>
 
+<br>
+
 ### 🕸 Web Only
 This function is only for websites
 

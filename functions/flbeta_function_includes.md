@@ -12,6 +12,8 @@
 #### `_.includes(str, pattern)`
 <br /><br /> includes does a string includes the thing?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

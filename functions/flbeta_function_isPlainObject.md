@@ -12,6 +12,8 @@
 #### `_.isPlainObject(obj)`
 <br /><br /> Check to see if an object is a plain object (created using "{}" or "new Object").<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

@@ -12,6 +12,8 @@
 #### ⛔️ `_('.wrapper').deprecated(what, since, endoflife, alternative)`
 <br /><br /> Throw a warning when a function is deprecated<br /><br>
 
+<br>
+
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 

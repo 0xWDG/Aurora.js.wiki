@@ -12,6 +12,8 @@
 #### `_.isUndefined(thing)`
 <br /><br /> isUndefined is a object undefined?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

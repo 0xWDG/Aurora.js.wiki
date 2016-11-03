@@ -12,6 +12,8 @@
 #### `_('.wrapper').stripScripts()`
 <br /><br /> stripScripts strip Scripts from a object<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

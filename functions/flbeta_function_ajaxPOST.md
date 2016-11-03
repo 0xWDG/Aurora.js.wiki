@@ -12,6 +12,8 @@
 #### ⛔️ `_('.wrapper').ajaxPOST(form, callback)`
 <br /><br /> ajaxPost Posts a form, tru ajax.<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
 
+<br>
+
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 

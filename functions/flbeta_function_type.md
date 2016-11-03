@@ -12,6 +12,8 @@
 #### `_.type(obj)`
 <br /><br /> What kind of object is parsed?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

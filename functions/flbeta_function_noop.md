@@ -12,6 +12,8 @@
 #### `_.noop()`
 <br /><br /> Function what don't do a thing...<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

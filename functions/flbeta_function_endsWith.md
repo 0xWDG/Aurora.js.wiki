@@ -12,6 +12,8 @@
 #### `_.endsWith(str, pattern)`
 <br /><br /> endsWith does a string ends With the thing?<br /><br>
 
+<br>
+
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 

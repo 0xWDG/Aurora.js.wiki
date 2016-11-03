@@ -35,3 +35,11 @@ Module dir is now `Modules/` instead of `latest/modules`
 ## Removed
 ##### `_.loadExtension(src,callback)`
 Deprecated since v0.0.4 (6 versions ago)
+
+##### `_('.wrapper').hide()`
+Deprecated since v0.0.8 (2 versions ago)
+
+##### `_('.wrapper').show()`
+Deprecated since v0.0.8 (2 versions ago)
+
+Use []() instead
