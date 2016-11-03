@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # Function isLocal
 
-#### 🌍 | `_.isLocal()`
+#### `_.isLocal()`
 <br /><br /> Are we running local?<br /><br>
 
 #### 🌍 Universal function
@@ -18,7 +18,7 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>For</td><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     _.isLocal()`<br><br>

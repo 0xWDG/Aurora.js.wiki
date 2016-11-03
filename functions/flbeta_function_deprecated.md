@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # Function deprecated
 
-#### 🌍 | `_('.wrapper').deprecated(what, since, endoflife, alternative)`
+#### `_('.wrapper').deprecated(what, since, endoflife, alternative)`
 <br /><br /> Throw a warning when a function is deprecated<br /><br>
 
 #### 🌍 Universal function
@@ -18,7 +18,7 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>what</td><td>what</td><td>function?</td><td>Required</td></tr><tr><td>since</td><td>since</td><td>when?</td><td>Required</td></tr><tr><td>endoflife</td><td>EOL</td><td>in version?</td><td>Required</td></tr><tr><td>[alternative]</td><td>is</td><td>there a alternative?</td><td>Required</td></tr></table><br>
+<table><tr><td>For</td><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>what</td><td>what</td><td>function?</td><td>Required</td></tr><tr><td>since</td><td>since</td><td>when?</td><td>Required</td></tr><tr><td>endoflife</td><td>EOL</td><td>in version?</td><td>Required</td></tr><tr><td>[alternative]</td><td>is</td><td>there a alternative?</td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _.error('Message')`<br><br>

@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # Function hide
 
-#### 🕸 | ⚠️ <s>`_('.wrapper').hide()`</s>
+#### ⚠️ <s>`_('.wrapper').hide()`</s>
 <br />
 ##### 🚧 DO NOT USE ANYMORE!!!<br>
 <br /> Hide a object from the website<br /><br>
@@ -30,7 +30,7 @@ Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>For</td><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _('.wrapper').hide()`<br><br>

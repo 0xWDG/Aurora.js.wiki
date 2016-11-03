@@ -9,7 +9,7 @@
  	                     v0.0.8 Beta
 # Function loadExtension
 
-#### 🌍 | ⚠️ <s>`_.loadExtension(src, callback)`</s>
+#### ⚠️ <s>`_.loadExtension(src, callback)`</s>
 <br />
 ##### 🚧 DO NOT USE ANYMORE!!!<br>
 <br /> loadExtension Tries to load a extension (module)<br /><br>
@@ -25,7 +25,7 @@ Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>For</td><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     _.loadExtension(src, callback)`<br><br>
