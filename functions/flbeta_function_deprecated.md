@@ -23,7 +23,7 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>what</td><td>what</td><td>function?</td><td>Required</td></tr><tr><td>since</td><td>since</td><td>when?</td><td>Required</td></tr><tr><td>endoflife</td><td>EOL</td><td>in version?</td><td>Required</td></tr><tr><td>[alternative]</td><td>is</td><td>there a alternative?</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>what</td><td>what function?</td><td>Required</td></tr><tr><td>string</td><td>since</td><td>since when?</td><td>Required</td></tr><tr><td>string</td><td>endoflife</td><td>EOL in version?</td><td>Required</td></tr><tr><td>string</td><td>[alternative]</td><td>is there a alternative?</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     _.error('Message')`<br><br>
