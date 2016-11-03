@@ -25,7 +25,7 @@ Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_
 <br>
 
 #### Parameter list
-<table><tr><td>For</td><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     _.loadExtension(src, callback)`<br><br>
