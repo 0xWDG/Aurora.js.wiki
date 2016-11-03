@@ -9,8 +9,13 @@
  	                     v0.0.8 Beta
 # Function each
 
-#### `_.each(myArr, callbackInt)`
+#### 🌍 | `_.each(myArr, callbackInt)`
 <br /><br /> Walk trough array and peform callback<br /><br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>array</td><td>myArr</td><td>Array to walk trough</td><td>Required</td></tr><tr><td>function</td><td>callbackInt</td><td>Callback function to call</td><td>Required</td></tr></table><br>

@@ -27,7 +27,13 @@ None
 <br>
 
 ## Deprecated
-None
+##### `_('.wrapper').hide()`
+Please use [_('.wrapper').toggle()](https://github.com/wdg/_.js/wiki/function_toggle) instead.
+
+<br>
+
+##### `_('.wrapper').show()`
+Please use [_('.wrapper').toggle()](https://github.com/wdg/_.js/wiki/function_toggle) instead.
 
 <br>
 

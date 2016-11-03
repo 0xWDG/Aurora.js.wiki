@@ -9,8 +9,13 @@
  	                     v0.0.8 Beta
 # Function _copy_js
 
-#### ⛔️ `_._copy_js()`
+#### 🌍 | ⛔️ `_._copy_js()`
 <br /><br /> Internal use for loading plugin.<br /> Do not use, if know why this function exists.<br /><br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!

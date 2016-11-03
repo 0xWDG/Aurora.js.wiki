@@ -9,8 +9,13 @@
  	                     v0.0.8 Beta
 # Function ajaxPOST
 
-#### ⛔️ `_('.wrapper').ajaxPOST(form, callback)`
+#### 🌍 | ⛔️ `_('.wrapper').ajaxPOST(form, callback)`
 <br /><br /> ajaxPost Posts a form, tru ajax.<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!

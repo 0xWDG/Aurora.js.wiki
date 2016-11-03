@@ -7,12 +7,17 @@
   	 ______    _   | |__| |  ____) |
  	|______|  (_)   \____/  |______/
  	                     v0.0.8 Beta
-# ⚠️ Function loadExtension
+# Function loadExtension
 
-#### ⚠️ <s>`_.loadExtension(src, callback)`</s>
+#### 🌍 | ⚠️ <s>`_.loadExtension(src, callback)`</s>
 <br />
 ##### 🚧 DO NOT USE ANYMORE!!!<br>
 <br /> loadExtension Tries to load a extension (module)<br /><br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 ## Deprecated!
 Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_010)

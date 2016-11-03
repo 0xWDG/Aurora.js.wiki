@@ -9,8 +9,13 @@
  	                     v0.0.8 Beta
 # Function getFileSize
 
-#### `_('.wrapper').getFileSize(fileURL, onSize)`
+#### 🌍 | `_('.wrapper').getFileSize(fileURL, onSize)`
 <br /><br /> Get the filesize of a file<br /><br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>fileURL</td><td>file url</td><td>Required</td></tr><tr><td>object</td><td>onSize</td><td>return to function</td><td>Required</td></tr></table><br>

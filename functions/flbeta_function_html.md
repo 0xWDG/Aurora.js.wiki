@@ -9,8 +9,18 @@
  	                     v0.0.8 Beta
 # Function html
 
-#### `_('.wrapper').html(data, append)`
+#### 🕸 | `_('.wrapper').html(data, append)`
 <br /><br /> place html in a object from the website<br /><br>
+
+#### 🕸 Web Only
+This function is only for websites
+
+<br>
+
+#### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>[data]</td><td>HTML to write</td><td>Optional</td></tr></table><br>
