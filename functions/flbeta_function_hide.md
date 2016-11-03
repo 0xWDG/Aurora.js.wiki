@@ -16,7 +16,8 @@
 
 ## Deprecated!
 Warning will be removed in [v0.1.0](https://github.com/wdg/_.js/wiki/Changed_in_010)
-Use [_.toggle](https://github.com/wdg/_.js/wiki/function_toggle) as alternative.
+
+Use [_.toggle](https://github.com/wdg/_.js/wiki/flbeta_function_toggle) as alternative.
 
 <br>
 
