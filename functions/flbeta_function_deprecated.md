@@ -9,11 +9,16 @@
  	                     v0.0.8 Beta
 # Function deprecated
 
-#### `_('.wrapper').deprecated(what, since, endoflife, alternative)`
+#### ⛔️ `_('.wrapper').deprecated(what, since, endoflife, alternative)`
 <br /><br /> Throw a warning when a function is deprecated<br /><br>
 
 #### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
+
+<br>
+
+## Internal Function!
+⛔️ Please do **not** use for plugins!
 
 <br>
 
