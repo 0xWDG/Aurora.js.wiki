@@ -12,11 +12,6 @@
 #### ⛔️ `_._error(functionname, message)`
 <br /><br /> Internal use for error.<br /> Please do use if your plugin is for public domain and a pull request is done<br /> See [wiki/Module Developers](https://github.com/wdg/_.js/wiki/Developers_Module) for more information.<br /><br>
 
-#### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
-
-<br>
-
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 
@@ -24,6 +19,11 @@ This function is for the Command Line Interface and Websites!
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table><br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Example:
 `     _.error('Functionname', 'Message')`<br><br>`     _.error('#MyModule#MyFunction', 'Message')`<br><br>

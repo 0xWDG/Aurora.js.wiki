@@ -12,11 +12,6 @@
 #### ⛔️ `_('.wrapper').deprecated(what, since, endoflife, alternative)`
 <br /><br /> Throw a warning when a function is deprecated<br /><br>
 
-#### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
-
-<br>
-
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 
@@ -24,6 +19,11 @@ This function is for the Command Line Interface and Websites!
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>what</td><td>what function?</td><td>Required</td></tr><tr><td>string</td><td>since</td><td>since when?</td><td>Required</td></tr><tr><td>string</td><td>endoflife</td><td>EOL in version?</td><td>Required</td></tr><tr><td>string</td><td>[alternative]</td><td>is there a alternative?</td><td>Optional</td></tr></table><br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Example:
 `     _.error('Message')`<br><br>

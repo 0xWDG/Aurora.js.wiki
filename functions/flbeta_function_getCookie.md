@@ -12,18 +12,18 @@
 #### `_('.wrapper').getCookie(name)`
 <br /><br /> Get cookie data<br /><br>
 
-#### 🕸 Web Only
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>name</td><td>cookies name</td><td>Required</td></tr></table><br>
+
+### 🕸 Web Only
 This function is only for websites
 
 <br>
 
-#### 🌍 Universal function
+### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 
 <br>
-
-#### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>name</td><td>cookies name</td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _.getCookie('Cookiemonster')`<br><br>

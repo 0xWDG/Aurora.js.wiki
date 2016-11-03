@@ -12,11 +12,6 @@
 #### ⛔️ `_._copy_js()`
 <br /><br /> Internal use for loading plugin.<br /> Do not use, if know why this function exists.<br /><br>
 
-#### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
-
-<br>
-
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
 
@@ -24,6 +19,11 @@ This function is for the Command Line Interface and Websites!
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Example:
 `     _._copy_js()`<br><br>
