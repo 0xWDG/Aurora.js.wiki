@@ -17,13 +17,13 @@
 
 <br>
 
-#### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table><br>
-
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 
 <br>
+
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>functionname</td><td>Function name</td><td>Required</td></tr><tr><td>string</td><td>[message]</td><td>Error message</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     _.error('Functionname', 'Message')`<br><br>`     _.error('#MyModule#MyFunction', 'Message')`<br><br>

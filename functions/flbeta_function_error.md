@@ -12,13 +12,13 @@
 #### `_.error(msg)`
 <br /><br /> Throw a error (why would you ever do that?)<br /><br>
 
-#### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>message</td><td></td><td>Required</td></tr></table><br>
-
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 
 <br>
+
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>message</td><td></td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _.error('Message')`<br><br>

@@ -12,13 +12,13 @@
 #### `_.noConflict()`
 <br /><br /> Enables noConflict mode, so _()/_ can also be W()<br /><br>
 
-#### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
-
 ### 🌍 Universal function
 This function is for the Command Line Interface and Websites!
 
 <br>
+
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
 `     var W = _.noConflict()`<br><br>
