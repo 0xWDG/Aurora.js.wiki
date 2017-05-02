@@ -62,7 +62,7 @@
    multimedia
   </td>
   <td>
-   <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_multimedia.js' target='_blank'>_multimedia</a>
+   <a href='https://github.com/wesdegroot/_.js/blob/master/latest/modules/_multimedia.js' target='_blank'>_multimedia</a>
   </td>
   <td>
    19 kb / 6 kb
@@ -82,7 +82,7 @@
    isOnScreen
   </td>
   <td>
-   <a href='https://github.com/wesdegroot/_.js/blob/master/005/modules/_isonscreen.js' target='_blank'>_isOnScreen</a>
+   <a href='https://github.com/wesdegroot/_.js/blob/master/latest/modules/_isonscreen.js' target='_blank'>_isOnScreen</a>
   </td>
   <td>
    3 kb / 0,5 kb
