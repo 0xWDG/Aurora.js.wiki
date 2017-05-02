@@ -8,6 +8,9 @@
 
 # Changed in v0.0.9
 
+## TODO
+Add Ajax (XMLHttpRequest) to Node.js
+
 ## Fixed
 ##### `_().(...)`
 ....
