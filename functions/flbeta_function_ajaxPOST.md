@@ -6,7 +6,7 @@
                     _   | |  \___  \
      ______    _   | |__| |  ____) |
     |______|  (_)   \____/  |______/
-                          v0.0.8 Beta
+                         v0.0.8 Beta
 # Function ajaxPOST
 
 #### ⛔️ `_('.wrapper').ajaxPOST(form, callback)`
