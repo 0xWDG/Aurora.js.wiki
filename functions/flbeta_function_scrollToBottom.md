@@ -6,7 +6,7 @@
                     _   | |  \___  \
      ______    _   | |__| |  ____) |
     |______|  (_)   \____/  |______/
-                         v0.0.8 Beta
+                         v0.0.9 Beta
 # Function scrollToBottom
 
 #### `_('.wrapper').scrollToBottom()`
