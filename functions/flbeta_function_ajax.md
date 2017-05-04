@@ -14,8 +14,8 @@
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
@@ -23,12 +23,12 @@ This function is only for websites
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>Url to get</td><td>Required</td></tr><tr><td>object</td><td>options</td><td>extra options</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').ajax(url, options)`<br><br>
+`     for web use: _('.wrapper').ajax(url, options)`<br><br>`     for node use: _.ajax(url, options)`<br><br>
 
 <br>
 
 #### Returns:
-bool
+bool/string
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List%20(Beta))
