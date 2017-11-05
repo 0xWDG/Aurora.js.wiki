@@ -6,10 +6,10 @@
                     _   | |  \___  \
      ______    _   | |__| |  ____) |
     |______|  (_)   \____/  |______/
-                         v0.0.9 Beta
+                         v0.1.0 Beta
 # Function deleteCookie
 
-#### `_('.wrapper').deleteCookie(name)`
+#### `_('.wrapper').deleteCookie(name, path, domain)`
 <br /><br /> Delete cookie data<br /><br>
 
 <br>

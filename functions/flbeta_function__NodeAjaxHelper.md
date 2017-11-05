@@ -6,10 +6,10 @@
                     _   | |  \___  \
      ______    _   | |__| |  ____) |
     |______|  (_)   \____/  |______/
-                         v0.0.9 Beta
+                         v0.1.0 Beta
 # Function _NodeAjaxHelper
 
-#### ⛔️ `_('.wrapper')._NodeAjaxHelper(url, callback)`
+#### ⛔️ `_('.wrapper')._NodeAjaxHelper(url, callbackFunc)`
 <br /><br /> Node Ajax Helper<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
 
 <br>
@@ -25,7 +25,7 @@ This function is only for the Command Line Interface
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>url</td><td></td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>callback to</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>url</td><td></td><td>Required</td></tr><tr><td>function</td><td>callbackFunc</td><td>callback to</td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _._NodeAjaxHelper(url, callback)`<br><br>

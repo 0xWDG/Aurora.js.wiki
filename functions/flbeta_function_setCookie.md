@@ -6,10 +6,10 @@
                     _   | |  \___  \
      ______    _   | |__| |  ____) |
     |______|  (_)   \____/  |______/
-                         v0.0.9 Beta
+                         v0.1.0 Beta
 # Function setCookie
 
-#### `_('.wrapper').setCookie(name, value)`
+#### `_('.wrapper').setCookie(name, value, expires, path, domain, secure)`
 <br /><br /> Set cookie data<br /><br>
 
 <br>
