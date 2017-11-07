@@ -14,9 +14,6 @@ Stable:
 - [x] [v0.0.8](https://github.com/wesdegroot/_.js/wiki/Changed_in_008) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
 
 Beta:
-- [x] [v0.0.9](https://github.com/wesdegroot/_.js/wiki/Changed_in_009) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta)) 
-
-Alpha:
 - [x] [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta)) 
 
 ------
