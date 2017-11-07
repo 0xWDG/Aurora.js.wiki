@@ -69,12 +69,18 @@ When is it Released...
     <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.8' target='_blank'>Discussion</a></td>
     <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_008' target='_blank'>Wiki</a></td>
     <td><a href='https://github.com/wdg/_.js/wiki/Function_List_008' target='_blank'>Function list</a></td>
-    <td>☑️</td>
+    <td>❌</td>
     </tr><tr>
     <td>0.0.9</td>
     <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.0.9' target='_blank'>Discussion</a></td>
     <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_009' target='_blank'>Wiki</a></td>
     <td><a href='https://github.com/wdg/_.js/wiki/Function_List_009' target='_blank'>Function list</a></td>
+    <td>☑️</td>
+    </tr><tr>
+    <td>0.1.0</td>
+    <td><a href='https://github.com/wdg/_.js/issues?q=Discuss+v0.1.0' target='_blank'>Discussion</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Changed_in_010' target='_blank'>Wiki</a></td>
+    <td><a href='https://github.com/wdg/_.js/wiki/Function_List_010' target='_blank'>Function list</a></td>
     <td>☑️</td>
     </tr>
 </table>
