@@ -23,7 +23,7 @@ This function is only for websites
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>code</td><td>code</td><td>to run</td><td>Required</td></tr></table><br>
 
 #### Example:
-`   _().DOMEval('alert(1)')`<br><br>
+`     _().DOMEval('alert(1)')`<br><br>
 
 <br>
 
