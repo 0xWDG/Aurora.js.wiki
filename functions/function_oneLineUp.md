@@ -29,4 +29,4 @@ This function is only for the Command Line Interface
 object
 
 <br>
-<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)
+<br><br><a href='https://github.com/wdg/_.js/wiki/Function%20List'>Back to function list</a>

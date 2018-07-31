@@ -29,4 +29,4 @@ This function is for the Command Line Interface and Websites!
 bool/string
 
 <br>
-<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)
+<br><br><a href='https://github.com/wdg/_.js/wiki/Function%20List'>Back to function list</a>
