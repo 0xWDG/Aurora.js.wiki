@@ -18,7 +18,7 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>JavaScriptCode</td><td></td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>JavaScriptCode</td><td>Javascript code to be evaluated.</td><td>Required</td></tr></table><br>
 
 #### Example:
 `     _.evaluate('alert(1)')`<br><br>
