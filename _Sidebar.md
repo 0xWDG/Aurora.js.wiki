@@ -11,10 +11,10 @@
 ------
 
 Stable:
-- [x] [v0.0.8](https://github.com/wesdegroot/_.js/wiki/Changed_in_008) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
+- [x] [v1.0.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_100) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List) 
 
 Beta:
-- [x] [v0.1.0](https://github.com/wesdegroot/_.js/wiki/Changed_in_010) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta)) 
+- [x] [v1.0.1](https://github.com/wesdegroot/_.js/wiki/Changed_in_101) | [Function list](https://github.com/wesdegroot/_.js/wiki/Function%20List%20(Beta)) 
 
 ------
 
