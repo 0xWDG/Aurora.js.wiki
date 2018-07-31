@@ -8,7 +8,7 @@
 # Function endsWith
 
 #### `_.endsWith(str, pattern)`
-<br /><br /> capitalize a string<br /><br>
+<br /><br /> endsWith does a string ends With the thing?<br /><br>
 
 <br>
 
@@ -18,15 +18,15 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr><tr><td>string</td><td>pattern</td><td>the pattern</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.capitalize('hi, i am wesley')`<br><br>
+`     _.endsWith('hi, i am wesley', 'wesley')`<br><br>
 
 <br>
 
 #### Returns:
-string
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

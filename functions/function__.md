@@ -8,25 +8,20 @@
 # Function _
 
 #### `_._(configKey)`
-<br /><br /> emulate jQuery's $ script :D<br /><br>
+<br /><br /> Display/Set config<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>configKey</td><td>config parameter</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.emulatejQuery()`<br><br>
-
-<br>
-
-#### Returns:
-this
+`     _._('version')`<br><br>
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

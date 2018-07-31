@@ -8,7 +8,7 @@
 # Function stripScripts
 
 #### `_('.wrapper').stripScripts()`
-<br /><br /> css read, or write css<br /><br>
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 <br>
 
@@ -18,10 +18,10 @@ This function is only for websites
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what to read</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what to write</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').css('width', '10px')`<br><br>
+`     _('.codeField').stripScripts()`<br><br>
 
 <br>
 

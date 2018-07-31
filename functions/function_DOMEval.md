@@ -8,7 +8,7 @@
 # Function DOMEval
 
 #### `_('.wrapper').DOMEval(code, doc)`
-<br /><br /> infinite scroll<br /><br>
+<br /><br /> Eval code in DOM<br /><br>
 
 <br>
 
@@ -18,10 +18,10 @@ This function is only for websites
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr><tr><td>callbackOnEnd</td><td>the</td><td>callback function on reaching end of the page</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>code</td><td>code</td><td>to run</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').infinitescroll(function () { loadMoreData(); })`<br><br>
+`     _().DOMEval('alert(1)')`<br><br>
 
 <br>
 

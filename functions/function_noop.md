@@ -8,7 +8,7 @@
 # Function noop
 
 #### `_.noop()`
-<br /><br /> Does the client support touch (events)?<br /><br>
+<br /><br /> Function what don't do a thing...<br /><br>
 
 <br>
 
@@ -21,12 +21,12 @@ This function is for the Command Line Interface and Websites!
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.supportTouch()`<br><br>
+`     _.noop()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+nothing
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

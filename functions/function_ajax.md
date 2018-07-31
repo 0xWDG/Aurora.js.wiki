@@ -7,31 +7,26 @@
                         v1.0.0 Final
 # Function ajax
 
-#### ⛔️ `_('.wrapper').ajax(url, options)`
-<br /><br /> Node Ajax Helper<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
+#### `_('.wrapper').ajax(url, options)`
+<br /><br /> Loads a page AJAX<br /><br>
 
 <br>
 
-## Internal Function!
-⛔️ Please do **not** use for plugins!
-
-<br>
-
-### 🖥 CLI Only
-This function is only for the Command Line Interface
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>url</td><td></td><td>Required</td></tr><tr><td>function</td><td>callbackFunc</td><td>callback to</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>url</td><td>Url to get</td><td>Required</td></tr><tr><td>object</td><td>options</td><td>extra options</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _._NodeAjaxHelper(url, callback)`<br><br>
+`     for web use: _('.wrapper').ajax(url, options)`<br><br>`     for node use: _.ajax(url, options)`<br><br>
 
 <br>
 
 #### Returns:
-false
+bool/string
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

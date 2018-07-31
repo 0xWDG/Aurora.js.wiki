@@ -7,13 +7,8 @@
                         v1.0.0 Final
 # Function framebreak
 
-#### ⛔️ `_('.wrapper').framebreak()`
-<br /><br /> ajaxPost Posts a form, tru ajax.<br /> Please not call this function yourself, unless you know what you are doing!<br /><br>
-
-<br>
-
-## Internal Function!
-⛔️ Please do **not** use for plugins!
+#### `_.framebreak()`
+<br /><br /> If i'm in a frame, please break out of it<br /><br>
 
 <br>
 
@@ -23,15 +18,15 @@ This function is only for websites
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>form</td><td>Form to handle</td><td>Required</td></tr><tr><td>function</td><td>callback</td><td>callback to</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').ajaxPost(form)`<br><br>
+`     _.framebreak()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+false
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

@@ -7,26 +7,26 @@
                         v1.0.0 Final
 # Function camelize
 
-#### `_('.wrapper').camelize(str)`
-<br /><br /> scroll To Bottom<br /><br>
+#### `_.camelize(str)`
+<br /><br /> camelize a string<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').scrollToBottom()`<br><br>
+`     _.camelize('hi, i am wesley')`<br><br>
 
 <br>
 
 #### Returns:
-bool
+string
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

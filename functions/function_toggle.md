@@ -8,20 +8,20 @@
 # Function toggle
 
 #### `_('.wrapper').toggle()`
-<br /><br /> On ... event<br /><br>
+<br /><br /> Toggle between hidden, and opaque<br /><br>
 
 <br>
 
-### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
+### 🕸 Web Only
+This function is only for websites
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>myEvent</td><td>event</td><td>Required</td></tr><tr><td>function|bool</td><td>callback</td><td>Function to use|remove</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').html('x').on('mousemove', function () { console.log('moved'); })`<br><br>`     _('.wrapper').html('x').on('mousemove', true); // Remove.`<br><br>`     _('.wrapper').on('mousemove', function () { console.log('moved'); })`<br><br>`     _('.wrapper').on('mousemove', true); // Remove.`<br><br>
+`     _('.hideOrShowMe').toggle()`<br><br>
 
 <br>
 

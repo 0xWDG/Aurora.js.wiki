@@ -8,7 +8,7 @@
 # Function capitalize
 
 #### `_.capitalize(str)`
-<br /><br /> camelize a string<br /><br>
+<br /><br /> capitalize a string<br /><br>
 
 <br>
 
@@ -21,7 +21,7 @@ This function is for the Command Line Interface and Websites!
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.camelize('hi, i am wesley')`<br><br>
+`     _.capitalize('hi, i am wesley')`<br><br>
 
 <br>
 

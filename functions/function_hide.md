@@ -8,7 +8,7 @@
 # Function hide
 
 #### `_('.wrapper').hide()`
-<br /><br /> show a object from the website<br /><br>
+<br /><br /> Hide a object from the website<br /><br>
 
 <br>
 
@@ -21,7 +21,7 @@ This function is only for websites
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').show()`<br><br>
+`     _('.wrapper').hide()`<br><br>
 
 <br>
 

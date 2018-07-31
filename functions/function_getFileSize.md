@@ -8,7 +8,7 @@
 # Function getFileSize
 
 #### `_('.wrapper').getFileSize(fileURL, onSize)`
-<br /><br /> stripTags strip HTML tags of a object<br /><br>
+<br /><br /> Get the filesize of a file<br /><br>
 
 <br>
 
@@ -18,10 +18,10 @@ This function is only for websites
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>fileURL</td><td>file url</td><td>Required</td></tr><tr><td>object</td><td>onSize</td><td>return to function</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.codeField').stripTags()`<br><br>
+`     _.getFileSize('https://www.wdgwv.com/logo.png', function (size) {window.alert(size)})`<br><br>
 
 <br>
 
