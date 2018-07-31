@@ -8,7 +8,7 @@
 # Function isBlank
 
 #### `_.isBlank(check)`
-<br /><br /> isEmpty is a object empty?<br /><br>
+<br /><br /> isBlank is a object blank?<br /><br>
 
 <br>
 
@@ -18,10 +18,10 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>check</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>myObject</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isEmpty(myObject)`<br><br>
+`     _.isBlank(myObject)`<br><br>
 
 <br>
 

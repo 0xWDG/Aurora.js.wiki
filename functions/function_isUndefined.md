@@ -8,25 +8,25 @@
 # Function isUndefined
 
 #### `_.isUndefined(thing)`
-<br /><br /> this make "SSL" / "HTTPS" required<br /><br>
+<br /><br /> isUndefined is a object undefined?<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.requireSSL()`<br><br>
+`     _.isUndefined(myObject)`<br><br>
 
 <br>
 
 #### Returns:
-this
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

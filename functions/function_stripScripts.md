@@ -8,7 +8,7 @@
 # Function stripScripts
 
 #### `_('.wrapper').stripScripts()`
-<br /><br /> stripTags strip HTML tags of a object<br /><br>
+<br /><br /> stripScripts strip Scripts from a object<br /><br>
 
 <br>
 
@@ -21,7 +21,7 @@ This function is only for websites
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.codeField').stripTags()`<br><br>
+`     _('.codeField').stripScripts()`<br><br>
 
 <br>
 

@@ -8,7 +8,7 @@
 # Function isEmpty
 
 #### `_.isEmpty(check)`
-<br /><br /> isUndefined is a object undefined?<br /><br>
+<br /><br /> isEmpty is a object empty?<br /><br>
 
 <br>
 
@@ -18,10 +18,10 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>check</td><td>object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isUndefined(myObject)`<br><br>
+`     _.isEmpty(myObject)`<br><br>
 
 <br>
 
