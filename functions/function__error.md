@@ -1,17 +1,24 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function _error
 
 #### ⛔️ `_._error(functionname, message)`
 <br /><br /> Internal use for error.<br /> Please do use if your plugin is for public domain and a pull request is done<br /> See [wiki/Module Developers](https://github.com/wdg/_.js/wiki/Developers_Module) for more information.<br /><br>
 
+<br>
+
 ## Internal Function!
 ⛔️ Please do **not** use for plugins!
+
+<br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
@@ -27,4 +34,4 @@
 null
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

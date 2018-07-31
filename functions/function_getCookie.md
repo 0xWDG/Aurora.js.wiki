@@ -1,0 +1,32 @@
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
+# Function getCookie
+
+#### `_('.wrapper').getCookie(name)`
+<br /><br /> Get cookie data<br /><br>
+
+<br>
+
+### 🕸 Web Only
+This function is only for websites
+
+<br>
+
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>name</td><td>cookies name</td><td>Required</td></tr></table><br>
+
+#### Example:
+`     _.getCookie('Cookiemonster')`<br><br>
+
+<br>
+
+#### Returns:
+string/bool
+
+<br>
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

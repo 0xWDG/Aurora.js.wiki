@@ -44,7 +44,7 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
 
 ## Next code!
 ### For module with functions
-    if (!window._) {
+    if (typeof _ !== 'function') {
       window.alert('Please make sure _.js is loaded!')
     } else {
       /**
@@ -70,7 +70,7 @@ Please note for [deprecations](https://github.com/wesdegroot/_.js/labels/Depreca
     }
 
 ### For module with library
-    if (!window._) {
+    if (typeof _ !== 'function') {
       window.alert('Please make sure _.js is loaded!')
     } else {
       // * MYMODULENAMELib

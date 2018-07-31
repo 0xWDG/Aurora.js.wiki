@@ -1,20 +1,27 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function endsWith
 
 #### `_.endsWith(str, pattern)`
-<br /><br /> endsWith does a string ends With the thing?<br /><br>
+<br /><br /> Are we running local?<br /><br>
+
+<br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
+
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string</td><td>Required</td></tr><tr><td>string</td><td>pattern</td><td>the pattern</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.endsWith('hi, i am wesley', 'wesley')`<br><br>
+`     _.isLocal()`<br><br>
 
 <br>
 
@@ -22,4 +29,4 @@
 bool
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

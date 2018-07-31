@@ -1,25 +1,32 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function isUndefined
 
 #### `_.isUndefined(thing)`
-<br /><br /> isUndefined is a object undefined?<br /><br>
+<br /><br /> this make "SSL" / "HTTPS" required<br /><br>
+
+<br>
+
+### 🕸 Web Only
+This function is only for websites
+
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>thing</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.isUndefined(myObject)`<br><br>
+`     _.requireSSL()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+this
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

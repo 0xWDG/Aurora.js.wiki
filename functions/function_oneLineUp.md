@@ -1,0 +1,32 @@
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
+# Function oneLineUp
+
+#### `_('.wrapper').oneLineUp()`
+<br /><br /> Clear the screen<br /><br>
+
+<br>
+
+### 🖥 CLI Only
+This function is only for the Command Line Interface
+
+<br>
+
+#### Parameter list
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
+
+#### Example:
+`     _.clearScreen()`<br><br>
+
+<br>
+
+#### Returns:
+object
+
+<br>
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

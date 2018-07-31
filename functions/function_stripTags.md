@@ -1,20 +1,27 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function stripTags
 
 #### `_('.wrapper').stripTags()`
-<br /><br /> stripTags strip HTML tags of a object<br /><br>
+<br /><br /> Get the filesize of a file<br /><br>
+
+<br>
+
+### 🕸 Web Only
+This function is only for websites
+
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>string</td><td>fileURL</td><td>file url</td><td>Required</td></tr><tr><td>object</td><td>onSize</td><td>return to function</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.codeField').stripTags()`<br><br>
+`     _.getFileSize('https://www.wdgwv.com/logo.png', function (size) {window.alert(size)})`<br><br>
 
 <br>
 
@@ -22,4 +29,4 @@
 null
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

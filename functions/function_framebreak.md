@@ -1,25 +1,32 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function framebreak
 
-#### `_.framebreak()`
-<br /><br /> If i'm in a frame, please break out of it<br /><br>
+#### `_('.wrapper').framebreak()`
+<br /><br /> place html in a object from the website<br /><br>
+
+<br>
+
+### 🕸 Web Only
+This function is only for websites
+
+<br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>[data]</td><td>HTML to write</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.framebreak()`<br><br>
+`     _('.wrapper').html('hi, i\'m new') //Write`<br><br>`     _('.wrapper').html('hi, i\'m new', true) //Append`<br><br>`     _('.wrapper').html() //Read`<br><br>
 
 <br>
 
 #### Returns:
-false
+this
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)
