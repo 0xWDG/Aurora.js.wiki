@@ -7,26 +7,26 @@
                         v1.0.0 Final
 # Function css
 
-#### `_('.wrapper').css(read, write)`
-<br /><br /> css read, or write css<br /><br>
+#### `_.css(read, write)`
+<br /><br /> escape the HTML<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr><tr><td>string</td><td>read</td><td>what to read</td><td>Required</td></tr><tr><td>string</td><td>[write]</td><td>what to write</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>string to escape</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').css('width', '10px')`<br><br>
+`     _.escapeHTML(str)`<br><br>
 
 <br>
 
 #### Returns:
-null
+string
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

@@ -8,7 +8,7 @@
 # Function escapeForRegex
 
 #### `_.escapeForRegex(str)`
-<br /><br /> Escape a string for safe regex use!<br /><br>
+<br /><br /> Check to see if an object is a plain object (created using "{}" or "new Object").<br /><br>
 
 <br>
 
@@ -18,15 +18,15 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>str</td><td>the string to escape</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.escapeForRegex('myPotensialRegexUnSafeString')`<br><br>
+`     _.isPlainObject(function () {})`<br><br>
 
 <br>
 
 #### Returns:
-string
+bool
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

@@ -8,12 +8,12 @@
 # Function emulatejQuery
 
 #### `_.emulatejQuery()`
-<br /><br /> emulate jQuery's $ script :D<br /><br>
+<br /><br /> Easter egg ;)<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
@@ -21,7 +21,7 @@ This function is only for websites
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _.emulatejQuery()`<br><br>
+`     _.$()`<br><br>
 
 <br>
 

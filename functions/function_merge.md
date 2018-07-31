@@ -7,21 +7,21 @@
                         v1.0.0 Final
 # Function merge
 
-#### `_.merge()`
-<br /><br /> merge objects to one<br /><br>
+#### `_('.wrapper').merge()`
+<br /><br /> Clear the screen<br /><br>
 
 <br>
 
-### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
+### 🖥 CLI Only
+This function is only for the Command Line Interface
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj1</td><td>Object to merge</td><td>Required</td></tr><tr><td>object</td><td>obj2</td><td>Object to merge</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.merge(obj1, obj2)`<br><br>
+`     _.clearScreen()`<br><br>
 
 <br>
 

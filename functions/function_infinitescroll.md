@@ -7,26 +7,31 @@
                         v1.0.0 Final
 # Function infinitescroll
 
-#### `_('.wrapper').infinitescroll(callbackOnEnd)`
-<br /><br /> infinite scroll<br /><br>
+#### ⛔️ `_.infinitescroll(callbackOnEnd)`
+<br /><br /> Internal use for loading plugin.<br /> Do not use, if know why this function exists.<br /><br>
 
 <br>
 
-### 🕸 Web Only
-This function is only for websites
+## Internal Function!
+⛔️ Please do **not** use for plugins!
+
+<br>
+
+### 🌍 Universal function
+This function is for the Command Line Interface and Websites!
 
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td></td><td>Required</td></tr><tr><td>callbackOnEnd</td><td>the</td><td>callback function on reaching end of the page</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').infinitescroll(function () { loadMoreData(); })`<br><br>
+`     _._copy_js()`<br><br>
 
 <br>
 
 #### Returns:
-bool
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

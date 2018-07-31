@@ -8,12 +8,12 @@
 # Function noConflict
 
 #### `_.noConflict()`
-<br /><br /> Enables noConflict mode, so _()/_ can also be W()<br /><br>
+<br /><br /> this make "SSL" / "HTTPS" required<br /><br>
 
 <br>
 
-### 🌍 Universal function
-This function is for the Command Line Interface and Websites!
+### 🕸 Web Only
+This function is only for websites
 
 <br>
 
@@ -21,7 +21,7 @@ This function is for the Command Line Interface and Websites!
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
 
 #### Example:
-`     var W = _.noConflict()`<br><br>
+`     _.requireSSL()`<br><br>
 
 <br>
 

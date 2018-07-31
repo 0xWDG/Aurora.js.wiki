@@ -7,13 +7,8 @@
                         v1.0.0 Final
 # Function _copy_js
 
-#### ⛔️ `_._copy_js()`
-<br /><br /> Internal use for loading plugin.<br /> Do not use, if know why this function exists.<br /><br>
-
-<br>
-
-## Internal Function!
-⛔️ Please do **not** use for plugins!
+#### `_('.wrapper')._copy_js()`
+<br /><br>
 
 <br>
 
@@ -23,10 +18,10 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _._copy_js()`<br><br>
+
 
 <br>
 

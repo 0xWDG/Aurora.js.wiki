@@ -8,7 +8,7 @@
 # Function clearScreen
 
 #### `_('.wrapper').clearScreen()`
-<br /><br /> Clear the screen<br /><br>
+<br /><br /> Move the cursor one line up<br /><br>
 
 <br>
 
@@ -21,7 +21,7 @@ This function is only for the Command Line Interface
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.clearScreen()`<br><br>
+`     _.oneLineUp()`<br><br>
 
 <br>
 

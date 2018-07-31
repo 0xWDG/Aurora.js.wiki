@@ -8,7 +8,7 @@
 # Function supportTouch
 
 #### `_.supportTouch()`
-<br /><br /> Does the client support touch (events)?<br /><br>
+<br /><br /> append element to...<br /><br>
 
 <br>
 
@@ -18,15 +18,15 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>string</td><td>to</td><td>Append to</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.supportTouch()`<br><br>
+`     _("<b>Hi!</b>").appendTo(".inner")`<br><br>
 
 <br>
 
 #### Returns:
-bool
+null
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)

@@ -8,7 +8,7 @@
 # Function isFunction
 
 #### `_.isFunction(obj)`
-<br /><br /> Is it a fly? or a function?<br /><br>
+<br /><br /> What kind of object is parsed?<br /><br>
 
 <br>
 
@@ -18,15 +18,15 @@ This function is for the Command Line Interface and Websites!
 <br>
 
 #### Parameter list
-<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>object to test</td><td>Required</td></tr></table><br>
+<table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>[object]</td><td>Wrapper</td><td>Optional</td></tr><tr><td>object</td><td>obj</td><td>Object to test</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _.isFunction(function () {})`<br><br>
+`     _.type(function () { })`<br><br>
 
 <br>
 
 #### Returns:
-bool
+string
 
 <br>
 <br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)
