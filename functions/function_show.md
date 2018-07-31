@@ -1,20 +1,27 @@
-                	     _    _____ 
-            	        | |  / ____|
-        	            | |  | (___ 
-    	            _   | |  \___  \
-  	 ______    _   | |__| |  ____) |
- 	|______|  (_)   \____/  |______/
- 	                    v0.0.7 Final
+                         _    _____ 
+                        | |  / ____|
+                        | |  | (___ 
+                    _   | |  \___  \
+     ______    _   | |__| |  ____) |
+    |______|  (_)   \____/  |______/
+                        v1.0.0 Final
 # Function show
 
 #### `_('.wrapper').show()`
-<br /><br /> show a object from the website<br /><br>
+<br /><br /> Hide a object from the website<br /><br>
+
+<br>
+
+### 🕸 Web Only
+This function is only for websites
+
+<br>
 
 #### Parameter list
 <table><tr><td>Type</td><td>@var</td><td>Description</td><td>Required</td></tr><tr><td>object</td><td>object</td><td>Wrapper</td><td>Required</td></tr></table><br>
 
 #### Example:
-`     _('.wrapper').show()`<br><br>
+`     _('.wrapper').hide()`<br><br>
 
 <br>
 
@@ -22,4 +29,4 @@
 this
 
 <br>
-<br><br>[Back to function list](https://github.com/wesdegroot/_.js/wiki/Function%20List)
+<br><br>[Back to function list](https://github.com/wdg/_.js/wiki/Function%20List)
