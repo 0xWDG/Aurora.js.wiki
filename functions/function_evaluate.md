@@ -7,7 +7,7 @@
                         v1.0.0 Final
 # Function evaluate
 
-#### `_('.wrapper').evaluate(something)`
+#### `_('.wrapper').evaluate(JavaScriptCode)`
 <br /><br /> Evalate some code.<br /><br>
 
 <br>
